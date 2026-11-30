@@ -38,79 +38,83 @@ def write_wikitables_to_json(pages: list[tuple[str, ResultSet[Tag]]]):
 
 #Result set is the wikitables in the page !
 def populate_tables(wikitables: ResultSet[Tag],
-                   target='h2', current_table=None, row_headers=None, current_tag=None, ret=None):
+                   category_table=None, current_table=None, current_tag=None,ret=None):
     if not wikitables and ret is None:
         exit()
 
     if ret is None:
         ret = Table('')
+    header_row = wikitables[0].find_next('tr')
     if current_tag is None:
-        header_row = wikitables[0].find_next('tr')
         current_tag = header_row.find_next('tr')
-        if row_headers is None:
-            row_headers = []
-            for header in header_row.find_all('th'):
-                for a in header.find_all('a'):
-                    if 'coin' in a['href'].lower():
-                        row_headers.append('coin')
-                    elif 'damage' in a['href'].lower():
-                        row_headers.append('damage')
-                    elif 'encumbrance' in a['href'].lower():
-                        row_headers.append('encumbrance')
-                for s in header.stripped_strings:
-                    row_headers.append(s.lower().replace(' ', ''))
-            print(row_headers)
-    if current_table is None:
-        current_table = Table('')
-    category_name= ''
-    category_name = combat("result = current_tag.find_previous(target).find('span')['id'].lower()",
-                                    {"current_tag": current_tag, "target": target, "result": category_name},
-                                 "result = current_tag.find_previous(target)",
-                                         "result = current_tag.find_previous(target).find('span')",
-                                         "result = current_tag.find_previous(target).find('span')['id']")
-    if category_name == current_table.name:
-        row_obj = Item()
-        for i in range(1, len(row_headers), 1):
-            setattr(row_obj, row_headers[i], current_tag.contents[i].text)
-        name = ''
-        name = combat("result = current_tag.td.a['title'].lower()",
-               {"current_tag": current_tag, "result": name},
-               "result = current_tag.td",
-                      "result = current_tag.td.a",
-                      "result = current_tag.td.a['title']")
-        setattr(current_table, name, row_obj)
-        print(current_table.parent.name)
-        next_tr = current_tag.find_next_sibling('tr')
-        if next_tr is not None:
-            return populate_tables(wikitables, target, current_table, row_headers, next_tr, ret)
-        else:
-            wikitables.pop(0)
-            if len(wikitables) > 0:
-                print(len(wikitables))
-                next_category_name = ''
-                next_category_name = combat("result = wikitables[0].find_previous('h2').find('span')['id'].lower()",
-                                            {"wikitables": wikitables, "result": next_category_name},
-                                            "result = wikitables[0].find_previous('h2')",
-                                            "result = wikitables[0].find_previous('h2').find('span')",
-                                            "result = wikitables[0].find_previous('h2').find('span')['id']")
-                current_table.add_to_parent()
-                if next_category_name == current_table.parent.name:
-                    next_category_name = combat("result = current_tag.find_next('h3').find('span')['id']",
-                                                   {"current_tag": current_tag, "result": next_category_name},
-                                                "result = current_tag.find_previous('h3')",
-                                                        "result = current_tag.find_previous('h3').find('span')")
-                    return populate_tables(wikitables, target=target, current_table=Table(next_category_name,
-                                                                                          parent=current_table.parent), ret=ret)
-                else:
-                    current_table.parent.add_to_parent()
-                    return populate_tables(wikitables, ret=ret)
+    row_headers = []
+    for header in header_row.find_all('th'):
+        for a in header.find_all('a'):
+            if 'coin' in a['href'].lower():
+                row_headers.append('coin')
+            elif 'damage' in a['href'].lower():
+                row_headers.append('damage')
+            elif 'encumbrance' in a['href'].lower():
+                row_headers.append('encumbrance')
+        for s in header.stripped_strings:
+            row_headers.append(s.lower().replace(' ', ''))
+
+    if category_table is not None:
+        if current_table is not None:
+            row_obj = Item()
+            for i in range(1, len(row_headers), 1):
+                setattr(row_obj, row_headers[i], current_tag.contents[i].text)
+            name = ''
+            name = combat("result = current_tag.td.a['title'].lower()",
+                   {"current_tag": current_tag, "result": name},
+                   "result = current_tag.td",
+                          "result = current_tag.td.a",
+                          "result = current_tag.td.a['title']")
+            setattr(current_table, name, row_obj)
+            print(current_table.parent.name)
+            next_tr = current_tag.find_next_sibling('tr')
+            if next_tr is not None:
+                return populate_tables(wikitables, category_table, current_table, next_tr, ret)
             else:
-                return ret
-    else:
-        if target == 'h3':
-            return populate_tables(wikitables, 'h3', Table(category_name, parent=current_table), row_headers, current_tag, ret)
+                wikitables.pop(0)
+                if len(wikitables) > 0:
+                    print(len(wikitables))
+                    next_category_name = ''
+                    #previous due to pop
+                    next_category_name = combat("result = wikitables[0].find_previous('h2').find('span')['id'].lower()",
+                                                {"wikitables": wikitables, "result": next_category_name},
+                                                "result = wikitables[0].find_previous('h2')",
+                                                "result = wikitables[0].find_previous('h2').find('span')",
+                                                "result = wikitables[0].find_previous('h2').find('span')['id']")
+                    current_table.add_to_parent()
+                    if next_category_name == category_table.name:
+                        next_category_name = combat("result = wikitables[0].find_previous('h3').find('span')['id'].lower()",
+                                                    {"wikitables": wikitables, "result": next_category_name},
+                                                    "result = wikitables[0].find_previous('h3')",
+                                                    "result = wikitables[0].find_previous('h3').find('span')",
+                                                    "result = wikitables[0].find_previous('h3').find('span')['id']")
+                        return populate_tables(wikitables, category_table=category_table, ret=ret)
+                    else:
+                        current_table.parent.add_to_parent()
+                        return populate_tables(wikitables, ret=ret)
+                else:
+                    return ret
         else:
-            return populate_tables(wikitables, 'h3', Table(category_name, parent=ret), row_headers, current_tag, ret)
+            category_name = ''
+            category_name = combat("result = wikitables[0].find_previous('h3').find('span')['id'].lower()",
+                               {"wikitables": wikitables, "result": category_name},
+                               "result = wikitables[0].find_previous('h3')",
+                               "result = wikitables[0].find_previous('h3').find('span')",
+                               "result = wikitables[0].find_previous('h3').find('span')['id']")
+            return populate_tables(wikitables, category_table=category_table, current_table=Table(category_name, parent=category_table), ret=ret)
+    else:
+        category_name=''
+        category_name = combat("result = wikitables[0].find_previous('h2').find('span')['id'].lower()",
+               {"wikitables": wikitables, "result": category_name},
+               "result = wikitables[0].find_previous('h2')",
+               "result = wikitables[0].find_previous('h2').find('span')",
+               "result = wikitables[0].find_previous('h2').find('span')['id']")
+        return populate_tables(wikitables, category_table=Table(category_name, parent=ret), ret=ret)
 
 
 
