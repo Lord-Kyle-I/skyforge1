@@ -12,6 +12,8 @@ from cloudscraper import CloudScraper
 
 from pyparsing import empty
 
+import json
+
 
 categories = [
     'weapons',
@@ -32,7 +34,11 @@ def main():
 
 
 def write_wikitables_to_json(pages: list[tuple[str, ResultSet[Tag]]]):
-    test = populate_tables(pages[0][1])
+    # test = populate_tables(pages[0][1])
+    for page in pages:
+        with open(f'../vue-project/public/{page[0]}.json', 'w') as file:
+            json.dump(populate_tables(page[1]), fp=file)
+
 
 
 
@@ -71,14 +77,12 @@ def populate_tables(wikitables: ResultSet[Tag],
                           "result = current_tag.td.a",
                           "result = current_tag.td.a['title']")
             setattr(current_table, name, row_obj)
-            print(current_table.parent.name)
             next_tr = current_tag.find_next_sibling('tr')
             if next_tr is not None:
                 return populate_tables(wikitables, category_table, current_table, next_tr, ret)
             else:
                 wikitables.pop(0)
                 if len(wikitables) > 0:
-                    print(len(wikitables))
                     next_category_name = ''
                     #previous due to pop
                     next_category_name = combat("result = wikitables[0].find_previous('h2').find('span')['id'].lower()",
@@ -150,8 +154,6 @@ class Table:
         self.is_ancestor = is_ancestor
 
     def add_to_parent(self):
-        print(self.name)
-        print(self.parent.name)
         setattr(self.parent, self.name, self)
 
     def clean(self):
