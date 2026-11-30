@@ -1,6 +1,7 @@
 #Kyle Leverence
 #11/28/2026
 import copy
+from json import JSONEncoder
 
 import bs4.element
 #Big thanks to this article for the guide
@@ -36,8 +37,13 @@ def main():
 def write_wikitables_to_json(pages: list[tuple[str, ResultSet[Tag]]]):
     # test = populate_tables(pages[0][1])
     for page in pages:
+        root = populate_tables(page[1])
+        root.clean()
+        # json = TableEncoder().encode(root)
+        # print(root)
         with open(f'../vue-project/public/{page[0]}.json', 'w') as file:
-            json.dump(populate_tables(page[1]), fp=file)
+        # #     # file.write(json_str)
+            json.dump(root, fp=file, indent=4, cls=TableEncoder)
 
 
 
@@ -69,7 +75,7 @@ def populate_tables(wikitables: ResultSet[Tag],
         if current_table is not None:
             row_obj = Item()
             for i in range(1, len(row_headers), 1):
-                setattr(row_obj, row_headers[i], current_tag.contents[i].text)
+                setattr(row_obj, row_headers[i], current_tag.contents[i].text.strip().replace(' ', ''))
             name = ''
             name = combat("result = current_tag.td.a['title'].lower()",
                    {"current_tag": current_tag, "result": name},
@@ -110,7 +116,9 @@ def populate_tables(wikitables: ResultSet[Tag],
                                "result = wikitables[0].find_previous('h3')",
                                "result = wikitables[0].find_previous('h3').find('span')",
                                "result = wikitables[0].find_previous('h3').find('span')['id']")
-            return populate_tables(wikitables, category_table=category_table, current_table=Table(category_name, parent=category_table), ret=ret)
+            subcat_table = Table(category_name, parent=category_table)
+            category_table.children.append(subcat_table)
+            return populate_tables(wikitables, category_table=category_table, current_table=subcat_table, ret=ret)
     else:
         category_name=''
         category_name = combat("result = wikitables[0].find_previous('h2').find('span')['id'].lower()",
@@ -118,7 +126,9 @@ def populate_tables(wikitables: ResultSet[Tag],
                "result = wikitables[0].find_previous('h2')",
                "result = wikitables[0].find_previous('h2').find('span')",
                "result = wikitables[0].find_previous('h2').find('span')['id']")
-        return populate_tables(wikitables, category_table=Table(category_name, parent=ret), ret=ret)
+        cat_table = Table(category_name, parent=ret)
+        ret.children.append(cat_table)
+        return populate_tables(wikitables, cat_table, ret=ret)
 
 
 
@@ -148,21 +158,44 @@ def combat(full_expression: str, calls: dict, *checks: str):
 
 
 class Table:
-    def __init__(self, name, parent=None, is_ancestor=False):
+    def __init__(self, name, parent=None, children=None):
+        if children is None:
+            children = []
         self.name = name
         self.parent = parent
-        self.is_ancestor = is_ancestor
+        self.children = children
 
     def add_to_parent(self):
         setattr(self.parent, self.name, self)
 
     def clean(self):
+        for child in self.children:
+            child.clean()
         self.__delattr__('name')
         self.__delattr__('parent')
+
+    def __iter__(self):
+        self.remaining_steps = len(self.children)
+        self.index = 0
+        return self
+
+    def __next__(self):
+        while self.remaining_steps > 0:
+            ret = self.children[self.index]
+            self.remaining_steps -= 1
+            self.index += 1
+            if type(ret) is Table:
+                return ret
+        raise StopIteration
 
 
 class Item:
     pass
+
+
+class TableEncoder(JSONEncoder):
+    def default(self, obj):
+        return obj.__dict__
 
 
 
