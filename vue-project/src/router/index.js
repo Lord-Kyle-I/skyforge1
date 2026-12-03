@@ -1,8 +1,15 @@
 import { createRouter, createWebHistory } from 'vue-router'
+import HomeView from "@/components/views/HomeView.vue";
+import ItemsView from "@/components/views/ItemsView.vue";
+import ProfileView from "@/components/views/ProfileView.vue";
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
-  routes: ['/login', '/builder', '/profile'],
+  routes: [
+    { path: '/', component: HomeView},
+    { path: '/items', component: ItemsView},
+    { path: '/profile/:username', component: ProfileView}
+  ],
 })
 
 export default router

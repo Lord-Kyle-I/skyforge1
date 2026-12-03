@@ -1,0 +1,7 @@
+@use 'vuetify/settings' with (
+  $container-max-widths: (
+    'md': 900px,
+    'lg': 1300px,
+    'xl': 1500px,
+  )
+);
