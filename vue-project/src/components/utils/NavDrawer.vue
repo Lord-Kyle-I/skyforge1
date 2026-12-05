@@ -30,7 +30,7 @@ export default {
           :key="btn.id"
           :title="btn.title"
           :value="btn.name"
-          :to="{ path: '/items'}"
+          :to="{ name: btn.name }"
       ></v-list-item>
     </v-list>
   </v-navigation-drawer>

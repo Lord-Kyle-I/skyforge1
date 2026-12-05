@@ -4,7 +4,8 @@ import { MDIIcon } from "@/models/MDIIcon.js";
 export default function NavCollection(username='') {
     this.navButtons = {
         "profileButton": new NavButton("Profile", MDIIcon.PROFILE, "profile", { username }),
-        "itemsButton": new NavButton("Items", MDIIcon.ITEMS, "items", { })
+        "itemsButton": new NavButton("Items", MDIIcon.ITEMS, "items", { }),
+        "homeButton": new NavButton("Home", MDIIcon.HOME, "home", { })
     }
 
     /**

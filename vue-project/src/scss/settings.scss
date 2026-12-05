@@ -1,7 +1,10 @@
+@use "sass:string";
+
 @use 'vuetify/settings' with (
   $container-max-widths: (
     'md': 900px,
     'lg': 1300px,
     'xl': 1500px,
-  )
+  ),
+  $body-font-family: string.unquote('"Nunito Sans", sans-serif')
 );

@@ -5,3 +5,18 @@
 //    }
 //  }
 //}
+
+@use "vuetify/styles";
+
+.caps-font {
+  font-family: 'Bona Nova SC', sans-serif;
+}
+
+@mixin custom-wrap {
+  white-space: normal;
+  @media(max-width: 300px) {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}

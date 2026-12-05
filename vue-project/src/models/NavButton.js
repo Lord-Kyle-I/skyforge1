@@ -1,6 +1,6 @@
 let id = 0
 /**
- * This prototype is used to easily define navigation buttons and implement programmatic navigation
+ * This prototype is used to easily define navigation buttons
  * @param title
  * @param icon
  * @param name

@@ -15,25 +15,23 @@ export default {
       mdiIcon: MDIIcon
     }
   },
-
-  props: {
-    title: {type: String}
-  }
-
 }
 </script>
 
 <template>
   <v-layout>
     <slot name="first">
-      <nav-drawer :navigations="this.navCollection.getSpecificButtons(navCollection.navButtons.itemsButton)" ref="navDrawer"></nav-drawer>
+      <nav-drawer :navigations="navCollection.getSpecificButtons(navCollection.navButtons.homeButton, navCollection.navButtons.itemsButton)"
+                  ref="navDrawer"></nav-drawer>
     </slot>
     <slot name="second">
       <v-app-bar>
         <template v-slot:prepend>
-          <v-app-bar-nav-icon @click="this.$refs.navDrawer.triggerDrawer()"></v-app-bar-nav-icon>
+          <v-app-bar-nav-icon @click="$refs.navDrawer.triggerDrawer()"></v-app-bar-nav-icon>
         </template>
-        <v-app-bar-title>{{ this.title }}</v-app-bar-title>
+        <v-app-bar-title>
+          <h1 class="caps-font text-display-medium">Skyforge</h1>
+        </v-app-bar-title>
         <template v-slot:append>
           <v-btn nav>
             <v-icon
@@ -45,7 +43,7 @@ export default {
     </slot>
     <v-main>
       <main>
-        <v-container>
+        <v-container class="my-3">
           <slot name="content"></slot>
         </v-container>
       </main>
@@ -54,6 +52,7 @@ export default {
   </v-layout>
 </template>
 
-<style lang="scss">
+<style scoped lang="scss">
+@use '@/scss/styles';
 
 </style>

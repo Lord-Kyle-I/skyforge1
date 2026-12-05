@@ -41,7 +41,7 @@ def write_wikitables_to_json(pages: list[tuple[str, ResultSet[Tag]]]):
         root.clean()
         # json = TableEncoder().encode(root)
         # print(root)
-        with open(f'../vue-project/public/{page[0]}.json', 'w') as file:
+        with open(f'../vue-project/src/data/{page[0]}.json', 'w') as file:
         # #     # file.write(json_str)
             json.dump(root, fp=file, indent=4, cls=TableEncoder)
 
