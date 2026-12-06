@@ -1,0 +1,188 @@
+{
+    "spells": {
+        "novice_.28skill_level_0.29": {
+            "flames": {
+                "description": "a_gout_of_fire_inflicting_a_base_damage_of_8_points_of_fire_damage_per_second._targets_on_fire_take_extra_damage._one_of_the_two_basic_spells.",
+                "magickabasecost": "14_per_second"
+            },
+            "frostbite": {
+                "description": "a_blast_of_cold_inflicting_a_base_damage_of_8_points_of_frost_damage_per_second_to_health_and_stamina.",
+                "magickabasecost": "16_per_second"
+            },
+            "sparks": {
+                "description": "lightning_which_inflicts_a_base_damage_of_8_points_of_shock_damage_per_second_to_health_and_magicka.",
+                "magickabasecost": "19_per_second"
+            },
+            "arniel's_convection": {
+                "description": "burns_the_target_1_point_per_second._targets_on_fire_take_extra_damage.",
+                "magickabasecost": "0_per_second"
+            },
+            "vampiric_drain": {
+                "description": "absorb_2,_3,_4_or_5_points_(depends_upon_the_level_of_vampirism)_of_health_from_the_target.",
+                "magickabasecost": "6,_10,_13_or_17_per_second_(depends_upon_the_level_of_vampirism)"
+            }
+        },
+        "apprentice_.28skill_level_25.29": {
+            "firebolt": {
+                "description": "a_bolt_of_fire_that_inflicts_25_points_of_fire_damage._targets_on_fire_take_extra_damage.",
+                "magickabasecost": "41"
+            },
+            "freeze_dr": {
+                "description": "a_spike_of_ice_that_does_20_points_of_frost_damage_to_health_and_stamina_and_slows_the_target_for_15_seconds.",
+                "magickabasecost": "30"
+            },
+            "ice_spike": {
+                "description": "a_spike_of_ice_that_inflicts_25_points_of_ice_damage_to_health_and_stamina.",
+                "magickabasecost": "48"
+            },
+            "ignite_dr": {
+                "description": "a_blast_of_flame_that_sets_targets_of_fire,_doing_4_damage_per_second_for_15_seconds.",
+                "magickabasecost": "30"
+            },
+            "lightning_bolt": {
+                "description": "a_bolt_of_lightning_that_inflicts_25_points_of_shock_damage_to_health_and_half_as_much_to_magicka.",
+                "magickabasecost": "51"
+            },
+            "fire_rune": {
+                "description": "cast_on_a_nearby_surface,_it_explodes_for_50_points_of_damage_when_enemies_come_near._affected_targets_take_extra_damage.",
+                "magickabasecost": "234"
+            },
+            "frost_rune": {
+                "description": "cast_on_a_nearby_surface,_it_explodes_for_50_points_of_damage_to_health_and_stamina_when_enemies_come_near._movement_speed_is_reduced_for_affected_targets.",
+                "magickabasecost": "293"
+            },
+            "lightning_rune": {
+                "description": "cast_on_a_nearby_surface,_it_explodes_for_50_points_of_damage_to_health_and_half_as_much_to_magicka_when_enemies_come_near.",
+                "magickabasecost": "323"
+            }
+        },
+        "adept_.28skill_level_50.29": {
+            "chain_lightning": {
+                "description": "a_lighting_bolt_inflicting_40_points_of_damage_to_health_and_half_as_much_to_magicka,_then_leaps_to_a_new_target._if_the_character_has_learned_augmented_shock_2/2,_the_lightning_jumps_on_one_additional_target_and_does_60_damage._caution!_friendly-fire_is_possible.",
+                "magickabasecost": "156"
+            },
+            "fireball": {
+                "description": "a_fireball_which_explodes_on_impact_for_40_points_of_damage_in_a_15-foot_radius._targets_on_fire_take_extra_damage._if_the_character_has_learned_augmented_flames_2/2,_the_radius_of_the_fire_explosion_is_increased_by_5_and_damage_increases_to_60_points._does_harm_followers,_but_not_dragonborn.",
+                "magickabasecost": "133"
+            },
+            "ice_storm": {
+                "description": "a_freezing_whirlwind_that_does_40_points_of_damage_per_second_to_health_and_stamina._the_whirlwind_radius_is_increased_if_the_character_has_augmented_frost_2/2._spell_range_is_smaller_if_cast_with_destruction_dual_casting._does_harm_followers,_but_not_dragonborn.",
+                "magickabasecost": "144"
+            },
+            "flame_cloak": {
+                "description": "for_60_seconds,_opponents_in_melee_range_take_8_points_of_damage_per_second._targets_on_fire_take_extra_damage._does_not_harm_followers._does_harm_neutral_npcs_like_town_guards.",
+                "magickabasecost": "289"
+            },
+            "frost_cloak": {
+                "description": "for_60_seconds,_opponents_in_melee_range_take_8_points_of_damage_per_second_to_health_and_stamina._does_not_harm_followers._does_harm_neutral_npcs_like_town_guards.",
+                "magickabasecost": "316"
+            },
+            "lightning_cloak": {
+                "description": "for_60_seconds,_nearby_opponents_take_8_points_of_damage_per_second_to_health_and_half_as_much_to_magicka._does_not_harm_followers._does_harm_neutral_npcs_like_town_guards.",
+                "magickabasecost": "370"
+            },
+            "whirlwind_cloak_dr": {
+                "description": "for_60_seconds,_opponents_in_melee_range_have_a_chance_of_being_flung_away.",
+                "magickabasecost": "338"
+            }
+        },
+        "expert_.28skill_level_75.29": {
+            "icy_spear": {
+                "description": "a_spear_of_ice_that_does_60_(90)_points_of_frost_damage_to_health_and_stamina.",
+                "magickabasecost": "320"
+            },
+            "incinerate": {
+                "description": "a_blast_of_fire_that_does_60_(90)_points_of_fire_damage._targets_on_fire_take_extra_damage.",
+                "magickabasecost": "298"
+            },
+            "thunderbolt": {
+                "description": "a_thunderbolt_that_does_60_(90)_points_of_shock_damage_to_health_and_half_that_to_magicka.",
+                "magickabasecost": "343"
+            },
+            "wall_of_flames": {
+                "description": "sprayed_on_the_ground,_it_creates_a_wall_of_fire_that_does_50_points_of_fire_damage_per_second._does_not_harm_followers_or_dragonborn.",
+                "magickabasecost": "118_per_second"
+            },
+            "wall_of_frost": {
+                "description": "sprayed_on_the_ground,_it_creates_a_wall_of_frost_that_does_50_points_of_frost_damage_per_second._does_not_harm_followers_or_dragonborn.",
+                "magickabasecost": "137_per_second"
+            },
+            "wall_of_storms": {
+                "description": "sprayed_on_the_ground_it_creates_a_wall_of_lightning_that_does_50_points_of_shock_damage_per_second._does_not_harm_followers_or_dragonborn.",
+                "magickabasecost": "145_per_second"
+            }
+        },
+        "master_.28skill_level_100.29": {
+            "blizzard": {
+                "description": "creates_a_blizzard_that_surrounds_the_caster._targets_take_20_point_of_frost_damage_every_second_for_10_seconds,_plus_stamina_damage.",
+                "magickabasecost": "656"
+            },
+            "fire_storm": {
+                "description": "a_100-point_fiery_explosion_centered_on_the_caster._the_closer_a_target_is,_the_more_damage_they_take.",
+                "magickabasecost": "846"
+            },
+            "lightning_storm": {
+                "description": "fires_a_continuous_stream_of_lightning._target_takes_75_points_of_shock_damage_per_second_to_health,_and_half_that_to_magicka.",
+                "magickabasecost": "138_per_second"
+            }
+        }
+    },
+    "perks": {
+        "novice_destruction": {
+            "requirements": "none",
+            "description": "cast_novice_level_destruction_spells_for_half_magicka"
+        },
+        "destruction_dual_casting": {
+            "requirements": "destruction_20,_novice_destruction",
+            "description": "dual_casting_a_destruction_spell_overcharges_the_effects_into_an_even_more_powerful_version"
+        },
+        "apprentice_destruction": {
+            "requirements": "destruction_25,_novice_destruction",
+            "description": "cast_apprentice_level_destruction_spells_for_half_magicka"
+        },
+        "augmented_flames_(2)": {
+            "requirements": "destruction_30/60,_novice_destruction",
+            "description": "fire_spells_do_25%_more_damage_(50%_for_second_rank)_(affects_all_fire_weapon_enchantments,_not_just_self-enchanted_ones.)"
+        },
+        "augmented_frost_(2)": {
+            "requirements": "destruction_30/60,_novice_destruction",
+            "description": "frost_spells_do_25%_more_damage_(50%_for_second_rank)_(affects_all_frost_weapon_enchantments,_not_just_self-enchanted_ones.)"
+        },
+        "augmented_shock_(2)": {
+            "requirements": "destruction_30/60,_novice_destruction",
+            "description": "shock_spells_do_25%_more_damage_(50%_for_second_rank)_(affects_all_shock_weapon_enchantments,_not_just_self-enchanted_ones.)"
+        },
+        "impact": {
+            "requirements": "destruction_40,_destruction_dual_casting",
+            "description": "most_destruction_spells_will_stagger_an_opponent_when_dual_cast"
+        },
+        "rune_master": {
+            "requirements": "destruction_40,_apprentice_destruction",
+            "description": "can_place_runes_five_times_farther_away"
+        },
+        "adept_destruction": {
+            "requirements": "destruction_50,_apprentice_destruction",
+            "description": "cast_adept_level_destruction_spells_for_half_magicka"
+        },
+        "intense_flames": {
+            "requirements": "destruction_50,_augmented_flames",
+            "description": "fire_damage_causes_targets_to_flee_if_their_health_is_low"
+        },
+        "deep_freeze": {
+            "requirements": "destruction_60,_augmented_frost",
+            "description": "frost_damage_paralyzes_targets_if_their_health_is_low"
+        },
+        "disintegrate": {
+            "requirements": "destruction_70,_augmented_shock",
+            "description": "shock_damage_disintegrates_targets_if_their_health_is_low"
+        },
+        "expert_destruction": {
+            "requirements": "destruction_75,_adept_destruction",
+            "description": "cast_expert_level_destruction_spells_for_half_magicka"
+        },
+        "master_destruction": {
+            "requirements": "destruction_100,_expert_destruction",
+            "description": "cast_master_level_destruction_spells_for_half_magicka"
+        }
+    }
+}

@@ -1,0 +1,124 @@
+{
+    "spells": {
+        "novice_.28skill_level_0.29": {
+            "candlelight": {
+                "description": "creates_a_hovering_light_that_lasts_for_60_seconds.",
+                "magickabasecost": "21"
+            },
+            "equilibrium": {
+                "description": "convert_health_into_magicka_at_a_rate_of_25_points_per_second._caster_can_be_killed_by_this_effect.",
+                "magickabasecost": "0_(25_health_per_second)"
+            },
+            "oakflesh": {
+                "description": "improves_the_caster's_armor_rating_by_40_points_for_60_seconds.",
+                "magickabasecost": "103"
+            }
+        },
+        "apprentice_.28skill_level_25.29": {
+            "magelight": {
+                "description": "ball_of_light_that_lasts_60_seconds_and_sticks_where_it_strikes.",
+                "magickabasecost": "84"
+            },
+            "stoneflesh": {
+                "description": "improves_the_caster's_armor_rating_by_60_points_for_60_seconds.",
+                "magickabasecost": "194"
+            }
+        },
+        "adept_.28skill_level_50.29": {
+            "ash_shell_dr": {
+                "description": "targets_that_fail_to_resist_are_immobilized_in_hardened_ash_for_30_seconds.",
+                "magickabasecost": "149_per_second"
+            },
+            "detect_life": {
+                "description": "nearby_living_creatures,_(but_not_undead,_machines,_or_daedra)_can_be_seen_through_walls.",
+                "magickabasecost": "100_per_second"
+            },
+            "ironflesh": {
+                "description": "improves_the_caster's_armor_rating_by_80_points_for_60_seconds.",
+                "magickabasecost": "266"
+            },
+            "telekinesis": {
+                "description": "can_pull_an_object_to_you_from_distance._add_it_to_your_inventory_or_throw_it.",
+                "magickabasecost": "170_per_second"
+            },
+            "transmute": {
+                "description": "transmute_one_piece_of_unrefined_iron_ore_to_silver,_or_silver_ore_to_gold,_if_the_caster_is_carrying_any.",
+                "magickabasecost": "100"
+            },
+            "waterbreathing": {
+                "description": "can_breathe_under_water_for_60_seconds.",
+                "magickabasecost": "222"
+            }
+        },
+        "expert_.28skill_level_75.29": {
+            "ash_rune_dr": {
+                "description": "cast_on_a_nearby_surface,_it_explodes_when_enemies_are_nearby,_immobilizing_them_in_hardened_ash_for_30_seconds.",
+                "magickabasecost": "248"
+            },
+            "detect_dead": {
+                "description": "nearby_dead_can_be_seen_through_walls.",
+                "magickabasecost": "148_per_second"
+            },
+            "ebonyflesh": {
+                "description": "improves_the_caster's_armor_rating_by_100_points_for_60_seconds.",
+                "magickabasecost": "341"
+            },
+            "paralyze": {
+                "description": "targets_that_fail_to_resist_are_paralyzed_for_10_seconds.",
+                "magickabasecost": "450"
+            }
+        },
+        "master_.28skill_level_100.29": {
+            "dragonhide": {
+                "description": "caster_ignores_80%_of_all_physical_damage_for_30_seconds.",
+                "magickabasecost": "837"
+            },
+            "mass_paralysis": {
+                "description": "all_targets_in_the_area_that_fail_to_resist_are_paralyzed_for_15_seconds.",
+                "magickabasecost": "937"
+            }
+        }
+    },
+    "perks": {
+        "novice_alteration": {
+            "requirements": "none",
+            "description": "cast_novice_level_alteration_spells_for_half_magicka"
+        },
+        "alteration_dual_casting": {
+            "requirements": "alteration_20,_novice_alteration",
+            "description": "dual_casting_an_alteration_spell_overcharges_the_effects_into_an_even_more_powerful_version"
+        },
+        "apprentice_alteration": {
+            "requirements": "alteration_25,_novice_alteration",
+            "description": "cast_apprentice_level_alteration_spells_for_half_magicka"
+        },
+        "mage_armor_(3)": {
+            "requirements": "alteration_30/50/70,_apprentice_alteration",
+            "description": "protection_spells_like_stoneflesh_are_twice_as_strong_if_not_wearing_armor_(+0.5_per_additional_rank)"
+        },
+        "magic_resistance_(3)": {
+            "requirements": "alteration_30/50/70,_apprentice_alteration",
+            "description": "blocks_10%/20%/30%_of_a_spells_effect.\nmagic_resistance_does_not_stop_friendly_spells_from_affecting_the_caster.\nsee_also:_breton,_agent_of_mara_and_the_lord_stone_for_a_method_of_achieving_85%_resistance_without_requiring_any_gear."
+        },
+        "adept_alteration": {
+            "requirements": "alteration_50,_apprentice_alteration",
+            "description": "cast_adept_level_alteration_spells_for_half_magicka"
+        },
+        "stability": {
+            "requirements": "alteration_70,_adept_alteration",
+            "description": "alteration_spells_have_greater_duration_(+50%)"
+        },
+        "expert_alteration": {
+            "requirements": "alteration_75,_adept_alteration",
+            "description": "cast_expert_level_alteration_spells_for_half_magicka"
+        },
+        "atronach": {
+            "requirements": "alteration_100,_expert_alteration",
+            "description": "grants_30%_spell_absorption\nspell_absorption_will_block_friendly_spells_as_well_as_hostile_ones."
+        },
+        "master_alteration": {
+            "requirements": "alteration_100,_expert_alteration",
+            "description": "cast_master_level_alteration_spells_for_half_magicka"
+        }
+    }
+}

@@ -1,0 +1,127 @@
+{
+    "perks": {
+        "the_mage": {
+            "enchanter_(5)": {
+                "requirements": "enchanting_0/20/40/60/80",
+                "description": "new_enchantments_are_20/40/60/80/100%_stronger_(+20%_per_rank)"
+            },
+            "soul_squeezer": {
+                "requirements": "enchanting_20enchanter",
+                "description": "soul_gems_provide_extra_magicka_for_recharging"
+            },
+            "fire_enchanter": {
+                "requirements": "enchanting_30enchanter",
+                "description": "fire_enchantments_on_weapons_and_armor_are_25%_stronger"
+            },
+            "soul_siphon": {
+                "requirements": "enchanting_40soul_squeezer",
+                "description": "death_blows_to_creatures,_but_not_people,_trap_5%_of_the_victim's_soul,_recharging_the_weapon"
+            },
+            "frost_enchanter": {
+                "requirements": "enchanting_40fire_enchanter",
+                "description": "frost_enchantments_on_weapons_and_armor_are_25%_stronger"
+            },
+            "insightful_enchanter": {
+                "requirements": "enchanting_50enchanter",
+                "description": "skill_enchantments_on_armor_are_25%_stronger"
+            },
+            "storm_enchanter": {
+                "requirements": "enchanting_50frost_enchanter",
+                "description": "shock_enchantments_on_weapons_and_armor_are_25%_stronger"
+            },
+            "corpus_enchanter": {
+                "requirements": "enchanting_70insightful_enchanter",
+                "description": "health,_magicka_and_stamina_enchantments_on_armor_are_25%_stronger"
+            },
+            "extra_effect": {
+                "requirements": "enchanting_100storm_enchanter_or_corpus_enchanter",
+                "description": "can_put_two_enchantments_on_the_same_item"
+            }
+        },
+        "the_warrior": {
+            "overdraw_(5)": {
+                "requirements": "archery_any/20/40/60/80",
+                "description": "bows_do_20%_more_damage_(+20%_per_additional_rank)",
+                "id": "000babed0007934a0007934b0007934d00079354"
+            },
+            "eagle_eye": {
+                "requirements": "archery_30,_overdraw",
+                "description": "pressing_block_while_aiming_will_zoom_in_your_view",
+                "id": "00058f61"
+            },
+            "critical_shot_(3)": {
+                "requirements": "archery_30/60/90,_overdraw",
+                "description": "10%_chance_of_a_critical_hit_that_does_extra_damage_(+5%_chance_and_+25%_critical_damage_per_additional_rank)",
+                "id": "00105f1c00105f1e00105f1f"
+            },
+            "steady_hand_(2)": {
+                "requirements": "archery_40/60,_eagle_eye",
+                "description": "zooming_in_with_a_bow_slows_time_by_25%_(50%_for_second_rank)",
+                "id": "00103ada00103adb"
+            },
+            "power_shot": {
+                "requirements": "archery_50,_eagle_eye",
+                "description": "arrows_stagger_all_but_the_largest_opponents_50%_of_the_time",
+                "id": "00058f62"
+            },
+            "hunter's_discipline": {
+                "requirements": "archery_50,_critical_shot",
+                "description": "recover_twice_as_many_arrows_from_dead_bodies",
+                "id": "00051b12"
+            },
+            "ranger": {
+                "requirements": "archery_60,_hunter's_discipline",
+                "description": "able_to_move_faster_with_a_drawn_bow",
+                "id": "00058f63"
+            },
+            "quick_shot": {
+                "requirements": "archery_70,_power_shot",
+                "description": "can_draw_a_bow_30%_faster",
+                "id": "00105f19"
+            },
+            "bullseye": {
+                "requirements": "archery_100,_quick_shot_or_ranger",
+                "description": "15%_chance_of_paralyzing_the_target_for_a_few_seconds",
+                "id": "00058f64"
+            }
+        },
+        "the_thief": {
+            "alchemist_(5)": {
+                "requirements": "alchemy_0/_20/_40/_60/_80",
+                "description": "potions_and_poisons_are_20%_/_40%_/_60%_/_80%_/_100%_stronger."
+            },
+            "physician": {
+                "requirements": "alchemy_20,_alchemist",
+                "description": "potions_you_mix_that_restore_health_or_stamina_are_25%_more_powerful."
+            },
+            "poisoner": {
+                "requirements": "alchemy_30,_physician",
+                "description": "poisons_you_mix_are_25%_more_effective."
+            },
+            "benefactor": {
+                "requirements": "alchemy_30,_physician",
+                "description": "potions_you_mix_with_beneficial_effects_have_an_additional_25%_greater_magnitude."
+            },
+            "experimenter_(3)": {
+                "requirements": "alchemy_50/_70/_90,_benefactor",
+                "description": "eating_an_ingredient_reveals_the_first_two_/_three_/_four_effects."
+            },
+            "concentrated_poison": {
+                "requirements": "alchemy_60,_poisoner",
+                "description": "poisons_applied_to_weapons_last_for_twice_as_many_hits."
+            },
+            "green_thumb": {
+                "requirements": "alchemy_70,_concentrated_poison",
+                "description": "two_ingredients_are_gathered_from_plants_(description_is_misleading_-_two_ingredients_or_food_items_are_gathered_from_any_static_harvest-able_object_-_be_it_plant,_fungi,_hanging_fish_or_meat,_egg_clusters,_etc.)_known_exception:_nirnroot_(has_only_1_root)."
+            },
+            "snakeblood": {
+                "requirements": "alchemy_80,_concentrated_poison,_experimenter",
+                "description": "50%_resistance_to_all_poisons."
+            },
+            "purity": {
+                "requirements": "alchemy_100,_snakeblood",
+                "description": "all_negative_effects_are_removed_from_created_potions_while_all_positive_effects_are_removed_from_created_poisons."
+            }
+        }
+    }
+}

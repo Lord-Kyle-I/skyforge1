@@ -1,0 +1,2561 @@
+{
+    "headgear": {
+        "light": {
+            "ancient_shrouded_cowl": {
+                "armor": "15",
+                "encumbrance": "1",
+                "coin": "1199",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000e1f17"
+            },
+            "blackguard's_hood_dr": {
+                "armor": "18",
+                "encumbrance": "2",
+                "coin": "1745",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "xx02ad31"
+            },
+            "chitin_helmet_dr": {
+                "armor": "13.5",
+                "encumbrance": "1",
+                "coin": "125",
+                "upgrade": "chitin_plate",
+                "perk": "elven",
+                "itemid": "xx01cd89"
+            },
+            "dawnguard_helmet_dg": {
+                "armor": "16",
+                "encumbrance": "1.5",
+                "coin": "100",
+                "upgrade": "steel_ingot",
+                "perk": "advanced",
+                "itemid": "xx01989e"
+            },
+            "deathbrand_helm_dr": {
+                "armor": "16.5",
+                "encumbrance": "2",
+                "coin": "2433",
+                "upgrade": "stalhrim",
+                "perk": "ebony",
+                "itemid": "xx02401d"
+            },
+            "dragonscale_helmet": {
+                "armor": "17",
+                "encumbrance": "4",
+                "coin": "750",
+                "upgrade": "dragon_scales",
+                "perk": "dragon",
+                "itemid": "00013940"
+            },
+            "elven_helmet": {
+                "armor": "14",
+                "encumbrance": "1",
+                "coin": "110",
+                "upgrade": "refined_moonstone",
+                "perk": "elven",
+                "itemid": "0001391d"
+            },
+            "elven_light_helmet": {
+                "armor": "14",
+                "encumbrance": "1",
+                "coin": "60",
+                "upgrade": "refined_moonstone",
+                "perk": "elven",
+                "itemid": "00105f12"
+            },
+            "falkreath_guard's_helmet": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "35",
+                "upgrade": "iron_ingot",
+                "perk": "none",
+                "itemid": "00021619"
+            },
+            "forsworn_headdress": {
+                "armor": "14",
+                "encumbrance": "2",
+                "coin": "50",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000eafd0"
+            },
+            "fur_helmet": {
+                "armor": "11",
+                "encumbrance": "1",
+                "coin": "23",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "0006f39e"
+            },
+            "glass_helmet": {
+                "armor": "16",
+                "encumbrance": "2",
+                "coin": "450",
+                "upgrade": "refined_malachite",
+                "perk": "glass",
+                "itemid": "0001393b"
+            },
+            "guild_master's_hood": {
+                "armor": "16",
+                "encumbrance": "3",
+                "coin": "1252",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000e35d9"
+            },
+            "helmet_of_the_old_gods": {
+                "armor": "12",
+                "encumbrance": "1",
+                "coin": "345",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000eafd1"
+            },
+            "hide_helmet": {
+                "armor": "10",
+                "encumbrance": "2",
+                "coin": "25",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00013913"
+            },
+            "hjaalmarch_guard's_helmet": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "35",
+                "upgrade": "iron_ingot",
+                "perk": "none",
+                "itemid": "0002161b"
+            },
+            "imperial_light_helmet": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "35",
+                "upgrade": "steel_ingot",
+                "perk": "none",
+                "itemid": "00013edb"
+            },
+            "krosis": {
+                "armor": "21",
+                "encumbrance": "5",
+                "coin": "1615",
+                "upgrade": "iron_ingot",
+                "perk": "daedric",
+                "itemid": "00061cb9"
+            },
+            "leather_helmet": {
+                "armor": "12",
+                "encumbrance": "2",
+                "coin": "60",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00013922"
+            },
+            "linwe's_hood": {
+                "armor": "16",
+                "encumbrance": "2",
+                "coin": "563",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00108546"
+            },
+            "markarth_guard's_helmet": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "35",
+                "upgrade": "iron_ingot",
+                "perk": "none",
+                "itemid": "00021613"
+            },
+            "miraak_dr": {
+                "armor": "varies",
+                "encumbrance": "9",
+                "coin": "varies",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "level_1\u201344:_xx039d2blevel_45\u201359:_xx039d2elevel_60+:_xx039d2f"
+            },
+            "morag_tong_hood_dr": {
+                "armor": "12",
+                "encumbrance": "1.5",
+                "coin": "2",
+                "upgrade": "leather",
+                "perk": "advanced",
+                "itemid": "xx0292ae"
+            },
+            "morokei": {
+                "armor": "5",
+                "encumbrance": "4",
+                "coin": "637",
+                "upgrade": "refined_moonstone",
+                "perk": "daedric",
+                "itemid": "00061c8b"
+            },
+            "nightingale_hood": {
+                "armor": "15",
+                "encumbrance": "2",
+                "coin": "969",
+                "upgrade": "void_salts",
+                "perk": "none",
+                "itemid": "000fcc12"
+            },
+            "noster's_helmet": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "35",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "0006fe72"
+            },
+            "pale_guard's_helmet": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "35",
+                "upgrade": "iron_ingot",
+                "perk": "none",
+                "itemid": "0002161f"
+            },
+            "penitus_oculatus_helmet": {
+                "armor": "11",
+                "encumbrance": "1",
+                "coin": "35",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000d3eaa"
+            },
+            "riften_guard's_helmet": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "35",
+                "upgrade": "iron_ingot",
+                "perk": "none",
+                "itemid": "00021622"
+            },
+            "scaled_helmet": {
+                "armor": "14",
+                "encumbrance": "2",
+                "coin": "175",
+                "upgrade": "corundum_ingot",
+                "perk": "advanced",
+                "itemid": "0001b3a1"
+            },
+            "shrouded_cowl": {
+                "armor": "13",
+                "encumbrance": "2",
+                "coin": "667",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000d2842"
+            },
+            "shrouded_cowl_maskless": {
+                "armor": "13",
+                "encumbrance": "2",
+                "coin": "667",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "0005abc4"
+            },
+            "solitude_guard's_helmet": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "35",
+                "upgrade": "iron_ingot",
+                "perk": "none",
+                "itemid": "000c7f5c"
+            },
+            "skaal_hat_dr": {
+                "armor": "6",
+                "encumbrance": "1.5",
+                "coin": "400",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "xx039114"
+            },
+            "stalhrim_light_helmet_dr": {
+                "armor": "16.5",
+                "encumbrance": "2",
+                "coin": "465",
+                "upgrade": "stalhrim",
+                "perk": "ebony",
+                "itemid": "xx01cda3"
+            },
+            "stormcloak_helmet": {
+                "armor": "10",
+                "encumbrance": "2",
+                "coin": "12",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000a6d79"
+            },
+            "stormcloak_officer_helmet": {
+                "armor": "12",
+                "encumbrance": "2",
+                "coin": "15",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00086985"
+            },
+            "thieves_guild_hood": {
+                "armor": "13",
+                "encumbrance": "1.5",
+                "coin": "551",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000d3ac5"
+            },
+            "torturer's_hood": {
+                "armor": "13",
+                "encumbrance": "1",
+                "coin": "10",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000ee5c0"
+            },
+            "volsung": {
+                "armor": "21",
+                "encumbrance": "5",
+                "coin": "4611",
+                "upgrade": "corundum_ingot",
+                "perk": "daedric",
+                "itemid": "00061cab"
+            },
+            "winterhold_guard's_helmet": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "35",
+                "upgrade": "iron_ingot",
+                "perk": "none",
+                "itemid": "0002161d"
+            },
+            "whiterun_guard's_helmet": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "35",
+                "upgrade": "iron_ingot",
+                "perk": "none",
+                "itemid": "00021615"
+            },
+            "wooden_mask": {
+                "armor": "1",
+                "encumbrance": "2",
+                "coin": "51",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "00061cca"
+            },
+            "worn_shrouded_cowl": {
+                "armor": "8",
+                "encumbrance": "2",
+                "coin": "50",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "0010eb5d"
+            }
+        },
+        "heavy": {
+            "ahzidal_dr": {
+                "armor": "23",
+                "encumbrance": "9",
+                "coin": "500",
+                "upgrade": "ebony_ingot",
+                "perk": "daedric",
+                "itemid": "xx0240fe"
+            },
+            "ahzidal's_helm_of_vision_dr": {
+                "armor": "19",
+                "encumbrance": "6",
+                "coin": "1250",
+                "upgrade": "steel_ingot",
+                "perk": "advanced",
+                "itemid": "xx01db98"
+            },
+            "ancient_helmet_of_the_unburned": {
+                "armor": "15",
+                "encumbrance": "4",
+                "coin": "841",
+                "upgrade": "iron_ingot",
+                "perk": "daedric",
+                "itemid": "000f494e"
+            },
+            "ancient_nord_helmet": {
+                "armor": "15",
+                "encumbrance": "4",
+                "coin": "60",
+                "upgrade": "iron_ingot",
+                "perk": "daedric",
+                "itemid": "00056a9e"
+            },
+            "blades_helmet": {
+                "armor": "18",
+                "encumbrance": "12",
+                "coin": "200",
+                "upgrade": "steel_ingot",
+                "perk": "none",
+                "itemid": "0004b28f"
+            },
+            "bonemold_helmet_dr": {
+                "armor": "17",
+                "encumbrance": "4.5",
+                "coin": "135",
+                "upgrade": "bone_meal",
+                "perk": "steel",
+                "itemid": "xx01cd95"
+            },
+            "chitin_heavy_helmet_dr": {
+                "armor": "19",
+                "encumbrance": "5",
+                "coin": "135",
+                "upgrade": "chitin_plate",
+                "perk": "elven",
+                "itemid": "xx01cd8c"
+            },
+            "cultist_mask_dr": {
+                "armor": "17",
+                "encumbrance": "5",
+                "coin": "50",
+                "upgrade": "steel_ingot",
+                "perk": "none",
+                "itemid": "xx037b88"
+            },
+            "daedric_helmet": {
+                "armor": "23",
+                "encumbrance": "15",
+                "coin": "1600",
+                "upgrade": "ebony_ingot",
+                "perk": "daedric",
+                "itemid": "0001396d"
+            },
+            "dawnguard_full_helmet_dg": {
+                "armor": "18",
+                "encumbrance": "10",
+                "coin": "220",
+                "upgrade": "steel_ingot",
+                "perk": "advanced",
+                "itemid": "xx0050d0"
+            },
+            "dragonplate_helmet": {
+                "armor": "22",
+                "encumbrance": "8",
+                "coin": "1050",
+                "upgrade": "dragon_scales",
+                "perk": "dragon",
+                "itemid": "00013969"
+            },
+            "dukaan_dr": {
+                "armor": "23",
+                "encumbrance": "9",
+                "coin": "500",
+                "upgrade": "ebony_ingot",
+                "perk": "daedric",
+                "itemid": "xx0240ff"
+            },
+            "dwarven_helmet": {
+                "armor": "18",
+                "encumbrance": "12",
+                "coin": "200",
+                "upgrade": "dwarven_metal_ingot",
+                "perk": "dwarven",
+                "itemid": "0001394f"
+            },
+            "ebony_helmet": {
+                "armor": "21",
+                "encumbrance": "10",
+                "coin": "750",
+                "upgrade": "ebony_ingot",
+                "perk": "ebony",
+                "itemid": "00013963"
+            },
+            "falmer_hardened_helm_dg": {
+                "armor": "18",
+                "encumbrance": "10",
+                "coin": "150",
+                "upgrade": "chaurus_chitin",
+                "perk": "advanced",
+                "itemid": "xx00e8e0"
+            },
+            "falmer_heavy_helm_dg": {
+                "armor": "21",
+                "encumbrance": "8",
+                "coin": "600",
+                "upgrade": "chaurus_chitin",
+                "perk": "advanced",
+                "itemid": "xx0023eb"
+            },
+            "falmer_helmet": {
+                "armor": "10",
+                "encumbrance": "5",
+                "coin": "25",
+                "upgrade": "chaurus_chitin",
+                "perk": "steel_or_advanced_dg",
+                "itemid": "0004c3cb"
+            },
+            "helm_of_yngol": {
+                "armor": "21",
+                "encumbrance": "8",
+                "coin": "565",
+                "upgrade": "steel_ingot",
+                "perk": "advanced",
+                "itemid": "000295f3"
+            },
+            "helm_of_winterhold": {
+                "armor": "17",
+                "encumbrance": "5",
+                "coin": "125",
+                "upgrade": "steel_ingot",
+                "perk": "steel",
+                "itemid": "000940d5"
+            },
+            "hevnoraak": {
+                "armor": "23",
+                "encumbrance": "9",
+                "coin": "891",
+                "upgrade": "iron_ingot",
+                "perk": "daedric",
+                "itemid": "00061cc1"
+            },
+            "imperial_helmet": {
+                "armor": "15",
+                "encumbrance": "5",
+                "coin": "50",
+                "upgrade": "steel_ingot",
+                "perk": "steel",
+                "itemid": "00013edc"
+            },
+            "imperial_helmet_(closed)": {
+                "armor": "18",
+                "encumbrance": "5",
+                "coin": "30",
+                "upgrade": "steel_ingot",
+                "perk": "steel",
+                "itemid": "0009610d"
+            },
+            "imperial_officer's_helmet": {
+                "armor": "17",
+                "encumbrance": "4",
+                "coin": "30",
+                "upgrade": "steel_ingot",
+                "perk": "steel",
+                "itemid": "000136cf"
+            },
+            "improved_bonemold_helmet_dr": {
+                "armor": "18",
+                "encumbrance": "11",
+                "coin": "135",
+                "upgrade": "2_bone_meal",
+                "perk": "steel",
+                "itemid": "xx03ab23"
+            },
+            "iron_helmet": {
+                "armor": "15",
+                "encumbrance": "5",
+                "coin": "60",
+                "upgrade": "iron_ingot",
+                "perk": "none",
+                "itemid": "00012e4d"
+            },
+            "the_jagged_crown": {
+                "armor": "23",
+                "encumbrance": "9",
+                "coin": "5000",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "000da750"
+            },
+            "konahrik": {
+                "armor": "24",
+                "encumbrance": "7",
+                "coin": "3200",
+                "upgrade": "gold_ingot",
+                "perk": "daedric",
+                "itemid": "00061cd6"
+            },
+            "masque_of_clavicus_vile": {
+                "armor": "23",
+                "encumbrance": "7",
+                "coin": "1277",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "000d2846"
+            },
+            "miraak_dr": {
+                "armor": "varies",
+                "encumbrance": "9",
+                "coin": "varies",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "level_1\u201344:_xx039fa1level_45\u201359:_xx039fa2level_60+:_xx039fa3"
+            },
+            "nahkriin": {
+                "armor": "23",
+                "encumbrance": "9",
+                "coin": "2173",
+                "upgrade": "ebony_ingot",
+                "perk": "daedric",
+                "itemid": "00061ca5"
+            },
+            "nordic_carved_helmet_dr": {
+                "armor": "20",
+                "encumbrance": "7",
+                "coin": "550",
+                "upgrade": "quicksilver_ingot",
+                "perk": "advanced",
+                "itemid": "xx01cd99"
+            },
+            "orcish_helmet": {
+                "armor": "20",
+                "encumbrance": "8",
+                "coin": "500",
+                "upgrade": "orichalcum_ingot",
+                "perk": "orcish",
+                "itemid": "00013959"
+            },
+            "otar": {
+                "armor": "23",
+                "encumbrance": "9",
+                "coin": "1521",
+                "upgrade": "refined_malachite",
+                "perk": "daedric",
+                "itemid": "00061cc2"
+            },
+            "rahgot": {
+                "armor": "23",
+                "encumbrance": "9",
+                "coin": "962",
+                "upgrade": "orichalcum_ingot",
+                "perk": "daedric",
+                "itemid": "00061cc0"
+            },
+            "shellbug_helmet_dg": {
+                "armor": "22",
+                "encumbrance": "6",
+                "coin": "600",
+                "upgrade": "shellbug_chitin",
+                "perk": "advanced",
+                "itemid": "xx012e8a"
+            },
+            "stalhrim_helm_dr": {
+                "armor": "22",
+                "encumbrance": "7",
+                "coin": "1135",
+                "upgrade": "stalhrim",
+                "perk": "ebony",
+                "itemid": "xx01cda1"
+            },
+            "steel_helmet": {
+                "armor": "17",
+                "encumbrance": "5",
+                "coin": "125",
+                "upgrade": "steel_ingot",
+                "perk": "steel",
+                "itemid": "00013954"
+            },
+            "steel_horned_helmet": {
+                "armor": "17",
+                "encumbrance": "5",
+                "coin": "125",
+                "upgrade": "steel_ingot",
+                "perk": "steel",
+                "itemid": "000f6f24"
+            },
+            "steel_plate_helmet": {
+                "armor": "19",
+                "encumbrance": "6",
+                "coin": "300",
+                "upgrade": "corundum_ingot",
+                "perk": "advanced",
+                "itemid": "0001395e"
+            },
+            "visage_of_mzund_dr": {
+                "armor": "24",
+                "encumbrance": "12",
+                "coin": "1542",
+                "upgrade": "dwarven_metal_ingot",
+                "perk": "dwarven",
+                "itemid": "xx038add"
+            },
+            "vokun": {
+                "armor": "23",
+                "encumbrance": "9",
+                "coin": "2182",
+                "upgrade": "steel_ingot",
+                "perk": "daedric",
+                "itemid": "00061cc9"
+            },
+            "wolf_helmet": {
+                "armor": "17",
+                "encumbrance": "4",
+                "coin": "125",
+                "upgrade": "steel_ingot",
+                "perk": "steel",
+                "itemid": "0004c3d0"
+            },
+            "zahkriisos_dr": {
+                "armor": "23",
+                "encumbrance": "9",
+                "coin": "500",
+                "upgrade": "ebony_ingot",
+                "perk": "daedric",
+                "itemid": "xx024037"
+            }
+        }
+    },
+    "cuirasses": {
+        "light_2": {
+            "ancient_falmer_cuirass_dg": {
+                "armor": "38",
+                "encumbrance": "7",
+                "coin": "900",
+                "upgrade": "refined_moonstone",
+                "perk": "elven",
+                "itemid": "xx00c816"
+            },
+            "ancient_shrouded_armor": {
+                "armor": "33",
+                "encumbrance": "5",
+                "coin": "617",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000e1f17"
+            },
+            "armor_of_the_old_gods": {
+                "armor": "24",
+                "encumbrance": "3",
+                "coin": "661",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000eafd0"
+            },
+            "blackguard's_armor_dr": {
+                "armor": "33",
+                "encumbrance": "7",
+                "coin": "2079",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "xx02ad33"
+            },
+            "chitin_armor_dr": {
+                "armor": "30",
+                "encumbrance": "4",
+                "coin": "240",
+                "upgrade": "chitin_plate",
+                "perk": "elven",
+                "itemid": "xx01cd87"
+            },
+            "dawnguard_armor_dg": {
+                "armor": "29",
+                "encumbrance": "6",
+                "coin": "220",
+                "upgrade": "steel_ingot",
+                "perk": "advanced",
+                "itemid": "red:_xx00f3fbgray:_xx00f402brown:_xx00f404"
+            },
+            "deathbrand_armor_dr": {
+                "armor": "39",
+                "encumbrance": "7",
+                "coin": "2433",
+                "upgrade": "stalhrim",
+                "perk": "ebony",
+                "itemid": "xx20401b"
+            },
+            "dragonscale_armor": {
+                "armor": "41",
+                "encumbrance": "10",
+                "coin": "1500",
+                "upgrade": "dragon_scales",
+                "perk": "dragon",
+                "itemid": "0001393e"
+            },
+            "elven_armor": {
+                "armor": "29",
+                "encumbrance": "4",
+                "coin": "225",
+                "upgrade": "refined_moonstone",
+                "perk": "elven",
+                "itemid": "000896a3"
+            },
+            "elven_gilded_armor": {
+                "armor": "35",
+                "encumbrance": "4",
+                "coin": "550",
+                "upgrade": "refined_moonstone",
+                "perk": "elven",
+                "itemid": "0001392a"
+            },
+            "elven_light_armor": {
+                "armor": "26",
+                "encumbrance": "4",
+                "coin": "125",
+                "upgrade": "refined_moonstone",
+                "perk": "elven",
+                "itemid": "00105f12"
+            },
+            "falkreath_guard's_armor": {
+                "armor": "23",
+                "encumbrance": "6",
+                "coin": "75",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "0002151e"
+            },
+            "forsworn_armor": {
+                "armor": "26",
+                "encumbrance": "6",
+                "coin": "100",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000d8d50"
+            },
+            "fur_armor": {
+                "armor": "23",
+                "encumbrance": "6",
+                "coin": "50",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "0006f3930010594b0010594d0010594f"
+            },
+            "glass_armor": {
+                "armor": "38",
+                "encumbrance": "7",
+                "coin": "900",
+                "upgrade": "refined_malachite",
+                "perk": "glass",
+                "itemid": "00013939"
+            },
+            "guild_master's_armor": {
+                "armor": "38",
+                "encumbrance": "10",
+                "coin": "1779",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000e35d7"
+            },
+            "hide_armor": {
+                "armor": "20",
+                "encumbrance": "5",
+                "coin": "50",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00013911"
+            },
+            "hjaalmarch_guard's_armor": {
+                "armor": "23",
+                "encumbrance": "6",
+                "coin": "75",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00021520"
+            },
+            "imperial_light_armor": {
+                "armor": "23",
+                "encumbrance": "6",
+                "coin": "75",
+                "upgrade": "steel_ingot",
+                "perk": "none",
+                "itemid": "ff0017b0"
+            },
+            "linwe's_armor": {
+                "armor": "31",
+                "encumbrance": "8",
+                "coin": "368",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00108544"
+            },
+            "leather_armor": {
+                "armor": "26",
+                "encumbrance": "6",
+                "coin": "125",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "0003619e"
+            },
+            "markarth_guard's_armor": {
+                "armor": "23",
+                "encumbrance": "6",
+                "coin": "75",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00021508"
+            },
+            "morag_tong_armor_dr": {
+                "armor": "26",
+                "encumbrance": "5",
+                "coin": "150",
+                "upgrade": "leather",
+                "perk": "advanced",
+                "itemid": "xx0292ac"
+            },
+            "nightingale_armor": {
+                "armor": "34",
+                "encumbrance": "12",
+                "coin": "1553",
+                "upgrade": "void_salts",
+                "perk": "none",
+                "itemid": "000fcc0c"
+            },
+            "pale_guard's_armor": {
+                "armor": "23",
+                "encumbrance": "6",
+                "coin": "75",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00021525"
+            },
+            "penitus_oculatus_armor": {
+                "armor": "23",
+                "encumbrance": "6",
+                "coin": "75",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000d3ea0"
+            },
+            "riften_guard's_armor": {
+                "armor": "23",
+                "encumbrance": "6",
+                "coin": "75",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00021507"
+            },
+            "savior's_hide": {
+                "armor": "26",
+                "encumbrance": "6",
+                "coin": "2679",
+                "upgrade": "leather",
+                "perk": "ebony",
+                "itemid": "0002ac61"
+            },
+            "scaled_armor": {
+                "armor": "32",
+                "encumbrance": "6",
+                "coin": "350",
+                "upgrade": "corundum_ingot",
+                "perk": "advanced",
+                "itemid": "0001b3a3"
+            },
+            "scaled_horn_armor": {
+                "armor": "32",
+                "encumbrance": "6",
+                "coin": "350",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "0001b3a4"
+            },
+            "shrouded_armor": {
+                "armor": "29",
+                "encumbrance": "7",
+                "coin": "373",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000d2844"
+            },
+            "skaal_coat_dr": {
+                "armor": "26",
+                "encumbrance": "5",
+                "coin": "100",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "xx03910e"
+            },
+            "solitude_guard's_armor": {
+                "armor": "23",
+                "encumbrance": "6",
+                "coin": "75",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000c7f5b"
+            },
+            "stalhrim_light_armor_dr": {
+                "armor": "39",
+                "encumbrance": "7",
+                "coin": "925",
+                "upgrade": "stalhrim",
+                "perk": "ebony",
+                "itemid": "xx01cda2"
+            },
+            "stormcloak_cuirass": {
+                "armor": "23",
+                "encumbrance": "8",
+                "coin": "10",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000a6d7b"
+            },
+            "stormcloak_officer_armor": {
+                "armor": "27",
+                "encumbrance": "8",
+                "coin": "35",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "0008697e"
+            },
+            "studded_armor": {
+                "armor": "23",
+                "encumbrance": "6",
+                "coin": "75",
+                "upgrade": "iron_ingot",
+                "perk": "none",
+                "itemid": "0001b3a2"
+            },
+            "studded_imperial_armor": {
+                "armor": "23",
+                "encumbrance": "6",
+                "coin": "125",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "00013ed8"
+            },
+            "thieves_guild_armor": {
+                "armor": "33",
+                "encumbrance": "7",
+                "coin": "665",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000d3ac3"
+            },
+            "vampire_armor_dg": {
+                "armor": "25",
+                "encumbrance": "5",
+                "coin": "175",
+                "upgrade": "leather",
+                "perk": "advanced",
+                "itemid": "gray:_xx0142c7light_gray:_xx0191f2red:_xx0191f3"
+            },
+            "vampire_royal_armor_dg": {
+                "armor": "30",
+                "encumbrance": "9",
+                "coin": "250",
+                "upgrade": "leather",
+                "perk": "advanced",
+                "itemid": "0200b5db"
+            },
+            "whiterun_guard's_armor": {
+                "armor": "23",
+                "encumbrance": "6",
+                "coin": "75",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "0002150d"
+            },
+            "winterhold_guard's_armor": {
+                "armor": "23",
+                "encumbrance": "6",
+                "coin": "75",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00021522"
+            },
+            "worn_shrouded_armor": {
+                "armor": "20",
+                "encumbrance": "6",
+                "coin": "80",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "0010eb5b"
+            }
+        },
+        "heavy_2": {
+            "ahzidal's_armor_of_retribution_dr": {
+                "armor": "40",
+                "encumbrance": "38",
+                "coin": "2730",
+                "upgrade": "steel_ingot",
+                "perk": "advanced",
+                "itemid": "01db97}}"
+            },
+            "ancient_nord_armor": {
+                "armor": "25",
+                "encumbrance": "28",
+                "coin": "125",
+                "upgrade": "iron_ingot",
+                "perk": "daedric",
+                "itemid": "00018388"
+            },
+            "banded_iron_armor": {
+                "armor": "28",
+                "encumbrance": "35",
+                "coin": "200",
+                "upgrade": "corundum_ingot",
+                "perk": "none",
+                "itemid": "00013948"
+            },
+            "blades_armor": {
+                "armor": "44",
+                "encumbrance": "45",
+                "coin": "400",
+                "upgrade": "steel_ingot",
+                "perk": "none",
+                "itemid": "0004b28b"
+            },
+            "bonemold_armor_dr": {
+                "armor": "32",
+                "encumbrance": "34",
+                "coin": "290",
+                "upgrade": "bone_meal",
+                "perk": "steel",
+                "itemid": "xx01cd93"
+            },
+            "bonemold_guard_armor_dr": {
+                "armor": "32",
+                "encumbrance": "34",
+                "coin": "290",
+                "upgrade": "bone_meal",
+                "perk": "steel",
+                "itemid": "xx037564"
+            },
+            "bonemold_pauldron_armor_dr": {
+                "armor": "32",
+                "encumbrance": "34",
+                "coin": "290",
+                "upgrade": "bone_meal",
+                "perk": "steel",
+                "itemid": "xx037563"
+            },
+            "chitin_heavy_armor_dr": {
+                "armor": "40",
+                "encumbrance": "35",
+                "coin": "650",
+                "upgrade": "chitin_plate",
+                "perk": "elven",
+                "itemid": "xx01cd8a"
+            },
+            "daedric_armor": {
+                "armor": "49",
+                "encumbrance": "50",
+                "coin": "3200",
+                "upgrade": "ebony_ingot",
+                "perk": "daedric",
+                "itemid": "0001396b"
+            },
+            "dawnguard_heavy_armor_dg": {
+                "armor": "34",
+                "encumbrance": "42",
+                "coin": "425",
+                "upgrade": "steel_ingot",
+                "perk": "advanced",
+                "itemid": "brown:_xx00f3f7gray:_xx00f3fa"
+            },
+            "dragonplate_armor": {
+                "armor": "46",
+                "encumbrance": "40",
+                "coin": "2125",
+                "upgrade": "dragon_bone",
+                "perk": "dragon",
+                "itemid": "00013966"
+            },
+            "dwarven_armor": {
+                "armor": "34",
+                "encumbrance": "45",
+                "coin": "400",
+                "upgrade": "dwarven_metal_ingot",
+                "perk": "dwarven",
+                "itemid": "0001394d"
+            },
+            "ebony_armor": {
+                "armor": "43",
+                "encumbrance": "38",
+                "coin": "1500",
+                "upgrade": "ebony_ingot",
+                "perk": "ebony",
+                "itemid": "00013961"
+            },
+            "ebony_mail": {
+                "armor": "45",
+                "encumbrance": "28",
+                "coin": "5000",
+                "upgrade": "ebony_ingot",
+                "perk": "ebony",
+                "itemid": "00052794"
+            },
+            "falmer_hardened_armor_dg": {
+                "armor": "34",
+                "encumbrance": "40",
+                "coin": "250",
+                "upgrade": "chaurus_chitin",
+                "perk": "advanced",
+                "itemid": "xx00e8de"
+            },
+            "falmer_heavy_armor_dg": {
+                "armor": "43",
+                "encumbrance": "35",
+                "coin": "1200",
+                "upgrade": "chaurus_chitin",
+                "perk": "advanced",
+                "itemid": "xx0023e9"
+            },
+            "falmer_armor": {
+                "armor": "31",
+                "encumbrance": "20",
+                "coin": "275",
+                "upgrade": "chaurus_chitin",
+                "perk": "steel_or_advanced_dg",
+                "itemid": "000b83cb"
+            },
+            "general_tullius'_armor": {
+                "armor": "31",
+                "encumbrance": "18",
+                "coin": "65",
+                "upgrade": "steel_ingot",
+                "perk": "none",
+                "itemid": "0005cbfe"
+            },
+            "imperial_armor": {
+                "armor": "25",
+                "encumbrance": "35",
+                "coin": "100",
+                "upgrade": "steel_ingot",
+                "perk": "steel",
+                "itemid": "000136d5"
+            },
+            "improved_bonemold_armor_dr": {
+                "armor": "35",
+                "encumbrance": "43",
+                "coin": "290",
+                "upgrade": "2_bone_meal",
+                "perk": "steel",
+                "itemid": "xx03ab26"
+            },
+            "iron_armor": {
+                "armor": "25",
+                "encumbrance": "30",
+                "coin": "125",
+                "upgrade": "iron_ingot",
+                "perk": "none",
+                "itemid": "00012e49"
+            },
+            "nordic_carved_armor_dr": {
+                "armor": "43",
+                "encumbrance": "37",
+                "coin": "1600",
+                "upgrade": "quicksilver_ingot",
+                "perk": "advanced",
+                "itemid": "xx01cd97"
+            },
+            "orcish_armor": {
+                "armor": "40",
+                "encumbrance": "35",
+                "coin": "1000",
+                "upgrade": "orichalcum_ingot",
+                "perk": "orcish",
+                "itemid": "00013957"
+            },
+            "stalhrim_armor_dr": {
+                "armor": "46",
+                "encumbrance": "38",
+                "coin": "2200",
+                "upgrade": "stalhrim",
+                "perk": "ebony",
+                "itemid": "xx01cd9f"
+            },
+            "steel_armor": {
+                "armor": "31",
+                "encumbrance": "35",
+                "coin": "275",
+                "upgrade": "steel_ingot",
+                "perk": "steel",
+                "itemid": "00013952000f6f22"
+            },
+            "steel_plate_armor": {
+                "armor": "40",
+                "encumbrance": "38",
+                "coin": "625",
+                "upgrade": "corundum_ingot",
+                "perk": "advanced",
+                "itemid": "0001395c"
+            },
+            "wolf_armor": {
+                "armor": "31",
+                "encumbrance": "20",
+                "coin": "55",
+                "upgrade": "steel_ingot",
+                "perk": "steel",
+                "itemid": "000cae15"
+            }
+        }
+    },
+    "boots": {
+        "light_3": {
+            "ancient_falmer_boots_dg": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "190",
+                "upgrade": "refined_moonstone",
+                "perk": "elven",
+                "itemid": "0200c815"
+            },
+            "ancient_shrouded_boots": {
+                "armor": "12",
+                "encumbrance": "0.5",
+                "coin": "355",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000e1f14"
+            },
+            "blackguard's_boots_dr": {
+                "armor": "13",
+                "encumbrance": "2",
+                "coin": "836",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "xx02ad34"
+            },
+            "boots_of_the_old_gods": {
+                "armor": "7",
+                "encumbrance": "1.5",
+                "coin": "1104",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000eafd3"
+            },
+            "chitin_boots_dr": {
+                "armor": "8.5",
+                "encumbrance": "1",
+                "coin": "50",
+                "upgrade": "chitin_plate",
+                "perk": "elven",
+                "itemid": "xx01cd86"
+            },
+            "dawnguard_boots_dg": {
+                "armor": "8",
+                "encumbrance": "1.5",
+                "coin": "25",
+                "upgrade": "steel_ingot",
+                "perk": "advanced",
+                "itemid": "xx00f400"
+            },
+            "deathbrand_boots_dr": {
+                "armor": "11.5",
+                "encumbrance": "2",
+                "coin": "2416",
+                "upgrade": "stalhrim",
+                "perk": "ebony",
+                "itemid": "xx02401a"
+            },
+            "dragonscale_boots": {
+                "armor": "12",
+                "encumbrance": "3",
+                "coin": "300",
+                "upgrade": "dragon_scales",
+                "perk": "dragon",
+                "itemid": "0001393d"
+            },
+            "elven_boots": {
+                "armor": "9",
+                "encumbrance": "1",
+                "coin": "45",
+                "upgrade": "refined_moonstone",
+                "perk": "elven",
+                "itemid": "0001391a"
+            },
+            "elven_light_boots": {
+                "armor": "8",
+                "encumbrance": "1",
+                "coin": "23",
+                "upgrade": "refined_moonstone",
+                "perk": "elven",
+                "itemid": "00105f11"
+            },
+            "forsworn_boots": {
+                "armor": "8",
+                "encumbrance": "2",
+                "coin": "20",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000d8d4e"
+            },
+            "fur_boots": {
+                "armor": "5",
+                "encumbrance": "2",
+                "coin": "5",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000a6d7f"
+            },
+            "fur_shoes": {
+                "armor": "6",
+                "encumbrance": "2",
+                "coin": "4",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "0006f398"
+            },
+            "glass_boots": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "190",
+                "upgrade": "refined_malachite",
+                "perk": "glass",
+                "itemid": "00013938"
+            },
+            "guild_master's_boots": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "649",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000e35d6"
+            },
+            "hide_boots": {
+                "armor": "5",
+                "encumbrance": "1",
+                "coin": "10",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00013910"
+            },
+            "imperial_light_boots": {
+                "armor": "7",
+                "encumbrance": "3",
+                "coin": "15",
+                "upgrade": "steel_ingot",
+                "perk": "none",
+                "itemid": "ff002189"
+            },
+            "linwe's_boots": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "837",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00108543"
+            },
+            "leather_boots": {
+                "armor": "7",
+                "encumbrance": "2",
+                "coin": "25",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00013920"
+            },
+            "miraak's_boots_dr": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "25",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "xx03d2af"
+            },
+            "morag_tong_boots_dr": {
+                "armor": "8",
+                "encumbrance": "2",
+                "coin": "35",
+                "upgrade": "leather",
+                "perk": "advanced",
+                "itemid": "xx0292ab"
+            },
+            "movarth's_boots": {
+                "armor": "5",
+                "encumbrance": "1",
+                "coin": "792",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "00096d9b"
+            },
+            "nightingale_boots": {
+                "armor": "10",
+                "encumbrance": "2",
+                "coin": "5434",
+                "upgrade": "void_salts",
+                "perk": "none",
+                "itemid": "000fcc0d"
+            },
+            "penitus_oculatus_boots": {
+                "armor": "6",
+                "encumbrance": "1",
+                "coin": "15",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000d3ea7"
+            },
+            "predator's_grace": {
+                "armor": "5",
+                "encumbrance": "1",
+                "coin": "117",
+                "upgrade": "iron_ingot",
+                "perk": "none",
+                "itemid": "000a4dcd"
+            },
+            "scaled_boots": {
+                "armor": "9",
+                "encumbrance": "2",
+                "coin": "70",
+                "upgrade": "corundum_ingot",
+                "perk": "advanced",
+                "itemid": "0001b39f"
+            },
+            "shrouded_boots": {
+                "armor": "8",
+                "encumbrance": "2",
+                "coin": "305",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000d2845"
+            },
+            "skaal_boots_dr": {
+                "armor": "7",
+                "encumbrance": "1.5",
+                "coin": "30",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "xx039112"
+            },
+            "stalhrim_light_boots_dr": {
+                "armor": "11.5",
+                "encumbrance": "2",
+                "coin": "215",
+                "upgrade": "stalhrim",
+                "perk": "ebony",
+                "itemid": "xx01cd7e"
+            },
+            "stormcloak_officer_boots": {
+                "armor": "7",
+                "encumbrance": "2",
+                "coin": "7",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00086981"
+            },
+            "thieves_guild_boots": {
+                "armor": "9",
+                "encumbrance": "1.5",
+                "coin": "241",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000d3ac2"
+            },
+            "vampire_boots_dg": {
+                "armor": "7",
+                "encumbrance": "2",
+                "coin": "25",
+                "upgrade": "leather",
+                "perk": "advanced",
+                "itemid": "xx00b5de"
+            },
+            "worn_shrouded_boots": {
+                "armor": "3",
+                "encumbrance": "2",
+                "coin": "45",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "0010eb5c"
+            }
+        },
+        "heavy_3": {
+            "ahzidal's_boots_of_waterwalking_dr": {
+                "armor": "14",
+                "encumbrance": "9",
+                "coin": "1125",
+                "upgrade": "steel_ingot",
+                "perk": "advanced",
+                "itemid": "xx01c655"
+            },
+            "ancient_nord_boots": {
+                "armor": "10",
+                "encumbrance": "5",
+                "coin": "25",
+                "upgrade": "iron_ingot",
+                "perk": "daedric",
+                "itemid": "00056a9d"
+            },
+            "blades_boots": {
+                "armor": "13",
+                "encumbrance": "10",
+                "coin": "85",
+                "upgrade": "steel_ingot",
+                "perk": "none",
+                "itemid": "0004b288"
+            },
+            "bonemold_boots_dr": {
+                "armor": "12",
+                "encumbrance": "7",
+                "coin": "60",
+                "upgrade": "bone_meal",
+                "perk": "steel",
+                "itemid": "xx01cd92"
+            },
+            "chitin_heavy_boots_dr": {
+                "armor": "14",
+                "encumbrance": "6",
+                "coin": "135",
+                "upgrade": "chitin_plate",
+                "perk": "elven",
+                "itemid": "xx01cd82"
+            },
+            "daedric_boots": {
+                "armor": "18",
+                "encumbrance": "10",
+                "coin": "625",
+                "upgrade": "ebony_ingot",
+                "perk": "daedric",
+                "itemid": "0001396a"
+            },
+            "dawnguard_heavy_boots_dg": {
+                "armor": "13",
+                "encumbrance": "9",
+                "coin": "85",
+                "upgrade": "steel_ingot",
+                "perk": "advanced",
+                "itemid": "xx014757"
+            },
+            "dragonplate_boots": {
+                "armor": "17",
+                "encumbrance": "8",
+                "coin": "425",
+                "upgrade": "dragon_bone",
+                "perk": "dragon",
+                "itemid": "00013965"
+            },
+            "dwarven_boots": {
+                "armor": "13",
+                "encumbrance": "10",
+                "coin": "85",
+                "upgrade": "dwarven_metal_ingot",
+                "perk": "dwarven",
+                "itemid": "0001394c"
+            },
+            "ebony_boots": {
+                "armor": "16",
+                "encumbrance": "7",
+                "coin": "275",
+                "upgrade": "ebony_ingot",
+                "perk": "ebony",
+                "itemid": "00013960"
+            },
+            "falmer_boots": {
+                "armor": "12",
+                "encumbrance": "4",
+                "coin": "55",
+                "upgrade": "chaurus_chitin",
+                "perk": "steel_or_advanced_dg",
+                "itemid": "000b83cd"
+            },
+            "falmer_hardened_boots_dg": {
+                "armor": "13",
+                "encumbrance": "8",
+                "coin": "50",
+                "upgrade": "chaurus_chitin",
+                "perk": "advanced",
+                "itemid": "xx00e8dd"
+            },
+            "falmer_heavy_boots_dg": {
+                "armor": "16",
+                "encumbrance": "6",
+                "coin": "225",
+                "upgrade": "chaurus_chitin",
+                "perk": "advanced",
+                "itemid": "xx0023ef"
+            },
+            "imperial_boots": {
+                "armor": "11",
+                "encumbrance": "8",
+                "coin": "20",
+                "upgrade": "steel_ingot",
+                "perk": "none",
+                "itemid": "000136d6"
+            },
+            "improved_bonemold_boots_dr": {
+                "armor": "13",
+                "encumbrance": "9",
+                "coin": "60",
+                "upgrade": "2_bone_meal",
+                "perk": "steel",
+                "itemid": "xx03ab25"
+            },
+            "iron_boots": {
+                "armor": "10",
+                "encumbrance": "6",
+                "coin": "25",
+                "upgrade": "iron_ingot",
+                "perk": "none",
+                "itemid": "00012e4b"
+            },
+            "nordic_carved_boots_dr": {
+                "armor": "15",
+                "encumbrance": "6",
+                "coin": "220",
+                "upgrade": "quicksilver_ingot",
+                "perk": "advanced",
+                "itemid": "xx01cd96"
+            },
+            "orcish_boots": {
+                "armor": "15",
+                "encumbrance": "7",
+                "coin": "200",
+                "upgrade": "orichalcum_ingot",
+                "perk": "orcish",
+                "itemid": "00013956"
+            },
+            "stalhrim_boots_dr": {
+                "armor": "17",
+                "encumbrance": "7",
+                "coin": "450",
+                "upgrade": "stalhrim",
+                "perk": "ebony",
+                "itemid": "xx01cd9e"
+            },
+            "steel_shin_boots": {
+                "armor": "12",
+                "encumbrance": "8",
+                "coin": "55",
+                "upgrade": "steel_ingot",
+                "perk": "steel",
+                "itemid": "000f6f21"
+            },
+            "steel_cuffed_boots": {
+                "armor": "12",
+                "encumbrance": "8",
+                "coin": "55",
+                "upgrade": "steel_ingot",
+                "perk": "steel",
+                "itemid": "00013951"
+            },
+            "steel_plate_boots": {
+                "armor": "14",
+                "encumbrance": "9",
+                "coin": "125",
+                "upgrade": "corundum_ingot",
+                "perk": "advanced",
+                "itemid": "0001395b"
+            },
+            "wolf_boots": {
+                "armor": "12",
+                "encumbrance": "4",
+                "coin": "11",
+                "upgrade": "steel_ingot",
+                "perk": "steel",
+                "itemid": "000cee7c"
+            }
+        }
+    },
+    "gauntlets": {
+        "light_4": {
+            "ancient_falmer_gauntlets_dg": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "190",
+                "upgrade": "refined_moonstone",
+                "perk": "elven",
+                "itemid": "xx00c817"
+            },
+            "ancient_shrouded_gloves": {
+                "armor": "12",
+                "encumbrance": "1",
+                "coin": "175",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000e1f16"
+            },
+            "blackguard's_gloves_dr": {
+                "armor": "8",
+                "encumbrance": "2",
+                "coin": "778",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "xx02ad32"
+            },
+            "chitin_bracers_dr": {
+                "armor": "8.5",
+                "encumbrance": "2",
+                "coin": "50",
+                "upgrade": "chitin_plate",
+                "perk": "elven",
+                "itemid": "xx01cd88"
+            },
+            "cultist_gloves_dr": {
+                "armor": "7",
+                "encumbrance": "1.5",
+                "coin": "30",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "xx037b8c"
+            },
+            "dawnguard_gauntlets_dg": {
+                "armor": "8",
+                "encumbrance": "1.5",
+                "coin": "40",
+                "upgrade": "steel_ingot",
+                "perk": "advanced",
+                "itemid": "xx00f3fe"
+            },
+            "deathbrand_gauntlets_dr": {
+                "armor": "11.5",
+                "encumbrance": "2",
+                "coin": "3987",
+                "upgrade": "stalhrim",
+                "perk": "ebony",
+                "itemid": "xx20401c"
+            },
+            "dragonscale_gauntlets": {
+                "armor": "12",
+                "encumbrance": "3",
+                "coin": "300",
+                "upgrade": "dragon_scales",
+                "perk": "dragon",
+                "itemid": "0001393f"
+            },
+            "elven_gauntlets": {
+                "armor": "9",
+                "encumbrance": "1",
+                "coin": "45",
+                "upgrade": "refined_moonstone",
+                "perk": "elven",
+                "itemid": "0001391c"
+            },
+            "elven_light_gauntlets": {
+                "armor": "8",
+                "encumbrance": "1",
+                "coin": "25",
+                "upgrade": "refined_moonstone",
+                "perk": "elven",
+                "itemid": "00105f13"
+            },
+            "forsworn_gauntlets": {
+                "armor": "7",
+                "encumbrance": "2",
+                "coin": "20",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000d8d55"
+            },
+            "fur_bracers": {
+                "armor": "6",
+                "encumbrance": "1",
+                "coin": "10",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "0006f39b"
+            },
+            "fur_gauntlets": {
+                "armor": "5",
+                "encumbrance": "2",
+                "coin": "5",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000a6d7d"
+            },
+            "gauntlets_of_the_old_gods": {
+                "armor": "7",
+                "encumbrance": "0.5",
+                "coin": "592",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000eafd2"
+            },
+            "gilded_wristguards": {
+                "armor": "7",
+                "encumbrance": "0.5",
+                "coin": "21",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "000e84c1"
+            },
+            "glass_gauntlets": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "190",
+                "upgrade": "refined_malachite",
+                "perk": "glass",
+                "itemid": "0001393a"
+            },
+            "gloves_of_the_pugilist": {
+                "armor": "5",
+                "encumbrance": "2",
+                "coin": "194",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "0010a06a"
+            },
+            "guild_master's_gloves": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "599",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000e35d8"
+            },
+            "hide_bracers": {
+                "armor": "5",
+                "encumbrance": "1",
+                "coin": "10",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00013912"
+            },
+            "imperial_light_bracers": {
+                "armor": "7",
+                "encumbrance": "1",
+                "coin": "15",
+                "upgrade": "steel_ingot",
+                "perk": "none",
+                "itemid": "00013eda"
+            },
+            "leather_bracers": {
+                "armor": "7",
+                "encumbrance": "2",
+                "coin": "25",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00013921"
+            },
+            "linwe's_gloves": {
+                "armor": "11",
+                "encumbrance": "2",
+                "coin": "483",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00108545"
+            },
+            "miraak's_gloves_dr": {
+                "armor": "7",
+                "encumbrance": "1.5",
+                "coin": "30",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "xx02b0f9"
+            },
+            "morag_tong_bracers_dr": {
+                "armor": "7",
+                "encumbrance": "2",
+                "coin": "25",
+                "upgrade": "leather",
+                "perk": "advanced",
+                "itemid": "xx0292ad"
+            },
+            "nightingale_gloves": {
+                "armor": "10",
+                "encumbrance": "2",
+                "coin": "1924",
+                "upgrade": "void_salts",
+                "perk": "none",
+                "itemid": "000fcc11"
+            },
+            "penitus_oculatus_bracers": {
+                "armor": "6",
+                "encumbrance": "1",
+                "coin": "15",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000d3eab"
+            },
+            "scaled_bracers": {
+                "armor": "9",
+                "encumbrance": "2",
+                "coin": "70",
+                "upgrade": "corundum_ingot",
+                "perk": "advanced",
+                "itemid": "0001b3a0"
+            },
+            "shrouded_gloves": {
+                "armor": "8",
+                "encumbrance": "2",
+                "coin": "125",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000d2843"
+            },
+            "skaal_gloves_dr": {
+                "armor": "7",
+                "encumbrance": "1.5",
+                "coin": "30",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "xx039110"
+            },
+            "stalhrim_light_bracers_dr": {
+                "armor": "11.5",
+                "encumbrance": "2",
+                "coin": "215",
+                "upgrade": "stalhrim",
+                "perk": "ebony",
+                "itemid": "xx01cda5"
+            },
+            "stormcloak_officer_bracers": {
+                "armor": "7",
+                "encumbrance": "2",
+                "coin": "7",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "00086983"
+            },
+            "thieves_guild_gloves": {
+                "armor": "9",
+                "encumbrance": "1",
+                "coin": "222",
+                "upgrade": "leather",
+                "perk": "none",
+                "itemid": "000d3ac4"
+            },
+            "tumblerbane_gloves": {
+                "armor": "7",
+                "encumbrance": "2",
+                "coin": "325",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "000f5981"
+            },
+            "ulfric's_bracers": {
+                "armor": "8",
+                "encumbrance": "0.5",
+                "coin": "25",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "0006230b"
+            },
+            "vampire_gauntlets_dg": {
+                "armor": "8",
+                "encumbrance": "1.5",
+                "coin": "25",
+                "upgrade": "leather",
+                "perk": "advanced",
+                "itemid": "xx01a51f"
+            },
+            "worn_shrouded_gloves": {
+                "armor": "4",
+                "encumbrance": "2",
+                "coin": "50",
+                "upgrade": "n/a",
+                "perk": "-",
+                "itemid": "0010eb5e"
+            }
+        },
+        "heavy_4": {
+            "ahzidal's_gauntlets_of_warding_dr": {
+                "armor": "14",
+                "encumbrance": "6",
+                "coin": "1750",
+                "upgrade": "steel_ingot",
+                "perk": "advanced",
+                "itemid": "xx01db99"
+            },
+            "ancient_nord_gauntlets": {
+                "armor": "10",
+                "encumbrance": "4",
+                "coin": "25",
+                "upgrade": "iron_ingot",
+                "perk": "daedric",
+                "itemid": "00056b17"
+            },
+            "blades_gauntlets": {
+                "armor": "13",
+                "encumbrance": "8",
+                "coin": "85",
+                "upgrade": "steel_ingot",
+                "perk": "none",
+                "itemid": "0004b28d"
+            },
+            "bonemold_gauntlets_dr": {
+                "armor": "12",
+                "encumbrance": "3.5",
+                "coin": "60",
+                "upgrade": "bone_meal",
+                "perk": "steel",
+                "itemid": "xx01cd94"
+            },
+            "chitin_heavy_gauntlets_dr": {
+                "armor": "14",
+                "encumbrance": "5",
+                "coin": "135",
+                "upgrade": "chitin_plate",
+                "perk": "elven",
+                "itemid": "xx01cd8b"
+            },
+            "daedric_gauntlets": {
+                "armor": "18",
+                "encumbrance": "6",
+                "coin": "625",
+                "upgrade": "ebony_ingot",
+                "perk": "daedric",
+                "itemid": "0001396c"
+            },
+            "dawnguard_heavy_gauntlets_dg": {
+                "armor": "13",
+                "encumbrance": "7",
+                "coin": "85",
+                "upgrade": "steel_ingot",
+                "perk": "advanced",
+                "itemid": "xx014758"
+            },
+            "dragonplate_gauntlets": {
+                "armor": "17",
+                "encumbrance": "8",
+                "coin": "425",
+                "upgrade": "dragon_bone",
+                "perk": "dragon",
+                "itemid": "00013967"
+            },
+            "dwarven_gauntlets": {
+                "armor": "13",
+                "encumbrance": "8",
+                "coin": "85",
+                "upgrade": "dwarven_metal_ingot",
+                "perk": "dwarven",
+                "itemid": "0001394e"
+            },
+            "ebony_gauntlets": {
+                "armor": "16",
+                "encumbrance": "7",
+                "coin": "225",
+                "upgrade": "ebony_ingot",
+                "perk": "ebony",
+                "itemid": "00013962"
+            },
+            "falmer_gauntlets": {
+                "armor": "12",
+                "encumbrance": "4",
+                "coin": "55",
+                "upgrade": "chaurus_chitin",
+                "perk": "steel_or_advanced_dg",
+                "itemid": "000b83cf"
+            },
+            "falmer_hardened_gauntlets_dg": {
+                "armor": "13",
+                "encumbrance": "7",
+                "coin": "60",
+                "upgrade": "chaurus_chitin",
+                "perk": "advanced",
+                "itemid": "xx00e8df"
+            },
+            "falmer_heavy_gauntlets_dg": {
+                "armor": "16",
+                "encumbrance": "6",
+                "coin": "225",
+                "upgrade": "chaurus_chitin",
+                "perk": "advanced",
+                "itemid": "xx0023ed"
+            },
+            "imperial_bracers": {
+                "armor": "11",
+                "encumbrance": "4",
+                "coin": "15",
+                "upgrade": "steel_ingot",
+                "perk": "none",
+                "itemid": "000136d4"
+            },
+            "improved_bonemold_gauntlets_dr": {
+                "armor": "13",
+                "encumbrance": "7",
+                "coin": "60",
+                "upgrade": "2_bone_meal",
+                "perk": "steel",
+                "itemid": "xx03ab22"
+            },
+            "iron_gauntlets": {
+                "armor": "11",
+                "encumbrance": "5",
+                "coin": "25",
+                "upgrade": "iron_ingot",
+                "perk": "none",
+                "itemid": "00012e46"
+            },
+            "ironhand_gauntlets": {
+                "armor": "12",
+                "encumbrance": "4",
+                "coin": "444",
+                "upgrade": "iron_ingot",
+                "perk": "none",
+                "itemid": "000e1643"
+            },
+            "nordic_carved_gauntlets_dr": {
+                "armor": "15",
+                "encumbrance": "6",
+                "coin": "220",
+                "upgrade": "quicksilver_ingot",
+                "perk": "advanced",
+                "itemid": "xx01cd98"
+            },
+            "orcish_gauntlets": {
+                "armor": "15",
+                "encumbrance": "7",
+                "coin": "200",
+                "upgrade": "orichalcum_ingot",
+                "perk": "orcish",
+                "itemid": "00013958"
+            },
+            "stalhrim_gauntlets_dr": {
+                "armor": "17",
+                "encumbrance": "7",
+                "coin": "450",
+                "upgrade": "stalhrim",
+                "perk": "ebony",
+                "itemid": "xx01cda0"
+            },
+            "steel_imperial_gauntlets": {
+                "armor": "12",
+                "encumbrance": "4",
+                "coin": "55",
+                "upgrade": "steel_ingot",
+                "perk": "steel",
+                "itemid": "000f6f23"
+            },
+            "steel_nordic_gauntlets": {
+                "armor": "12",
+                "encumbrance": "4",
+                "coin": "55",
+                "upgrade": "steel_ingot",
+                "perk": "steel",
+                "itemid": "00013953"
+            },
+            "steel_plate_gauntlets": {
+                "armor": "14",
+                "encumbrance": "6",
+                "coin": "125",
+                "upgrade": "corundum_ingot",
+                "perk": "advanced",
+                "itemid": "0001395d"
+            },
+            "the_forgemaster's_fingers": {
+                "armor": "11",
+                "encumbrance": "5",
+                "coin": "394",
+                "upgrade": "iron_ingot",
+                "perk": "none",
+                "itemid": "000c3ce6"
+            },
+            "wolf_gauntlets": {
+                "armor": "12",
+                "encumbrance": "4",
+                "coin": "11",
+                "upgrade": "steel_ingot",
+                "perk": "steel",
+                "itemid": "000cee7e"
+            }
+        }
+    },
+    "shields": {
+        "light_5": {
+            "amber_shield": {
+                "armor": "31",
+                "encumbrance": "10.00",
+                "coin": "650",
+                "upgrade": "refined_amber",
+                "perk": "glass_smithing",
+                "id": "xx000bc0"
+            },
+            "chitin_shield_dr": {
+                "armor": "24.5",
+                "encumbrance": "8",
+                "coin": "215",
+                "upgrade": "chitin_plate",
+                "perk": "elven_smithing",
+                "id": "xx026235"
+            },
+            "dark_seducer_shield": {
+                "armor": "23",
+                "encumbrance": "4",
+                "coin": "250",
+                "upgrade": "quicksilver_ingot",
+                "perk": "daedric_smithing",
+                "id": "xx000805"
+            },
+            "dragonscale_shield": {
+                "armor": "29",
+                "encumbrance": "6",
+                "coin": "750",
+                "upgrade": "dragon_scales",
+                "perk": "dragon_armor",
+                "id": "00013941"
+            },
+            "elven_shield": {
+                "armor": "21",
+                "encumbrance": "4",
+                "coin": "115",
+                "upgrade": "refined_moonstone",
+                "perk": "elven_smithing",
+                "id": "0001391e"
+            },
+            "glass_shield": {
+                "armor": "27",
+                "encumbrance": "6",
+                "coin": "450",
+                "upgrade": "refined_malachite",
+                "perk": "glass_smithing",
+                "id": "0001393c"
+            },
+            "hide_shield": {
+                "armor": "15",
+                "encumbrance": "4",
+                "coin": "25",
+                "upgrade": "leather",
+                "perk": "none",
+                "id": "00013914"
+            },
+            "imperial_light_shield": {
+                "armor": "19",
+                "encumbrance": "4",
+                "coin": "40",
+                "upgrade": "leather",
+                "perk": "steel_smithing",
+                "id": "00013ab2"
+            },
+            "netch_leather_shield": {
+                "armor": "18",
+                "encumbrance": "4.00",
+                "coin": "150",
+                "upgrade": "tanned_netch_leather",
+                "perk": "n/a",
+                "id": "xxxxx\u00ad806"
+            },
+            "netch_leather_tower_shield": {
+                "armor": "24",
+                "encumbrance": "8.00",
+                "coin": "200",
+                "upgrade": "tanned_netch_leather",
+                "perk": "n/a",
+                "id": "xxxxx\u00ad805"
+            },
+            "remnant_shield": {
+                "armor": "[?]",
+                "encumbrance": "[?]",
+                "coin": "[?]",
+                "upgrade": "corundum_ingot",
+                "perk": "advanced_armors",
+                "id": "[?]"
+            },
+            "shadowed_netch_leather_shield": {
+                "armor": "[?]",
+                "encumbrance": "[?]",
+                "coin": "[?]",
+                "upgrade": "[?]",
+                "perk": "[?]",
+                "id": "[?]"
+            },
+            "shadowed_netch_leather_tower_shield": {
+                "armor": "[?]",
+                "encumbrance": "[?]",
+                "coin": "[?]",
+                "upgrade": "[?]",
+                "perk": "[?]",
+                "id": "[?]"
+            },
+            "stalhrim_shield_dr": {
+                "armor": "29.5",
+                "encumbrance": "10",
+                "coin": "600",
+                "upgrade": "stalhrim",
+                "perk": "ebony_smithing",
+                "id": "xx026237"
+            }
+        },
+        "heavy_5": {
+            "banded_iron_shield": {
+                "armor": "22",
+                "encumbrance": "12",
+                "coin": "100",
+                "upgrade": "corundum_ingot",
+                "perk": "none",
+                "id": "0001394b"
+            },
+            "blades_ebony_shield": {
+                "armor": "34",
+                "encumbrance": "14.00",
+                "coin": "750",
+                "upgrade": "ebony_ingot",
+                "perk": "ebony_smithing",
+                "id": "xx000804"
+            },
+            "blades_shield": {
+                "armor": "26",
+                "encumbrance": "12",
+                "coin": "225",
+                "upgrade": "steel_ingot",
+                "perk": "none",
+                "id": "0004f912"
+            },
+            "bonemold_shield_dr": {
+                "armor": "21",
+                "encumbrance": "8",
+                "coin": "95",
+                "upgrade": "bone_meal",
+                "perk": "steel_smithing",
+                "id": "xx026234"
+            },
+            "daedric_shield": {
+                "armor": "36",
+                "encumbrance": "15",
+                "coin": "1600",
+                "upgrade": "ebony_ingot",
+                "perk": "daedric_smithing",
+                "id": "0001396e"
+            },
+            "dawnguard_shield_dg": {
+                "armor": "26",
+                "encumbrance": "10",
+                "coin": "240",
+                "upgrade": "steel_ingot",
+                "perk": "advanced_armors",
+                "id": "xx0150b8"
+            },
+            "dented_iron_shield_dr": {
+                "armor": "15",
+                "encumbrance": "12",
+                "coin": "30",
+                "upgrade": "n/a",
+                "perk": "none",
+                "id": "xx03399c"
+            },
+            "dragonplate_shield": {
+                "armor": "34",
+                "encumbrance": "8",
+                "coin": "1050",
+                "upgrade": "dragon_bone",
+                "perk": "dragon_armor",
+                "id": "00013968"
+            },
+            "dwarven_shield": {
+                "armor": "26",
+                "encumbrance": "12",
+                "coin": "225",
+                "upgrade": "dwarven_metal_ingot",
+                "perk": "dwarven_smithing",
+                "id": "00013950"
+            },
+            "ebony_shield": {
+                "armor": "32",
+                "encumbrance": "14",
+                "coin": "750",
+                "upgrade": "ebony_ingot",
+                "perk": "ebony_smithing",
+                "id": "00013964"
+            },
+            "falmer_shield": {
+                "armor": "28",
+                "encumbrance": "15",
+                "coin": "10",
+                "upgrade": "chaurus_chitin",
+                "perk": "steel_smithing_or_advanced_armors",
+                "id": "0005c06c"
+            },
+            "golden_saint_shield": {
+                "armor": "26",
+                "encumbrance": "12",
+                "coin": "375",
+                "upgrade": "gold_ingot",
+                "perk": "daedric_smithing",
+                "id": "xx000800"
+            },
+            "hrolfdir's_shield": {
+                "armor": "24",
+                "encumbrance": "12",
+                "coin": "60",
+                "upgrade": "n/a",
+                "perk": "none",
+                "id": "00064b71"
+            },
+            "imperial_dragon_shield": {
+                "armor": "[?]",
+                "encumbrance": "[?]",
+                "coin": "[?]",
+                "upgrade": "steel_ingot",
+                "perk": "",
+                "id": "xxxxx\u00ad84a"
+            },
+            "imperial_shield": {
+                "armor": "20",
+                "encumbrance": "12",
+                "coin": "50",
+                "upgrade": "steel_ingot",
+                "perk": "steel_smithing",
+                "id": "000135ba"
+            },
+            "improved_bonemold_shield_dr": {
+                "armor": "26",
+                "encumbrance": "11",
+                "coin": "95",
+                "upgrade": "bone_meal",
+                "perk": "steel_smithing",
+                "id": "xx03ab24"
+            },
+            "iron_shield": {
+                "armor": "20",
+                "encumbrance": "12",
+                "coin": "60",
+                "upgrade": "iron_ingot",
+                "perk": "none",
+                "id": "00012eb6"
+            },
+            "madness_shield": {
+                "armor": "38",
+                "encumbrance": "16.00",
+                "coin": "1,800",
+                "upgrade": "madness_ingot",
+                "perk": "ebony_smithing",
+                "id": "xx000bc5"
+            },
+            "nordic_shield_dr": {
+                "armor": "26.5",
+                "encumbrance": "10",
+                "coin": "335",
+                "upgrade": "quicksilver_ingot",
+                "perk": "advanced_armors",
+                "id": "xx026236"
+            },
+            "orcish_shield": {
+                "armor": "30",
+                "encumbrance": "14",
+                "coin": "500",
+                "upgrade": "orichalcum_ingot",
+                "perk": "orcish_smithing",
+                "id": "00013946"
+            },
+            "ordinator_shield": {
+                "armor": "26",
+                "encumbrance": "8",
+                "coin": "500",
+                "upgrade": "chitin_plate",
+                "perk": "",
+                "id": "xx06668e"
+            },
+            "roggi's_ancestral_shield": {
+                "armor": "25",
+                "encumbrance": "12",
+                "coin": "60",
+                "upgrade": "iron_ingot",
+                "perk": "",
+                "id": "0006901d"
+            },
+            "skull-sabre_shield": {
+                "armor": "28",
+                "encumbrance": "10",
+                "coin": "1,210",
+                "upgrade": "[?]",
+                "perk": "[?]",
+                "id": "[?]"
+            },
+            "steel_shield": {
+                "armor": "24",
+                "encumbrance": "12",
+                "coin": "150",
+                "upgrade": "steel_ingot",
+                "perk": "steel_smithing",
+                "id": "00013955"
+            }
+        }
+    },
+    "jewelry": {
+        "heavy_5": {
+            "amulet_of_articulation": {
+                "piece": "8",
+                "armor": "1",
+                "encumbrance": "2052",
+                "coin": "persuade_checks_in_dialogue_will_almost_always_succeed_and_speechcraft_is_5\u201335%_better.",
+                "enchantment": "000f6911"
+            },
+            "diadem_of_the_savant": {
+                "piece": "7",
+                "armor": "4",
+                "encumbrance": "1201",
+                "coin": "spells_in_all_schools_cost_5%_less_magicka_to_cast",
+                "enchantment": "000f9904"
+            },
+            "locket_of_saint_jiub_dg": {
+                "piece": "5",
+                "armor": "0.5",
+                "encumbrance": "2422",
+                "coin": "carrying_capacity_increased_by_50_points.stamina_increased_by_50_points.",
+                "enchantment": "xx018b91"
+            }
+        }
+    }
+}
