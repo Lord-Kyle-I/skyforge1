@@ -36,14 +36,11 @@ def main():
 
 
 def write_wikitables_to_json(pages: list[tuple[str, ResultSet[Tag]]], path):
-    # test = populate_tables(pages[0][1])
     for page in pages:
         root = populate_tables(page[0], page[1])
         root.clean()
-        # json = TableEncoder().encode(root)
-        # print(root)
+
         with open(path + f'/{page[0]}.json', 'w') as file:
-        # #     # file.write(json_str)
             json.dump(root, fp=file, indent=4, cls=TableEncoder)
 
 
@@ -230,29 +227,3 @@ class TableEncoder(JSONEncoder):
 if __name__ == '__main__':
     main()
 
-
-# row_obj = Item()
-# current_cell = current_tag.contents[1]
-# name = ''
-# last_name_cell = None
-# if page_name == 'weapons' or page_name == 'armor':
-#     if type(current_cell) is NavigableString:
-#         last_name_cell = current_cell.find_previous('a', 'title')
-#         if last_name_cell is not None:
-#             name = last_name_cell.get_text().lower().srip().replace(' ', '_')
-# else:
-#     name = combat("result = current_cell.get_text().lower().strip().replace(' ', '_')",
-#                   {"current_cell": current_cell, "result": name},
-#                   "result = current_cell",
-#                   "result = current_cell.get_text()")
-# setattr(current_table, name, row_obj)
-# if last_name_cell:
-#     for i in range(0, len(row_headers) - 1, 1):
-#         setattr(row_obj, row_headers[i], current_cell.get_text().strip().replace(' ', '_'))
-#         current_cell = current_cell.next_sibling
-# else:
-#     for i in range(1, len(row_headers), 1):
-#         current_cell = current_cell.next_sibling
-#         setattr(row_obj, row_headers[i], current_cell.get_text().strip().replace(' ', '_'))
-#
-# next_tr = current_tag.find_next_sibling('tr')
