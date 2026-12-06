@@ -1,6 +1,7 @@
 #Kyle Leverence
 #11/28/2026
 import copy
+import warnings
 from json import JSONEncoder
 
 import bs4.element
@@ -8,7 +9,7 @@ import bs4.element
 #https://dev.to/llxd/creating-a-skyrim-api-with-python-and-webscraping-36lc
 
 #bs4 guide: https://www.crummy.com/software/BeautifulSoup/bs4/doc/
-from bs4 import BeautifulSoup, ResultSet, Tag
+from bs4 import BeautifulSoup, ResultSet, Tag, NavigableString
 from cloudscraper import CloudScraper
 
 from pyparsing import empty
@@ -30,18 +31,18 @@ def main():
     pages = get_wikitables(categories)
     if pages[0][1] is empty:
         exit()
-    write_wikitables_to_json(pages)
+    write_wikitables_to_json(pages, '../vue-project/src/data')
 
 
 
-def write_wikitables_to_json(pages: list[tuple[str, ResultSet[Tag]]]):
+def write_wikitables_to_json(pages: list[tuple[str, ResultSet[Tag]]], path):
     # test = populate_tables(pages[0][1])
     for page in pages:
-        root = populate_tables(page[1])
+        root = populate_tables(page[0], page[1])
         root.clean()
         # json = TableEncoder().encode(root)
         # print(root)
-        with open(f'../vue-project/src/data/{page[0]}.json', 'w') as file:
+        with open(path + f'/{page[0]}.json', 'w') as file:
         # #     # file.write(json_str)
             json.dump(root, fp=file, indent=4, cls=TableEncoder)
 
@@ -49,9 +50,10 @@ def write_wikitables_to_json(pages: list[tuple[str, ResultSet[Tag]]]):
 
 
 #Result set is the wikitables in the page !
-def populate_tables(wikitables: ResultSet[Tag],
+def populate_tables(page_name, wikitables: ResultSet[Tag],
                    category_table=None, current_table=None, current_tag=None,ret=None):
     if not wikitables and ret is None:
+        warnings.warn('Issue with parsing pages.')
         exit()
 
     if ret is None:
@@ -74,18 +76,39 @@ def populate_tables(wikitables: ResultSet[Tag],
     if category_table is not None:
         if current_table is not None:
             row_obj = Item()
-            for i in range(1, len(row_headers), 1):
-                setattr(row_obj, row_headers[i], current_tag.contents[i].text.strip().replace(' ', ''))
+            current_cell = current_tag.contents[1]
             name = ''
-            name = combat("result = current_tag.td.a['title'].lower()",
-                   {"current_tag": current_tag, "result": name},
-                   "result = current_tag.td",
-                          "result = current_tag.td.a",
-                          "result = current_tag.td.a['title']")
+            last_name_cell = None
+            if page_name == 'weapons' or page_name == 'armor':
+                if current_cell.a is None:
+                    pass
+                else:
+                    name = combat("result = current_cell.get_text().lower().strip().replace(' ', '_')",
+                                  {"current_cell": current_cell, "result": name},
+                                  "result = current_cell",
+                                  "result = current_cell.get_text()")
+            else:
+                name = combat("result = current_cell.get_text().lower().strip().replace(' ', '_')",
+                              {"current_cell": current_cell, "result": name},
+                              "result = current_cell",
+                              "result = current_cell.get_text()")
+            if name:
+                current_cell = current_cell.find_next_sibling('td')
+            else:
+                for n in range(len(category_table) - 1, 0, -1):
+                    if category_table.__index__(n):
+                        name = category_table.__index__(n).name
             setattr(current_table, name, row_obj)
+            i = 0
+            while True:
+                setattr(row_obj, row_headers[i], current_cell.get_text().strip().replace(' ', '_'))
+                current_cell = current_cell.find_next_sibling('td')
+                if current_cell is None:
+                    break
+                i += 1
             next_tr = current_tag.find_next_sibling('tr')
             if next_tr is not None:
-                return populate_tables(wikitables, category_table, current_table, next_tr, ret)
+                return populate_tables(page_name, wikitables, category_table, current_table, next_tr, ret)
             else:
                 wikitables.pop(0)
                 if len(wikitables) > 0:
@@ -103,10 +126,10 @@ def populate_tables(wikitables: ResultSet[Tag],
                                                     "result = wikitables[0].find_previous('h3')",
                                                     "result = wikitables[0].find_previous('h3').find('span')",
                                                     "result = wikitables[0].find_previous('h3').find('span')['id']")
-                        return populate_tables(wikitables, category_table=category_table, ret=ret)
+                        return populate_tables(page_name, wikitables, category_table=category_table, ret=ret)
                     else:
                         current_table.parent.add_to_parent()
-                        return populate_tables(wikitables, ret=ret)
+                        return populate_tables(page_name, wikitables, ret=ret)
                 else:
                     return ret
         else:
@@ -118,7 +141,7 @@ def populate_tables(wikitables: ResultSet[Tag],
                                "result = wikitables[0].find_previous('h3').find('span')['id']")
             subcat_table = Table(category_name, parent=category_table)
             category_table.children.append(subcat_table)
-            return populate_tables(wikitables, category_table=category_table, current_table=subcat_table, ret=ret)
+            return populate_tables(page_name, wikitables, category_table=category_table, current_table=subcat_table, ret=ret)
     else:
         category_name=''
         category_name = combat("result = wikitables[0].find_previous('h2').find('span')['id'].lower()",
@@ -128,7 +151,7 @@ def populate_tables(wikitables: ResultSet[Tag],
                "result = wikitables[0].find_previous('h2').find('span')['id']")
         cat_table = Table(category_name, parent=ret)
         ret.children.append(cat_table)
-        return populate_tables(wikitables, cat_table, ret=ret)
+        return populate_tables(page_name, wikitables, cat_table, ret=ret)
 
 
 
@@ -188,6 +211,12 @@ class Table:
                 return ret
         raise StopIteration
 
+    def __len__(self):
+        return len(self.children)
+
+    def __index__(self, index):
+        return self.children[index]
+
 
 class Item:
     pass
@@ -204,4 +233,28 @@ if __name__ == '__main__':
     main()
 
 
-
+# row_obj = Item()
+# current_cell = current_tag.contents[1]
+# name = ''
+# last_name_cell = None
+# if page_name == 'weapons' or page_name == 'armor':
+#     if type(current_cell) is NavigableString:
+#         last_name_cell = current_cell.find_previous('a', 'title')
+#         if last_name_cell is not None:
+#             name = last_name_cell.get_text().lower().srip().replace(' ', '_')
+# else:
+#     name = combat("result = current_cell.get_text().lower().strip().replace(' ', '_')",
+#                   {"current_cell": current_cell, "result": name},
+#                   "result = current_cell",
+#                   "result = current_cell.get_text()")
+# setattr(current_table, name, row_obj)
+# if last_name_cell:
+#     for i in range(0, len(row_headers) - 1, 1):
+#         setattr(row_obj, row_headers[i], current_cell.get_text().strip().replace(' ', '_'))
+#         current_cell = current_cell.next_sibling
+# else:
+#     for i in range(1, len(row_headers), 1):
+#         current_cell = current_cell.next_sibling
+#         setattr(row_obj, row_headers[i], current_cell.get_text().strip().replace(' ', '_'))
+#
+# next_tr = current_tag.find_next_sibling('tr')

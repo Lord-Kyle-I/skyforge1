@@ -1,11 +1,11 @@
 import NavButton from "@/models/NavButton.js";
-import { MDIIcon } from "@/models/MDIIcon.js";
+import IconAliases from "@/models/IconAliases.js";
 
 export default function NavCollection(username='') {
     this.navButtons = {
-        "profileButton": new NavButton("Profile", MDIIcon.PROFILE, "profile", { username }),
-        "itemsButton": new NavButton("Items", MDIIcon.ITEMS, "items", { }),
-        "homeButton": new NavButton("Home", MDIIcon.HOME, "home", { })
+        "profileButton": new NavButton("Profile", IconAliases("profile"), "profile", { username }),
+        "itemsButton": new NavButton("Items", IconAliases("items"), "items", { }),
+        "homeButton": new NavButton("Home", IconAliases("home"), "home", { })
     }
 
     /**

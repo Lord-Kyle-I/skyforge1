@@ -11,9 +11,10 @@ export default {
     subtitle: {type: String},
     primaryAction: {type: String},
     secondaryAction: {type: String},
-    classes: {type: Array},
+    cardClasses: {type: Array},
     priority: {type: Boolean},
     nowrap: {type: Boolean},
+    compact: {type: Boolean}
   }
 }
 </script>
@@ -21,19 +22,19 @@ export default {
 <template>
   <v-card
       :elevation="elevation"
-      :class="classes"
+      :class="cardClasses"
   >
     <slot name="first"></slot>
     <v-card-item
     >
       <span class="text-title-small text-secondary" v-if="superscript">{{ superscript }}</span>
       <v-card-title v-if="title">
-        <h2 class="text-display-small title-wrap" :class="[nowrap ? 'text-nowrap' : 'title-wrap', titleSize]" v-if="priority">{{ title }}</h2>
-        <h3 class="text-display-small title-wrap" :class="[nowrap ? 'text-nowrap' : 'title-wrap', titleSize]" v-else>{{ title }}</h3>
+        <h2 class="text-display-small text-wrap" :class="[compact ? 'compact' : '']" v-if="priority">{{ title }}</h2>
+        <h3 class="title-wrap" :class="[compact ? 'compact' : '', titleSize]" v-else>{{ title }}</h3>
       </v-card-title>
       <v-card-subtitle v-if="subtitle">
-        <h4 class="text-title-small" :class="nowrap ? 'text-nowrap' : 'title-wrap'" v-if="priority">{{ subtitle }}</h4>
-        <h5 class="text-title-small" :class="nowrap ? 'text-nowrap' : 'title-wrap'" v-else>{{ subtitle }}</h5>
+        <h4 class="text-title-small text-wrap" :class="[compact ? 'compact' : '']" v-if="priority">{{ subtitle }}</h4>
+        <h5 class="text-title-small title-wrap" :class="[compact ? 'compact' : '']" v-else>{{ subtitle }}</h5>
       </v-card-subtitle>
     </v-card-item>
     <template #actions v-if="primaryAction || secondaryAction">
@@ -50,14 +51,16 @@ export default {
 <style scoped lang="scss">
   @use "@/scss/styles";
 
-  .v-card-title, .v-card-subtitle {
+  .v-card-subtitle, .v-card-title {
     .title-wrap {
-      @include styles.custom-wrap
+      @include styles.nowrap-wrap-400
     }
   }
 
-  h3, h5 {
+
+  .compact {
     margin-top: 10px;
     margin-bottom: 10px;
   }
+
 </style>

@@ -1,6 +1,4 @@
 <script>
-import {ref} from "vue";
-import { MDIIcon } from "@/models/MDIIcon.js";
 import NavCollection from "@/models/NavCollection.js";
 import NavDrawer from "@/components/utils/NavDrawer.vue";
 
@@ -12,7 +10,6 @@ export default {
   data() {
     return {
       navCollection: new NavCollection(),
-      mdiIcon: MDIIcon
     }
   },
 }
@@ -35,7 +32,7 @@ export default {
         <template v-slot:append>
           <v-btn nav>
             <v-icon
-                :icon="mdiIcon.PROFILE"
+                icon="$profile"
             ></v-icon>
           </v-btn>
         </template>

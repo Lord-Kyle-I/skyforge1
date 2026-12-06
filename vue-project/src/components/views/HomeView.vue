@@ -59,7 +59,7 @@ export default {
                 title="Search the item library"
                 title-size="text-title-large"
                 subtitle="Look for the best gear for your character."
-                nowrap
+                compact
             ></data-card>
           </v-col>
           <v-col cols="12" md="4">
@@ -68,7 +68,7 @@ export default {
                 title="Create an account"
                 title-size="text-title-large"
                 subtitle="Keep track of your creations."
-                nowrap
+                compact
             ></data-card>
           </v-col>
           <v-col cols="12" md="4">
@@ -77,7 +77,7 @@ export default {
                 title="Create a build"
                 title-size="text-title-large"
                 subtitle="Start your next Skyrim playthrough with a plan."
-                nowrap
+                compact
             ></data-card>
           </v-col>
         </v-row>

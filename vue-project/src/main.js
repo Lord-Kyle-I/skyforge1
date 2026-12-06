@@ -5,13 +5,14 @@ import router from './router'
 // Vuetify
 import 'vuetify/styles'
 import colors from 'vuetify/util/colors'
-import { aliases, mdi } from 'vuetify/iconsets/mdi'
+import { aliases, mdi } from 'vuetify/iconsets/mdi-svg'
 import { createVuetify } from "vuetify"
+import IconAliases from "@/models/IconAliases.js";
 
 const vuetify = createVuetify({
     icons: {
         defaultSet: 'mdi',
-        aliases,
+        aliases: IconAliases(),
         sets: {
             mdi,
         },
