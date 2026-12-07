@@ -1,4 +1,11 @@
-import {Alteration, Armor, Conjuration, Destruction, Illusion, Item, Perk, Weapon} from "@/models/items.js";
+import Alteration from "@/models/Alteration.js";
+import Armor from "@/models/Armor.js";
+import Illusion from "@/models/Illusion.js";
+import Weapon from "@/models/Weapon.js";
+import Destruction from "@/models/Destruction.js";
+import Conjuration from "@/models/Conjuration.js";
+import Perk from "@/models/Perks.js";
+import Item from "@/models/Item.js";
 
 export default class ItemEncoder {
     static retrieve = function (categories, itemCollection) {

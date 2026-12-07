@@ -1,7 +1,7 @@
 <script>
 import ItemCollection from "@/models/ItemCollection.js";
 import ItemTable from "@/components/utils/ItemTable.vue";
-import {Weapon} from "@/models/items.js";
+import {Weapon} from "@/models/Item.js";
 
 export default {
   name: "WeaponsTable",

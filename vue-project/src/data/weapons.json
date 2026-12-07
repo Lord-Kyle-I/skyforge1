@@ -78,7 +78,7 @@
 	 "gauldur_blackblade1": {"damage":11,"encumbrance":15,"gold":"669","upgrade":"Steel Ingot","perk":"Dwarven","item_id":"Level 19\u201326: 000F5D1B"},
 	 "gauldur_blackblade2": {"damage":11,"encumbrance":15,"gold":"975","upgrade":"Steel Ingot","perk":"Dwarven","item_id":"Level 27\u201335: 000F5D1C"},
 	 "gauldur_blackblade3": {"damage":11,"encumbrance":15,"gold":"1286","upgrade":"Steel Ingot","perk":"Dwarven","item_id":"Level 36+: 000F5D1D"},
-	 "ghostblade": {"damage":8,"encumbrance":1,"gold":"300","upgrade":"3 Ectoplasm","perk":null,"item_id":"00094A2B"},
+	 "ghostblade": {"damage":8,"encumbrance":1,"gold":"300","upgrade":"Ectoplasm","perk":null,"item_id":"00094A2B"},
 	 "glass_sword": {"damage":12,"encumbrance":14,"gold":"410","upgrade":"Refined Malachite","perk":"Glass","item_id":"000139A9"},
 	 "grimsever": {"damage":12,"encumbrance":14,"gold":"727","upgrade":"Refined Malachite","perk":"Glass","item_id":"00053379"},
 	 "harkons_sword_dg": {"damage":8,"encumbrance":9,"gold":"1472","upgrade":"Steel Ingot","perk":"Steel","item_id":"020067CF"},

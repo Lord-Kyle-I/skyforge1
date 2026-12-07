@@ -42,5 +42,5 @@ if(!ItemCollection.prototype.allItems) {
 
     ItemCollection.prototype.allItems = ItemEncoder.retrieve(categories, new ItemCollection())
 
-    console.log(ItemCollection.prototype)
+    console.log(ItemCollection.prototype.allItems)
 }
