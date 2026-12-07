@@ -1,6 +1,7 @@
 <script>
 import FullLayout from "@/components/layouts/FullLayout.vue";
 import DataCard from "@/components/utils/DataCard.vue";
+import ItemCollection from "@/models/ItemCollection.js";
 
 export default {
   name: "ItemView",
@@ -14,6 +15,13 @@ export default {
     return {
       searchKey: '',
       itemKey: 'weapons',
+      items: new ItemCollection()
+    }
+  },
+
+  methods: {
+    printItems() {
+      console.log(this.items.allItems)
     }
   },
 }
@@ -51,7 +59,7 @@ export default {
               hide-details
               label="Search"
               append-inner-icon=$search
-              @click:append-inner=""
+              @click:append-inner="printItems"
           ></v-text-field>
         </v-col>
       </v-row>

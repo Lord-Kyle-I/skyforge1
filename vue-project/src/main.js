@@ -7,12 +7,18 @@ import 'vuetify/styles'
 import colors from 'vuetify/util/colors'
 import { aliases, mdi } from 'vuetify/iconsets/mdi-svg'
 import { createVuetify } from "vuetify"
-import IconAliases from "@/models/IconAliases.js";
+import {mdiAccount, mdiHome, mdiListBoxOutline, mdiMagnify} from "@mdi/js";
 
 const vuetify = createVuetify({
     icons: {
         defaultSet: 'mdi',
-        aliases: IconAliases(),
+        aliases: {
+            ...aliases,
+            search: mdiMagnify,
+            profile: mdiAccount,
+            items: mdiListBoxOutline,
+            home: mdiHome
+        },
         sets: {
             mdi,
         },

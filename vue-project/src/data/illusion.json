@@ -1,153 +1,33 @@
 {
-    "spells": {
-        "novice_.28skill_level_0.29": {
-            "clairvoyance": {
-                "description": "shows_the_path_to_the_current_goal.",
-                "magickabasecost": "25_per_second"
-            },
-            "courage": {
-                "description": "target_won't_flee_for_60_seconds,_and_gets_some_extra_health_and_stamina.",
-                "magickabasecost": "39"
-            },
-            "fury": {
-                "description": "creatures_and_people_up_to_level_6_will_attack_anything_nearby_for_30_seconds.",
-                "magickabasecost": "67"
-            }
-        },
-        "apprentice_.28skill_level_25.29": {
-            "calm": {
-                "description": "creatures_and_people_up_to_level_9_won't_fight_for_30_seconds.",
-                "magickabasecost": "146"
-            },
-            "fear": {
-                "description": "creatures_and_people_up_to_level_9_flee_from_combat_for_30_seconds.",
-                "magickabasecost": "153"
-            },
-            "muffle": {
-                "description": "move_more_quietly_for_180_seconds.",
-                "magickabasecost": "144"
-            },
-            "vampire's_seduction": {
-                "description": "calms_creatures_and_people_up_to_level_10_for_30_seconds.",
-                "magickabasecost": "146"
-            }
-        },
-        "adept_.28skill_level_50.29": {
-            "frenzy": {
-                "description": "creatures_and_people_up_to_level_14_will_attack_anyone_nearby_for_60_seconds.",
-                "magickabasecost": "209"
-            },
-            "frenzy_rune_dr": {
-                "description": "creatures_and_people_up_to_level_20_will_attack_anyone_nearby_for_30_seconds.",
-                "magickabasecost": "165"
-            },
-            "rally": {
-                "description": "targets_won't_flee_for_60_seconds_and_get_extra_health_and_stamina.",
-                "magickabasecost": "113"
-            }
-        },
-        "expert_.28skill_level_75.29": {
-            "invisibility": {
-                "description": "caster_is_invisible_for_30_seconds._activating_an_object_or_attacking_will_break_the_spell.",
-                "magickabasecost": "334"
-            },
-            "pacify": {
-                "description": "creatures_and_people_up_to_level_20_won't_fight_for_60_seconds.",
-                "magickabasecost": "290"
-            },
-            "rout": {
-                "description": "creatures_and_people_up_to_level_20_flee_from_combat_for_30_seconds.",
-                "magickabasecost": "316"
-            }
-        },
-        "master_.28skill_level_100.29": {
-            "call_to_arms": {
-                "description": "targets_have_improved_combat_skills,_health,_and_stamina_for_10_minutes.",
-                "magickabasecost": "655"
-            },
-            "harmony": {
-                "description": "creatures_and_people_up_to_level_25_nearby_won't_fight_for_60_seconds.",
-                "magickabasecost": "1052"
-            },
-            "hysteria": {
-                "description": "creatures_and_people_up_to_level_25_flee_from_combat_for_60_seconds.",
-                "magickabasecost": "866"
-            },
-            "mayhem": {
-                "description": "creatures_and_people_up_to_level_25_will_attack_anyone_nearby_for_60_seconds.",
-                "magickabasecost": "990"
-            },
-            "vision_of_the_tenth_eye": {
-                "description": "makes_the_master_illusion_texts_visible._also_gives_night_vision_for_30_seconds.",
-                "magickabasecost": "0"
-            }
-        }
-    },
-    "perks": {
-        "novice_illusion": {
-            "perk": "none",
-            "requirements": "cast_novice_level_illusion_spells_for_half_magicka.",
-            "description": "000f2ca9"
-        },
-        "illusion_dual_casting": {
-            "perk": "illusion_20,_novice_illusion",
-            "requirements": "dual_casting_an_illusion_spell_overcharges_the_effects_into_an_even_more_powerful_version.",
-            "description": "000153d0"
-        },
-        "animage": {
-            "perk": "illusion_20,_novice_illusion",
-            "requirements": "illusion_spells_now_work_on_higher_level_animals_(+8_levels).",
-            "description": "000581e1"
-        },
-        "apprentice_illusion": {
-            "perk": "illusion_25,_novice_illusion",
-            "requirements": "cast_apprentice_level_illusion_spells_for_half_magicka.",
-            "description": "000c44c3"
-        },
-        "hypnotic_gaze": {
-            "perk": "illusion_30,_novice_illusion",
-            "requirements": "calm_spells_now_work_on_higher_level_opponents_(+8_levels).",
-            "description": "00059b77"
-        },
-        "kindred_mage": {
-            "perk": "illusion_40,_animage",
-            "requirements": "all_illusion_spells_work_on_higher_level_people_(+10_levels).",
-            "description": "000581e2"
-        },
-        "adept_illusion": {
-            "perk": "illusion_50,_apprentice_illusion",
-            "requirements": "cast_adept_level_illusion_spells_for_half_magicka.",
-            "description": "000c44c4"
-        },
-        "aspect_of_terror": {
-            "perk": "illusion_50,_hypnotic_gaze",
-            "requirements": "fear_spells_work_on_higher_level_opponents_(+10_levels).",
-            "description": "00059b78"
-        },
-        "quiet_casting": {
-            "perk": "illusion_50,_kindred_mage",
-            "requirements": "all_spells_cast_from_any_school_of_magic_are_silent_to_others.",
-            "description": "000581fd"
-        },
-        "rage": {
-            "perk": "illusion_70,_aspect_of_terror",
-            "requirements": "frenzy_spells_work_on_higher_level_opponents_(+12_levels).",
-            "description": "000c44b5"
-        },
-        "expert_illusion": {
-            "perk": "illusion_75,_adept_illusion",
-            "requirements": "cast_expert_level_illusion_spells_for_half_magicka.",
-            "description": "000c44c5"
-        },
-        "master_of_the_mind": {
-            "perk": "illusion_90,_rage,_quiet_casting",
-            "requirements": "illusion_spells_work_on_undead,_daedra,_and_automatons.",
-            "description": "00059b76"
-        },
-        "master_illusion": {
-            "perk": "illusion_100,_expert_illusion",
-            "requirements": "cast_master_level_illusion_spells_for_half_magicka.",
-            "description": "000c44c6"
-        }
-    }
+	 "clairvoyance": {"description":"Shows the path to the current goal.","magicka_base_cost":"25 per second"},
+	 "courage": {"description":"Target won't flee for 60 seconds, and gets some extra health and stamina.","magicka_base_cost":"39"},
+	 "fury": {"description":"Creatures and people up to level 6 will attack anything nearby for 30 seconds.","magicka_base_cost":"67"},
+	 "calm": {"description":"Creatures and people up to level 9 won't fight for 30 seconds.","magicka_base_cost":146},
+	 "fear": {"description":"Creatures and people up to level 9 flee from combat for 30 seconds.","magicka_base_cost":153},
+	 "muffle": {"description":"Move more quietly for 180 seconds.","magicka_base_cost":144},
+	 "vampires_seduction": {"description":"Calms creatures and people up to level 10 for 30 seconds.","magicka_base_cost":146},
+	 "frenzy": {"description":"Creatures and people up to level 14 will attack anyone nearby for 60 seconds.","magicka_base_cost":209},
+	 "frenzy_rune_dr": {"description":"Creatures and people up to level 20 will attack anyone nearby for 30 seconds.","magicka_base_cost":165},
+	 "rally": {"description":"Targets won't flee for 60 seconds and get extra health and stamina.","magicka_base_cost":113},
+	 "invisibility": {"description":"Caster is invisible for 30 seconds. Activating an object or attacking will break the spell.","magicka_base_cost":334},
+	 "pacify": {"description":"Creatures and people up to level 20 won't fight for 60 seconds.","magicka_base_cost":290},
+	 "rout": {"description":"Creatures and people up to level 20 flee from combat for 30 seconds.","magicka_base_cost":316},
+	 "call_to_arms": {"description":"Targets have improved combat skills, health, and stamina for 10 minutes.","magicka_base_cost":655},
+	 "harmony": {"description":"Creatures and people up to level 25 nearby won't fight for 60 seconds.","magicka_base_cost":1052},
+	 "hysteria": {"description":"Creatures and people up to level 25 flee from combat for 60 seconds.","magicka_base_cost":866},
+	 "mayhem": {"description":"Creatures and people up to level 25 will attack anyone nearby for 60 seconds.","magicka_base_cost":990},
+	 "vision_of_the_tenth_eye": {"description":"Makes the Master Illusion texts visible. Also gives night vision for 30 seconds.","magicka_base_cost":0},
+	 "novice_illusion": {"requirements":null,"description":"Cast Novice level Illusion spells for half magicka.","id":"000F2CA9"},
+	 "illusion_dual_casting": {"requirements":"Illusion 20, Novice Illusion","description":"Dual casting an Illusion spell overcharges the effects into an even more powerful version.","id":"000153D0"},
+	 "animage": {"requirements":"Illusion 20, Novice Illusion","description":"Illusion spells now work on higher level animals (+8 levels).","id":"000581E1"},
+	 "apprentice_illusion": {"requirements":"Illusion 25, Novice Illusion","description":"Cast Apprentice level Illusion spells for half magicka.","id":"000C44C3"},
+	 "hypnotic_gaze": {"requirements":"Illusion 30, Novice Illusion","description":"Calm spells now work on higher level opponents (+8 levels).","id":"00059B77"},
+	 "kindred_mage": {"requirements":"Illusion 40, Animage","description":"All Illusion spells work on higher level people (+10 levels).","id":"000581E2"},
+	 "adept_illusion": {"requirements":"Illusion 50, Apprentice Illusion","description":"Cast Adept level Illusion spells for half magicka.","id":"000C44C4"},
+	 "aspect_of_terror": {"requirements":"Illusion 50, Hypnotic Gaze","description":"Fear spells work on higher level opponents (+10 levels).","id":"00059B78"},
+	 "quiet_casting": {"requirements":"Illusion 50, Kindred Mage","description":"All spells cast from any school of magic are silent to others.","id":"000581FD"},
+	 "rage": {"requirements":"Illusion 70, Aspect of Terror","description":"Frenzy spells work on higher level opponents (+12 levels).","id":"000C44B5"},
+	 "expert_illusion": {"requirements":"Illusion 75, Adept Illusion","description":"Cast Expert level Illusion spells for half magicka.","id":"000C44C5"},
+	 "master_of_the_mind": {"requirements":"Illusion 90, Rage, Quiet Casting","description":"Illusion spells work on undead, daedra, and automatons.","id":"00059B76"},
+	 "master_illusion": {"requirements":"Illusion 100, Expert Illusion","description":"Cast Master level Illusion spells for half magicka.","id":"000C44C6"}
 }

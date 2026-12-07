@@ -8,7 +8,7 @@ const router = createRouter({
   routes: [
     { path: '/', name: 'home', component: HomeView},
     { path: '/items', name: 'items', component: ItemsView},
-    { path: '/profile/:username', name: 'profile', component: ProfileView}
+    { path: '/profile', name: 'profile', component: ProfileView}
   ],
 })
 

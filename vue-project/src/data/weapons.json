@@ -1,2311 +1,299 @@
 {
-    "one-handed": {
-        "daggers": {
-            "alessandra's_dagger": {
-                "damage": "5",
-                "encumbrance": "1",
-                "coin": "10",
-                "upgrade": "n/a",
-                "perk": "none",
-                "itemid": "00043e1e"
-            },
-            "blade_of_sacrifice": {
-                "damage": "10",
-                "encumbrance": "4",
-                "coin": "144",
-                "upgrade": "ebony_ingot",
-                "perk": "none",
-                "itemid": "00079b1d"
-            },
-            "blade_of_woe": {
-                "damage": "12",
-                "encumbrance": "7",
-                "coin": "880",
-                "upgrade": "n/a",
-                "perk": "steel",
-                "itemid": "0009ccdc"
-            },
-            "bloodthorn": {
-                "damage": "8",
-                "encumbrance": "2.5",
-                "coin": "183",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "000a4dce"
-            },
-            "borvir's_dagger": {
-                "damage": "8",
-                "encumbrance": "4",
-                "coin": "18",
-                "upgrade": "refined_moonstone",
-                "perk": "elven",
-                "itemid": "000ecd54"
-            },
-            "daedric_dagger": {
-                "damage": "11",
-                "encumbrance": "6",
-                "coin": "500",
-                "upgrade": "ebony_ingot",
-                "perk": "daedric",
-                "itemid": "000139b6"
-            },
-            "dragon_priest_dagger": {
-                "damage": "6",
-                "encumbrance": "5",
-                "coin": "9",
-                "upgrade": "n/a",
-                "perk": "none",
-                "itemid": "0001c1fe"
-            },
-            "dragonbone_dagger_dg": {
-                "damage": "12",
-                "encumbrance": "6.5",
-                "coin": "600",
-                "upgrade": "dragon_bone",
-                "perk": "dragon",
-                "itemid": "xx014fcb"
-            },
-            "dwarven_dagger": {
-                "damage": "7",
-                "encumbrance": "3.5",
-                "coin": "55",
-                "upgrade": "dwarven_metal_ingot",
-                "perk": "dwarven",
-                "itemid": "00013996"
-            },
-            "ebony_dagger": {
-                "damage": "10",
-                "encumbrance": "5",
-                "coin": "290",
-                "upgrade": "ebony_ingot",
-                "perk": "ebony",
-                "itemid": "000139ae"
-            },
-            "elven_dagger": {
-                "damage": "8",
-                "encumbrance": "4",
-                "coin": "95",
-                "upgrade": "refined_moonstone",
-                "perk": "elven",
-                "itemid": "0001399e"
-            },
-            "glass_dagger": {
-                "damage": "9",
-                "encumbrance": "4.5",
-                "coin": "165",
-                "upgrade": "refined_malachite",
-                "perk": "glass",
-                "itemid": "000139a6"
-            },
-            "iron_dagger": {
-                "damage": "4",
-                "encumbrance": "2",
-                "coin": "10",
-                "upgrade": "iron_ingot",
-                "perk": "none",
-                "itemid": "0001397e"
-            },
-            "kahvozein's_fang": {
-                "damage": "6",
-                "encumbrance": "5",
-                "coin": "9",
-                "upgrade": "n/a",
-                "perk": "none",
-                "itemid": "000d0758"
-            },
-            "keening": {
-                "damage": "8",
-                "encumbrance": "4",
-                "coin": "5",
-                "upgrade": "n/a",
-                "perk": "none",
-                "itemid": "0006a13c"
-            },
-            "mehrunes'_razor": {
-                "damage": "11",
-                "encumbrance": "3",
-                "coin": "860",
-                "upgrade": "ebony_ingot",
-                "perk": "none",
-                "itemid": "000240d2"
-            },
-            "nettlebane": {
-                "damage": "6",
-                "encumbrance": "10",
-                "coin": "5",
-                "upgrade": "ebony_ingot",
-                "perk": "none",
-                "itemid": "0001c492"
-            },
-            "nordic_dagger_dr": {
-                "damage": "8",
-                "encumbrance": "3.5",
-                "coin": "115",
-                "upgrade": "quicksilver_ingot",
-                "perk": "advanced",
-                "itemid": "xx01cdae"
-            },
-            "orcish_dagger": {
-                "damage": "6",
-                "encumbrance": "3",
-                "coin": "30",
-                "upgrade": "orichalcum_ingot",
-                "perk": "orcish",
-                "itemid": "0001398e"
-            },
-            "rundi's_dagger": {
-                "damage": "5",
-                "encumbrance": "2.5",
-                "coin": "18",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "000ecd53"
-            },
-            "shiv": {
-                "damage": "5",
-                "encumbrance": "2",
-                "coin": "5",
-                "upgrade": "n/a",
-                "perk": "none",
-                "itemid": "000426c8"
-            },
-            "skyforge_steel_dagger": {
-                "damage": "8",
-                "encumbrance": "2.5",
-                "coin": "25",
-                "upgrade": "n/a",
-                "perk": "none",
-                "itemid": "0009f25d"
-            },
-            "stalhrim_dagger_dr": {
-                "damage": "10",
-                "encumbrance": "4.5",
-                "coin": "395",
-                "upgrade": "stalhrim",
-                "perk": "ebony",
-                "itemid": "xx01cdb5"
-            },
-            "steel_dagger": {
-                "damage": "5",
-                "encumbrance": "2.5",
-                "coin": "18",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "00013986"
-            },
-            "valdr's_lucky_dagger": {
-                "damage": "5",
-                "encumbrance": "2.5",
-                "coin": "15",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "000b994e"
-            }
-        },
-        "maces": {
-            "daedric_mace": {
-                "damage": "16",
-                "encumbrance": "20",
-                "coin": "1750",
-                "upgrade": "ebony_ingot",
-                "perk": "daedric",
-                "itemid": "000139b8"
-            },
-            "dragonbone_mace_dg": {
-                "damage": "17",
-                "encumbrance": "22",
-                "coin": "2000",
-                "upgrade": "dragon_bone",
-                "perk": "dragon",
-                "itemid": "xx014fcd"
-            },
-            "dwarven_mace": {
-                "damage": "12",
-                "encumbrance": "16",
-                "coin": "190",
-                "upgrade": "dwarven_metal_ingot",
-                "perk": "dwarven",
-                "itemid": "00013998"
-            },
-            "ebony_mace": {
-                "damage": "16",
-                "encumbrance": "19",
-                "coin": "1000",
-                "upgrade": "ebony_ingot",
-                "perk": "ebony",
-                "itemid": "000139b0"
-            },
-            "elven_mace": {
-                "damage": "13",
-                "encumbrance": "17",
-                "coin": "330",
-                "upgrade": "refined_moonstone",
-                "perk": "elven",
-                "itemid": "000139a0"
-            },
-            "glass_mace": {
-                "damage": "14",
-                "encumbrance": "18",
-                "coin": "575",
-                "upgrade": "refined_malachite",
-                "perk": "glass",
-                "itemid": "000139a8"
-            },
-            "horksbane_dr": {
-                "damage": "10",
-                "encumbrance": "14",
-                "coin": "250",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "xx026490"
-            },
-            "iron_mace": {
-                "damage": "9",
-                "encumbrance": "13",
-                "coin": "35",
-                "upgrade": "iron_ingot",
-                "perk": "none",
-                "itemid": "00013982"
-            },
-            "lunar_iron_mace": {
-                "damage": "9",
-                "encumbrance": "13",
-                "coin": "99",
-                "upgrade": "iron_ingot",
-                "perk": "none",
-                "itemid": "level_2\u20133:_0003b0bf"
-            },
-            "lunar_iron_mace34": {
-                "damage": "9",
-                "encumbrance": "13",
-                "coin": "133",
-                "upgrade": "level_4\u20135:_0003b0c0"
-            },
-            "lunar_iron_mace35": {
-                "damage": "9",
-                "encumbrance": "13",
-                "coin": "168",
-                "upgrade": "level_6+:_0003b0c1"
-            },
-            "lunar_steel_mace": {
-                "damage": "10",
-                "encumbrance": "14",
-                "coin": "129",
-                "upgrade": "iron_ingot",
-                "perk": "none",
-                "itemid": "level_4\u20135:_0003b0b6"
-            },
-            "lunar_steel_mace37": {
-                "damage": "10",
-                "encumbrance": "14",
-                "coin": "163",
-                "upgrade": "level_6\u20137:_0003b0b9"
-            },
-            "lunar_steel_mace38": {
-                "damage": "10",
-                "encumbrance": "14",
-                "coin": "198",
-                "upgrade": "level_8+:_0003b0bc"
-            },
-            "mace_of_molag_bal": {
-                "damage": "16",
-                "encumbrance": "18",
-                "coin": "1257",
-                "upgrade": "ebony_ingot",
-                "perk": "none",
-                "itemid": "000233e3"
-            },
-            "nordic_mace_dr": {
-                "damage": "13",
-                "encumbrance": "16",
-                "coin": "410",
-                "upgrade": "quicksilver_ingot",
-                "perk": "advanced",
-                "itemid": "xx01cdb0"
-            },
-            "orcish_mace": {
-                "damage": "11",
-                "encumbrance": "15",
-                "coin": "105",
-                "upgrade": "orichalcum_ingot",
-                "perk": "orcish",
-                "itemid": "00013990"
-            },
-            "prelate's_mace_dg": {
-                "damage": "13",
-                "encumbrance": "7",
-                "coin": "330",
-                "upgrade": "refined_moonstone",
-                "perk": "elven",
-                "itemid": "xx01681e"
-            },
-            "rusty_mace": {
-                "damage": "7",
-                "encumbrance": "13",
-                "coin": "5",
-                "upgrade": "n/a",
-                "perk": "-",
-                "itemid": "00022f0f"
-            },
-            "stalhrim_mace_dr": {
-                "damage": "16",
-                "encumbrance": "18",
-                "coin": "1375",
-                "upgrade": "stalhrim",
-                "perk": "ebony",
-                "itemid": "xx01cdb7"
-            },
-            "steel_mace": {
-                "damage": "10",
-                "encumbrance": "14",
-                "coin": "65",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "00013988"
-            }
-        },
-        "swords": {
-            "akaviri_sword_dg": {
-                "damage": "11",
-                "encumbrance": "10",
-                "coin": "300",
-                "upgrade": "n/a",
-                "perk": "-",
-                "itemid": "xx014555"
-            },
-            "amren's_family_sword": {
-                "damage": "7",
-                "encumbrance": "9",
-                "coin": "25",
-                "upgrade": "iron_ingot",
-                "perk": "none",
-                "itemid": "000647ac"
-            },
-            "ancient_nord_sword": {
-                "damage": "8",
-                "encumbrance": "12",
-                "coin": "13",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0002c66f"
-            },
-            "blades_sword": {
-                "damage": "11",
-                "encumbrance": "10",
-                "coin": "300",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0003aeb9"
-            },
-            "bloodscythe_dr": {
-                "damage": "13",
-                "encumbrance": "10",
-                "coin": "1859",
-                "upgrade": "ebony_ingot",
-                "perk": "daedric",
-                "itemid": "xx018ddd"
-            },
-            "bolar's_oathblade": {
-                "damage": "11",
-                "encumbrance": "10",
-                "coin": "1014",
-                "upgrade": "quicksilver_ingot",
-                "perk": "steel",
-                "itemid": "000c1989"
-            },
-            "ceremonial_sword": {
-                "damage": "8",
-                "encumbrance": "12",
-                "coin": "5",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0008adfc"
-            },
-            "chillrend": {
-                "damage": "10",
-                "encumbrance": "11",
-                "coin": "552",
-                "upgrade": "refined_malachite",
-                "perk": "glass",
-                "itemid": "level_1\u201310:_000f8313"
-            },
-            "chillrend54": {
-                "damage": "11",
-                "encumbrance": "12",
-                "coin": "635",
-                "upgrade": "level_11\u201318:_000f8314"
-            },
-            "chillrend55": {
-                "damage": "12",
-                "encumbrance": "13",
-                "coin": "872",
-                "upgrade": "level_19\u201326:_000f8315"
-            },
-            "chillrend56": {
-                "damage": "13",
-                "encumbrance": "14",
-                "coin": "846",
-                "upgrade": "level_27\u201335:_000f8316"
-            },
-            "chillrend57": {
-                "damage": "14",
-                "encumbrance": "15",
-                "coin": "1111",
-                "upgrade": "level_36\u201345:_000f8317"
-            },
-            "chillrend58": {
-                "damage": "15",
-                "encumbrance": "16",
-                "coin": "1442",
-                "upgrade": "level_46+:_000f8318"
-            },
-            "daedric_sword": {
-                "damage": "14",
-                "encumbrance": "16",
-                "coin": "1250",
-                "upgrade": "ebony_ingot",
-                "perk": "daedric",
-                "itemid": "000139b9"
-            },
-            "dawnbreaker": {
-                "damage": "12",
-                "encumbrance": "10",
-                "coin": "740",
-                "upgrade": "ebony_ingot",
-                "perk": "none",
-                "itemid": "0004e4ee"
-            },
-            "dragonbane": {
-                "damage": "10",
-                "encumbrance": "10",
-                "coin": "789",
-                "upgrade": "quicksilver_ingot",
-                "perk": "steel",
-                "itemid": "level_1\u201318:_000f1ac1"
-            },
-            "dragonbane62": {
-                "damage": "11",
-                "encumbrance": "11",
-                "coin": "1046",
-                "upgrade": "level_19\u201326:_000f71cd"
-            },
-            "dragonbane63": {
-                "damage": "12",
-                "encumbrance": "12",
-                "coin": "1189",
-                "upgrade": "level_27\u201335:_000f71ce"
-            },
-            "dragonbane64": {
-                "damage": "13",
-                "encumbrance": "13",
-                "coin": "1860",
-                "upgrade": "level_36\u201345:_000f71cf"
-            },
-            "dragonbane65": {
-                "damage": "14",
-                "encumbrance": "14",
-                "coin": "2596",
-                "upgrade": "level_46+:_000f71d0"
-            },
-            "dragonbone_sword_dg": {
-                "damage": "15",
-                "encumbrance": "19",
-                "coin": "1500",
-                "upgrade": "dragon_bone",
-                "perk": "dragon",
-                "itemid": "xx014fce"
-            },
-            "drainheart_sword": {
-                "damage": "11",
-                "encumbrance": "3",
-                "coin": "73",
-                "upgrade": "n/a",
-                "perk": "-",
-                "itemid": "000f71dd"
-            },
-            "dwarven_sword": {
-                "damage": "10",
-                "encumbrance": "12",
-                "coin": "135",
-                "upgrade": "dwarven_metal_ingot",
-                "perk": "dwarven",
-                "itemid": "00013999"
-            },
-            "ebony_sword": {
-                "damage": "13",
-                "encumbrance": "15",
-                "coin": "720",
-                "upgrade": "ebony_ingot",
-                "perk": "ebony",
-                "itemid": "000139b1"
-            },
-            "eduj": {
-                "damage": "11",
-                "encumbrance": "9",
-                "coin": "300",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0008ffdf"
-            },
-            "elven_sword": {
-                "damage": "11",
-                "encumbrance": "13",
-                "coin": "235",
-                "upgrade": "refined_moonstone",
-                "perk": "elven",
-                "itemid": "000139a1"
-            },
-            "falmer_sword": {
-                "damage": "10",
-                "encumbrance": "18",
-                "coin": "67",
-                "upgrade": "chaurus_chitin",
-                "perk": "none",
-                "itemid": "0002e6d1"
-            },
-            "forsworn_sword": {
-                "damage": "10",
-                "encumbrance": "13",
-                "coin": "70",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "000cade9"
-            },
-            "gauldur_blackblade": {
-                "damage": "8",
-                "encumbrance": "12",
-                "coin": "234",
-                "upgrade": "steel_ingot",
-                "perk": "dwarven",
-                "itemid": "level_1\u201311:_000ab702"
-            },
-            "gauldur_blackblade75": {
-                "damage": "8",
-                "encumbrance": "12",
-                "coin": "465",
-                "upgrade": "level_12\u201318:_000f5d1a"
-            },
-            "gauldur_blackblade76": {
-                "damage": "11",
-                "encumbrance": "15",
-                "coin": "669",
-                "upgrade": "level_19\u201326:_000f5d1b"
-            },
-            "gauldur_blackblade77": {
-                "damage": "11",
-                "encumbrance": "15",
-                "coin": "975",
-                "upgrade": "level_27\u201335:_000f5d1c"
-            },
-            "gauldur_blackblade78": {
-                "damage": "11",
-                "encumbrance": "15",
-                "coin": "1286",
-                "upgrade": "level_36+:_000f5d1d"
-            },
-            "ghostblade": {
-                "damage": "8",
-                "encumbrance": "1",
-                "coin": "300",
-                "upgrade": "3_ectoplasm",
-                "perk": "none",
-                "itemid": "00094a2b"
-            },
-            "glass_sword": {
-                "damage": "12",
-                "encumbrance": "14",
-                "coin": "410",
-                "upgrade": "refined_malachite",
-                "perk": "glass",
-                "itemid": "000139a9"
-            },
-            "grimsever": {
-                "damage": "12",
-                "encumbrance": "14",
-                "coin": "727",
-                "upgrade": "refined_malachite",
-                "perk": "glass",
-                "itemid": "00053379"
-            },
-            "harkon's_sword_dg": {
-                "damage": "8",
-                "encumbrance": "9",
-                "coin": "1472",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "020067cf"
-            },
-            "herebane's_courage": {
-                "damage": "11",
-                "encumbrance": "13",
-                "coin": "639",
-                "upgrade": "refined_moonstone",
-                "perk": "elven",
-                "itemid": "000f9648"
-            },
-            "hjalti's_sword": {
-                "damage": "8",
-                "encumbrance": "12",
-                "coin": "13",
-                "upgrade": "n/a",
-                "perk": "-",
-                "itemid": "00068976"
-            },
-            "honed_ancient_nord_sword": {
-                "damage": "11",
-                "encumbrance": "15",
-                "coin": "23",
-                "upgrade": "steel_ingot",
-                "perk": "dwarven",
-                "itemid": "0005bf14"
-            },
-            "honed_falmer_sword": {
-                "damage": "12",
-                "encumbrance": "18",
-                "coin": "205",
-                "upgrade": "n/a",
-                "perk": "-",
-                "itemid": "0006f6ff"
-            },
-            "imperial_sword": {
-                "damage": "8",
-                "encumbrance": "10",
-                "coin": "23",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "000135b8"
-            },
-            "iron_sword": {
-                "damage": "7",
-                "encumbrance": "9",
-                "coin": "25",
-                "upgrade": "iron_ingot",
-                "perk": "none",
-                "itemid": "00012eb7"
-            },
-            "lunar_iron_sword": {
-                "damage": "7",
-                "encumbrance": "9",
-                "coin": "89",
-                "upgrade": "iron_ingot",
-                "perk": "none",
-                "itemid": "level_2\u20133:_0003b0c2"
-            },
-            "lunar_iron_sword90": {
-                "damage": "7",
-                "encumbrance": "9",
-                "coin": "123",
-                "upgrade": "level_4\u20135:_0003b0c3"
-            },
-            "lunar_iron_sword91": {
-                "damage": "7",
-                "encumbrance": "9",
-                "coin": "158",
-                "upgrade": "level_6+:_0003b0c4"
-            },
-            "lunar_steel_sword": {
-                "damage": "8",
-                "encumbrance": "10",
-                "coin": "**",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "level_4\u20135:_0003b0b7"
-            },
-            "lunar_steel_sword93": {
-                "damage": "8",
-                "encumbrance": "10",
-                "coin": "103",
-                "upgrade": "level_6\u20137:_0003b0ba"
-            },
-            "lunar_steel_sword94": {
-                "damage": "8",
-                "encumbrance": "10",
-                "coin": "138",
-                "upgrade": "level_8+:_0003b0bd"
-            },
-            "miraak's_sword_dr": {
-                "damage": "16",
-                "encumbrance": "3",
-                "coin": "427",
-                "upgrade": "daedra_heartebony_ingot",
-                "perk": "dwarven",
-                "itemid": "xx039fb4"
-            },
-            "nightingale_blade": {
-                "damage": "10",
-                "encumbrance": "11",
-                "coin": "426",
-                "upgrade": "ebony_ingot",
-                "perk": "none",
-                "itemid": "level_1\u201318:_0007a917"
-            },
-            "nightingale_blade97": {
-                "damage": "11",
-                "encumbrance": "12",
-                "coin": "851",
-                "upgrade": "level_19\u201326:_000f6524"
-            },
-            "nightingale_blade98": {
-                "damage": "12",
-                "encumbrance": "13",
-                "coin": "1424",
-                "upgrade": "level_27\u201335:_000f6525"
-            },
-            "nightingale_blade99": {
-                "damage": "13",
-                "encumbrance": "14",
-                "coin": "2248",
-                "upgrade": "level_36\u201345:_000f6526"
-            },
-            "nightingale_blade100": {
-                "damage": "14",
-                "encumbrance": "15",
-                "coin": "1665",
-                "upgrade": "level_46+:_000f6527"
-            },
-            "nord_hero_sword": {
-                "damage": "11",
-                "encumbrance": "9",
-                "coin": "135",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "00068c7b"
-            },
-            "nordic_sword_dr": {
-                "damage": "11",
-                "encumbrance": "12",
-                "coin": "290",
-                "upgrade": "quicksilver_ingot",
-                "perk": "advanced",
-                "itemid": "xx01cdb1"
-            },
-            "orcish_sword": {
-                "damage": "9",
-                "encumbrance": "11",
-                "coin": "75",
-                "upgrade": "orichalcum_ingot",
-                "perk": "orcish",
-                "itemid": "00013991"
-            },
-            "phantom_sword": {
-                "damage": "1",
-                "encumbrance": "0",
-                "coin": "0",
-                "upgrade": "n/a",
-                "perk": "-",
-                "itemid": "000771b9"
-            },
-            "queen_freydis's_sword": {
-                "damage": "8",
-                "encumbrance": "10",
-                "coin": "45",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "000ab85d"
-            },
-            "red_eagle's_bane": {
-                "damage": "11",
-                "encumbrance": "15",
-                "coin": "100",
-                "upgrade": "steel_ingot",
-                "perk": "dwarven",
-                "itemid": "000ab703"
-            },
-            "red_eagle's_fury": {
-                "damage": "8",
-                "encumbrance": "12",
-                "coin": "97",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0009fd50"
-            },
-            "scimitar": {
-                "damage": "11",
-                "encumbrance": "10",
-                "coin": "5",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0007a91a"
-            },
-            "silver_sword": {
-                "damage": "8",
-                "encumbrance": "7",
-                "coin": "100",
-                "upgrade": "n/a",
-                "perk": "-",
-                "itemid": "0010aa19"
-            },
-            "skyforge_steel_sword": {
-                "damage": "11",
-                "encumbrance": "10",
-                "coin": "70",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0009f25c"
-            },
-            "stalhrim_sword_dr": {
-                "damage": "13",
-                "encumbrance": "14",
-                "coin": "985",
-                "upgrade": "stalhrim",
-                "perk": "ebony",
-                "itemid": "xx01cdb8"
-            },
-            "steel_sword": {
-                "damage": "8",
-                "encumbrance": "10",
-                "coin": "45",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "000557f5"
-            },
-            "soulrender_dr": {
-                "damage": "13",
-                "encumbrance": "10",
-                "coin": "1000",
-                "upgrade": "ebony_ingot",
-                "perk": "daedric",
-                "itemid": "xx036689"
-            },
-            "the_pale_blade": {
-                "damage": "8",
-                "encumbrance": "12",
-                "coin": "169",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "level_1\u20135:_000d37ce"
-            },
-            "the_pale_blade115": {
-                "damage": "8",
-                "encumbrance": "12",
-                "coin": "286",
-                "upgrade": "level_6\u201311:_000f5d2a"
-            },
-            "the_pale_blade116": {
-                "damage": "11",
-                "encumbrance": "15",
-                "coin": "452",
-                "upgrade": "level_12\u201318:_000f5d2b"
-            },
-            "the_pale_blade117": {
-                "damage": "11",
-                "encumbrance": "15",
-                "coin": "667",
-                "upgrade": "level_19\u201326:_000f5d2c"
-            },
-            "the_pale_blade118": {
-                "damage": "11",
-                "encumbrance": "15",
-                "coin": "914",
-                "upgrade": "level_27+:_000f5d2d"
-            },
-            "vilkas's_sword": {
-                "damage": "11",
-                "encumbrance": "10",
-                "coin": "70",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0009f25c"
-            },
-            "windshear": {
-                "damage": "11",
-                "encumbrance": "10",
-                "coin": "40",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0006ea8b"
-            },
-            "wooden_sword_hf": {
-                "damage": "2",
-                "encumbrance": "3",
-                "coin": "25",
-                "upgrade": "firewood",
-                "perk": "none",
-                "itemid": "xx004d91"
-            }
-        },
-        "war_axes": {
-            "ancient_nord_war_axe": {
-                "damage": "9",
-                "encumbrance": "14",
-                "coin": "15",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0002c672"
-            },
-            "ancient_nordic_pickaxe_dr": {
-                "damage": "5",
-                "encumbrance": "10",
-                "coin": "500",
-                "upgrade": "n/a",
-                "perk": "\u2013",
-                "itemid": "xx0398e6"
-            },
-            "balgruuf's_war_axe": {
-                "damage": "9",
-                "encumbrance": "12",
-                "coin": "55",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "00013983"
-            },
-            "ceremonial_axe": {
-                "damage": "9",
-                "encumbrance": "14",
-                "coin": "5",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0008adfb"
-            },
-            "daedric_war_axe": {
-                "damage": "15",
-                "encumbrance": "18",
-                "coin": "1500",
-                "upgrade": "ebony_ingot",
-                "perk": "daedric",
-                "itemid": "000139b3"
-            },
-            "dawnguard_rune_axe_dg": {
-                "damage": "11",
-                "encumbrance": "13",
-                "coin": "175",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "xx01668c"
-            },
-            "dawnguard_war_axe_dg": {
-                "damage": "11",
-                "encumbrance": "13",
-                "coin": "55",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "xx00d098"
-            },
-            "dragonbone_war_axe_dg": {
-                "damage": "16",
-                "encumbrance": "21",
-                "coin": "1700",
-                "upgrade": "dragon_bone",
-                "perk": "dragon",
-                "itemid": "02014fcf"
-            },
-            "dwarven_war_axe": {
-                "damage": "11",
-                "encumbrance": "14",
-                "coin": "165",
-                "upgrade": "dwarven_metal_ingot",
-                "perk": "dwarven",
-                "itemid": "00013993"
-            },
-            "ebony_war_axe": {
-                "damage": "15",
-                "encumbrance": "17",
-                "coin": "865",
-                "upgrade": "ebony_ingot",
-                "perk": "ebony",
-                "itemid": "000139ab"
-            },
-            "elven_war_axe": {
-                "damage": "12",
-                "encumbrance": "15",
-                "coin": "280",
-                "upgrade": "refined_moonstone",
-                "perk": "elven",
-                "itemid": "0001399b"
-            },
-            "falmer_war_axe": {
-                "damage": "11",
-                "encumbrance": "21",
-                "coin": "82",
-                "upgrade": "chaurus_chitin",
-                "perk": "n/a",
-                "itemid": "000302cd"
-            },
-            "forsworn_axe": {
-                "damage": "11",
-                "encumbrance": "15",
-                "coin": "90",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "000cc829"
-            },
-            "ghorbash's_ancestral_axe": {
-                "damage": "8",
-                "encumbrance": "11",
-                "coin": "30",
-                "upgrade": "iron_ingot",
-                "perk": "n/a",
-                "itemid": "0006a8fd"
-            },
-            "glass_war_axe": {
-                "damage": "14",
-                "encumbrance": "16",
-                "coin": "490",
-                "upgrade": "refined_malachite",
-                "perk": "glass",
-                "itemid": "000139a3"
-            },
-            "hoarfrost_dr": {
-                "damage": "5",
-                "encumbrance": "10",
-                "coin": "946",
-                "upgrade": "n/a",
-                "perk": "\u2013",
-                "itemid": "xx0179c9"
-            },
-            "honed_draugr_war_axe": {
-                "damage": "11",
-                "encumbrance": "16",
-                "coin": "27",
-                "upgrade": "steel_ingot",
-                "perk": "dwarven",
-                "itemid": "0005bf15"
-            },
-            "honed_falmer_war_axe": {
-                "damage": "13",
-                "encumbrance": "21",
-                "coin": "245",
-                "upgrade": "n/a",
-                "perk": "\u2013",
-                "itemid": "0006f700"
-            },
-            "illusory_war_axe": {
-                "damage": "1",
-                "encumbrance": "14",
-                "coin": "15",
-                "upgrade": "n/a",
-                "perk": "\u2013",
-                "itemid": "000e7a31"
-            },
-            "iron_war_axe": {
-                "damage": "8",
-                "encumbrance": "11",
-                "coin": "30",
-                "upgrade": "iron_ingot",
-                "perk": "n/a",
-                "itemid": "00013790"
-            },
-            "lunar_iron_war_axe": {
-                "damage": "8",
-                "encumbrance": "11",
-                "coin": "94",
-                "upgrade": "iron_ingot",
-                "perk": "n/a",
-                "itemid": "level_2\u20133:_0003b0c5"
-            },
-            "lunar_iron_war_axe143": {
-                "damage": "8",
-                "encumbrance": "11",
-                "coin": "128",
-                "upgrade": "level_4\u20135:_0003b0c6"
-            },
-            "lunar_iron_war_axe144": {
-                "damage": "8",
-                "encumbrance": "11",
-                "coin": "163",
-                "upgrade": "level_6+:_0003b0c7"
-            },
-            "lunar_steel_war_axe": {
-                "damage": "9",
-                "encumbrance": "12",
-                "coin": "119",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "level_2\u20133:_0003b0b8"
-            },
-            "lunar_steel_war_axe146": {
-                "damage": "9",
-                "encumbrance": "12",
-                "coin": "153",
-                "upgrade": "level_4\u20135:_0003b0bb"
-            },
-            "lunar_steel_war_axe147": {
-                "damage": "9",
-                "encumbrance": "12",
-                "coin": "188",
-                "upgrade": "level_6+:_0003b0be"
-            },
-            "nord_hero_war_axe": {
-                "damage": "12",
-                "encumbrance": "11",
-                "coin": "165",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "00068c63"
-            },
-            "nordic_war_axe_dr": {
-                "damage": "12",
-                "encumbrance": "14",
-                "coin": "350",
-                "upgrade": "quicksilver_ingot",
-                "perk": "advanced",
-                "itemid": "xx01cdb2"
-            },
-            "notched_pickaxe": {
-                "damage": "5",
-                "encumbrance": "10",
-                "coin": "303",
-                "upgrade": "iron_ingot",
-                "perk": "n/a",
-                "itemid": "001019d4"
-            },
-            "okin": {
-                "damage": "12",
-                "encumbrance": "11",
-                "coin": "320",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0008ffde"
-            },
-            "orcish_war_axe": {
-                "damage": "10",
-                "encumbrance": "13",
-                "coin": "90",
-                "upgrade": "orichalcum_ingot",
-                "perk": "orcish",
-                "itemid": "0001398b"
-            },
-            "pickaxe": {
-                "damage": "5",
-                "encumbrance": "10",
-                "coin": "5",
-                "upgrade": "n/a",
-                "perk": "\u2013",
-                "itemid": "000e3c16"
-            },
-            "poacher's_axe": {
-                "damage": "5",
-                "encumbrance": "10",
-                "coin": "32",
-                "upgrade": "steel_ingot",
-                "perk": "n/a",
-                "itemid": "000ae086"
-            },
-            "skyforge_steel_war_axe": {
-                "damage": "12",
-                "encumbrance": "12",
-                "coin": "80",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0009f260"
-            },
-            "stalhrim_war_axe_dr": {
-                "damage": "15",
-                "encumbrance": "16",
-                "coin": "1180",
-                "upgrade": "stalhrim",
-                "perk": "ebony",
-                "itemid": "xx01cdb9"
-            },
-            "steel_war_axe": {
-                "damage": "9",
-                "encumbrance": "12",
-                "coin": "55",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "00013983"
-            },
-            "ulfric's_war_axe": {
-                "damage": "9",
-                "encumbrance": "12",
-                "coin": "55",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "00013983"
-            },
-            "woodcutter's_axe": {
-                "damage": "5",
-                "encumbrance": "10",
-                "coin": "5",
-                "upgrade": "n/a",
-                "perk": "\u2013",
-                "itemid": "0002f2f4"
-            }
-        },
-        "other": {
-            "fork": {
-                "damage": "1",
-                "encumbrance": "0.5",
-                "coin": "5",
-                "itemid": "0001f25b"
-            },
-            "knife": {
-                "damage": "2",
-                "encumbrance": "0.5",
-                "coin": "1",
-                "itemid": "0001f25a"
-            }
-        }
-    },
-    "two-handed": {
-        "battleaxes": {
-            "ancient_nord_battle_axe": {
-                "damage": "18",
-                "encumbrance": "22",
-                "coin": "28",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0001cb64"
-            },
-            "daedric_battleaxe": {
-                "damage": "25",
-                "encumbrance": "27",
-                "coin": "2750",
-                "upgrade": "ebony_ingot",
-                "perk": "daedric",
-                "itemid": "000139b4"
-            },
-            "dragonbone_battleaxe_dg": {
-                "damage": "26",
-                "encumbrance": "30",
-                "coin": "3000",
-                "upgrade": "dragon_bone",
-                "perk": "dragon",
-                "itemid": "02014fc3"
-            },
-            "drainblood_battleaxe": {
-                "damage": "21",
-                "encumbrance": "5",
-                "coin": "266",
-                "upgrade": "n/a",
-                "perk": "-",
-                "itemid": "000f82fa"
-            },
-            "dwarven_battleaxe": {
-                "damage": "20",
-                "encumbrance": "23",
-                "coin": "300",
-                "upgrade": "dwarven_metal_ingot",
-                "perk": "dwarven",
-                "itemid": "00013994"
-            },
-            "ebony_battleaxe": {
-                "damage": "23",
-                "encumbrance": "26",
-                "coin": "1585",
-                "upgrade": "ebony_ingot",
-                "perk": "ebony",
-                "itemid": "000139ac"
-            },
-            "elven_battleaxe": {
-                "damage": "21",
-                "encumbrance": "24",
-                "coin": "520",
-                "upgrade": "refined_moonstone",
-                "perk": "elven",
-                "itemid": "0001399c"
-            },
-            "glass_battleaxe": {
-                "damage": "22",
-                "encumbrance": "25",
-                "coin": "900",
-                "upgrade": "refined_malachite",
-                "perk": "glass",
-                "itemid": "000139a4"
-            },
-            "headsman's_axe": {
-                "damage": "17",
-                "encumbrance": "11",
-                "coin": "15",
-                "upgrade": "n/a",
-                "perk": "-",
-                "itemid": "000be25e"
-            },
-            "honed_ancient_nord_battle_axe": {
-                "damage": "21",
-                "encumbrance": "25",
-                "coin": "50",
-                "upgrade": "steel_ingot",
-                "perk": "dwarven",
-                "itemid": "0005bf12"
-            },
-            "iron_battleaxe": {
-                "damage": "16",
-                "encumbrance": "20",
-                "coin": "55",
-                "upgrade": "iron_ingot",
-                "perk": "none",
-                "itemid": "00013980"
-            },
-            "nord_hero_battle_axe": {
-                "damage": "21",
-                "encumbrance": "20",
-                "coin": "300",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "00068c79"
-            },
-            "nordic_battleaxe_dr": {
-                "damage": "21",
-                "encumbrance": "23",
-                "coin": "650",
-                "upgrade": "quicksilver_ingot",
-                "perk": "advanced",
-                "itemid": "xx01cdad"
-            },
-            "orcish_battleaxe": {
-                "damage": "19",
-                "encumbrance": "25",
-                "coin": "165",
-                "upgrade": "orichalcum_ingot",
-                "perk": "orcish",
-                "itemid": "0001398c"
-            },
-            "skyforge_steel_battleaxe": {
-                "damage": "21",
-                "encumbrance": "21",
-                "coin": "150",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0009f25f"
-            },
-            "stalhrim_battleaxe_dr": {
-                "damage": "24",
-                "encumbrance": "25",
-                "coin": "2150",
-                "upgrade": "stalhrim",
-                "perk": "ebony",
-                "itemid": "xx01cdb8"
-            },
-            "steel_battleaxe_of_fiery_souls": {
-                "damage": "18",
-                "encumbrance": "21",
-                "coin": "320",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "00040002"
-            },
-            "steel_battleaxe": {
-                "damage": "18",
-                "encumbrance": "21",
-                "coin": "100",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "00013984"
-            },
-            "rueful_axe": {
-                "damage": "22",
-                "encumbrance": "10",
-                "coin": "1183",
-                "upgrade": "ebony_ingot",
-                "perk": "none",
-                "itemid": "0001c4e6"
-            },
-            "the_woodsman's_friend": {
-                "damage": "17",
-                "encumbrance": "20",
-                "coin": "28",
-                "upgrade": "n/a",
-                "perk": "-",
-                "itemid": "00022265"
-            },
-            "tsun's_battleaxe": {
-                "damage": "27",
-                "encumbrance": "36",
-                "coin": "1000",
-                "upgrade": "n/a",
-                "perk": "-",
-                "itemid": "0005bf18"
-            },
-            "wuuthrad": {
-                "damage": "25",
-                "encumbrance": "25",
-                "coin": "2000",
-                "upgrade": "n/a",
-                "perk": "-",
-                "itemid": "000956b5"
-            }
-        },
-        "greatswords": {
-            "ancient_nord_greatsword": {
-                "damage": "17",
-                "encumbrance": "18",
-                "coin": "35",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "000236a5"
-            },
-            "balgruuf's_greatsword": {
-                "damage": "17",
-                "encumbrance": "17",
-                "coin": "200",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "000946fc"
-            },
-            "bloodskal_blade_dr": {
-                "damage": "21",
-                "encumbrance": "16",
-                "coin": "500",
-                "upgrade": "silver_ingot",
-                "perk": "-",
-                "itemid": "xx01a578"
-            },
-            "daedric_greatsword": {
-                "damage": "24",
-                "encumbrance": "23",
-                "coin": "2500",
-                "upgrade": "ebony_ingot",
-                "perk": "daedric",
-                "itemid": "000139b7"
-            },
-            "dragonbone_greatsword_dg": {
-                "damage": "25",
-                "encumbrance": "27",
-                "coin": "2725",
-                "upgrade": "dragon_bone",
-                "perk": "dragon",
-                "itemid": "xx014fcc"
-            },
-            "dwarven_greatsword": {
-                "damage": "19",
-                "encumbrance": "19",
-                "coin": "270",
-                "upgrade": "dwarven_metal_ingot",
-                "perk": "dwarven",
-                "itemid": "00013997"
-            },
-            "ebony_greatsword": {
-                "damage": "22",
-                "encumbrance": "22",
-                "coin": "1440",
-                "upgrade": "ebony_ingot",
-                "perk": "ebony",
-                "itemid": "000139af"
-            },
-            "ebony_blade": {
-                "damage": "11",
-                "encumbrance": "10",
-                "coin": "2000",
-                "upgrade": "n/a",
-                "perk": "-",
-                "itemid": "000ea29c"
-            },
-            "elven_greatsword": {
-                "damage": "20",
-                "encumbrance": "20",
-                "coin": "470",
-                "upgrade": "refined_moonstone",
-                "perk": "elven",
-                "itemid": "0001399f"
-            },
-            "glass_greatsword": {
-                "damage": "21",
-                "encumbrance": "22",
-                "coin": "820",
-                "upgrade": "refined_malachite",
-                "perk": "glass",
-                "itemid": "000139a7"
-            },
-            "honed_ancient_nord_greatsword": {
-                "damage": "20",
-                "encumbrance": "21",
-                "coin": "63",
-                "upgrade": "steel_ingot",
-                "perk": "dwarven",
-                "itemid": "0005bf13"
-            },
-            "iron_greatsword": {
-                "damage": "15",
-                "encumbrance": "16",
-                "coin": "50",
-                "upgrade": "iron_ingot",
-                "perk": "none",
-                "itemid": "0001359d"
-            },
-            "nord_hero_greatsword": {
-                "damage": "20",
-                "encumbrance": "16",
-                "coin": "250",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "000a3115"
-            },
-            "nordic_greatsword_dr": {
-                "damage": "20",
-                "encumbrance": "19",
-                "coin": "585",
-                "upgrade": "quicksilver_ingot",
-                "perk": "advanced",
-                "itemid": "xx01cdaf"
-            },
-            "orcish_greatsword": {
-                "damage": "18",
-                "encumbrance": "18",
-                "coin": "75",
-                "upgrade": "orichalcum_ingot",
-                "perk": "orcish",
-                "itemid": "0001398f"
-            },
-            "silver_greatsword": {
-                "damage": "17",
-                "encumbrance": "12",
-                "coin": "160",
-                "upgrade": "n/a",
-                "perk": "-",
-                "itemid": "0010c6fb"
-            },
-            "skyforge_steel_greatsword": {
-                "damage": "20",
-                "encumbrance": "17",
-                "coin": "140",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0009f25e"
-            },
-            "stalhrim_greatsword_dr": {
-                "damage": "23",
-                "encumbrance": "21",
-                "coin": "1970",
-                "upgrade": "stalhrim",
-                "perk": "ebony",
-                "itemid": "xx01cdb6"
-            },
-            "steel_greatsword": {
-                "damage": "17",
-                "encumbrance": "17",
-                "coin": "90",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "00013987"
-            },
-            "stormfang_dr": {
-                "damage": "17",
-                "encumbrance": "17",
-                "coin": "1175",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "xx026b0b"
-            }
-        },
-        "warhammers": {
-            "aegisbane": {
-                "damage": "18",
-                "encumbrance": "24",
-                "coin": "180",
-                "upgrade": "iron_ingot",
-                "perk": "none",
-                "itemid": "000d2afe"
-            },
-            "champion's_cudgel_dr": {
-                "damage": "24",
-                "encumbrance": "27",
-                "coin": "1767",
-                "upgrade": "n/a",
-                "perk": "-",
-                "itemid": "xx01a578"
-            },
-            "daedric_warhammer": {
-                "damage": "27",
-                "encumbrance": "31",
-                "coin": "4000",
-                "upgrade": "ebony_ingot",
-                "perk": "daedric",
-                "itemid": "000139ba"
-            },
-            "dawnguard_warhammer_dg": {
-                "damage": "22",
-                "encumbrance": "26",
-                "coin": "110",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "000139ba"
-            },
-            "dawnguard_rune_hammer_dg": {
-                "damage": "22",
-                "encumbrance": "26",
-                "coin": "500",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "000139ba"
-            },
-            "dragonbone_warhammer_dg": {
-                "damage": "28",
-                "encumbrance": "33",
-                "coin": "4275",
-                "upgrade": "dragon_bone",
-                "perk": "dragon",
-                "itemid": "xx014fd0"
-            },
-            "dwarven_warhammer": {
-                "damage": "22",
-                "encumbrance": "27",
-                "coin": "325",
-                "upgrade": "dwarven_metal_ingot",
-                "perk": "dwarven",
-                "itemid": "0001399a"
-            },
-            "ebony_warhammer": {
-                "damage": "25",
-                "encumbrance": "30",
-                "coin": "1725",
-                "upgrade": "ebony_ingot",
-                "perk": "ebony",
-                "itemid": "000139b2"
-            },
-            "elven_warhammer": {
-                "damage": "23",
-                "encumbrance": "28",
-                "coin": "565",
-                "upgrade": "refined_moonstone",
-                "perk": "elven",
-                "itemid": "000139a2"
-            },
-            "glass_warhammer": {
-                "damage": "24",
-                "encumbrance": "29",
-                "coin": "985",
-                "upgrade": "refined_malachite",
-                "perk": "glass",
-                "itemid": "000139aa"
-            },
-            "iron_warhammer": {
-                "damage": "18",
-                "encumbrance": "24",
-                "coin": "60",
-                "upgrade": "iron_ingot",
-                "perk": "none",
-                "itemid": "00013981"
-            },
-            "nordic_warhammer_dr": {
-                "damage": "23",
-                "encumbrance": "27",
-                "coin": "700",
-                "upgrade": "quicksilver_ingot",
-                "perk": "advanced",
-                "itemid": "xx01cdb3"
-            },
-            "orcish_warhammer": {
-                "damage": "21",
-                "encumbrance": "26",
-                "coin": "180",
-                "upgrade": "orichalcum_ingot",
-                "perk": "orcish",
-                "itemid": "00013992"
-            },
-            "shagrol's_warhammer": {
-                "damage": "21",
-                "encumbrance": "26",
-                "coin": "200",
-                "upgrade": "orichalcum_ingot",
-                "perk": "orcish",
-                "itemid": "000223fb"
-            },
-            "stalhrim_warhammer_dr": {
-                "damage": "26",
-                "encumbrance": "29",
-                "coin": "2850",
-                "upgrade": "stalhrim",
-                "perk": "ebony",
-                "itemid": "xx01cdba"
-            },
-            "steel_warhammer": {
-                "damage": "20",
-                "encumbrance": "25",
-                "coin": "110",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0001398a"
-            },
-            "the_longhammer": {
-                "damage": "21",
-                "encumbrance": "18",
-                "coin": "90",
-                "upgrade": "orichalcum_ingot",
-                "perk": "orcish",
-                "itemid": "000ae085"
-            },
-            "trollsbane": {
-                "damage": "20",
-                "encumbrance": "25",
-                "coin": "121",
-                "upgrade": "steel_ingot",
-                "perk": "steel",
-                "itemid": "0006af63"
-            },
-            "volendrung": {
-                "damage": "25",
-                "encumbrance": "26",
-                "coin": "1843",
-                "upgrade": "ebony_ingot",
-                "perk": "none",
-                "itemid": "0002acd2"
-            }
-        }
-    },
-    "archery": {
-        "bows": {
-            "ancient_nord_bow": {
-                "damage": "8",
-                "encumbrance": "12",
-                "coin": "45",
-                "speed": "0.875",
-                "dps": "1",
-                "(damagepersecond)": "steel_ingot",
-                "upgrade": "steel",
-                "perk": "000302ca"
-            },
-            "angi's_bow": {
-                "damage": "7",
-                "encumbrance": "7",
-                "coin": "50",
-                "speed": "0.937",
-                "dps": "1",
-                "(damagepersecond)": "steel_ingot",
-                "upgrade": "steel",
-                "perk": "000cc392"
-            },
-            "auriel's_bow_dg": {
-                "damage": "13",
-                "encumbrance": "11",
-                "coin": "1000",
-                "speed": "1.0",
-                "dps": "2",
-                "(damagepersecond)": "refined_moonstone",
-                "upgrade": "elven",
-                "perk": "xx000800"
-            },
-            "bound_bow": {
-                "damage": "18",
-                "encumbrance": "0",
-                "coin": "0",
-                "speed": "0.875",
-                "dps": "1",
-                "(damagepersecond)": "n/a",
-                "upgrade": "n/a",
-                "perk": "00058f60"
-            },
-            "bound_bow_(mystic_binding)": {
-                "damage": "24",
-                "encumbrance": "0",
-                "coin": "0",
-                "speed": "0.875",
-                "dps": "1",
-                "(damagepersecond)": "n/a",
-                "upgrade": "n/a",
-                "perk": "000424f8"
-            },
-            "bow_of_shadows_\u00a0creation_club": {
-                "damage": "19",
-                "encumbrance": "18",
-                "coin": "2500",
-                "speed": "0.9375",
-                "dps": "3",
-                "(damagepersecond)": "ebony_ingot",
-                "upgrade": "n/a",
-                "perk": "xxxxx\u00ad807"
-            },
-            "bow_of_the_hunt": {
-                "damage": "10",
-                "encumbrance": "7",
-                "coin": "434",
-                "speed": "0.937",
-                "dps": "1",
-                "(damagepersecond)": "steel_ingot",
-                "upgrade": "steel",
-                "perk": "000ab705"
-            },
-            "daedric_bow": {
-                "damage": "19",
-                "encumbrance": "18",
-                "coin": "2500",
-                "speed": "0.50",
-                "dps": "1",
-                "(damagepersecond)": "ebony_ingot",
-                "upgrade": "daedric",
-                "perk": "000139b5"
-            },
-            "dragonbone_bow_dg": {
-                "damage": "20",
-                "encumbrance": "20",
-                "coin": "2725",
-                "speed": "0.75",
-                "dps": "1",
-                "(damagepersecond)": "dragon_bone",
-                "upgrade": "dragon",
-                "perk": "xx0176f1"
-            },
-            "drainspell_bow": {
-                "damage": "14",
-                "encumbrance": "6",
-                "coin": "458",
-                "speed": "0.875",
-                "dps": "2",
-                "(damagepersecond)": "n/a",
-                "upgrade": "none",
-                "perk": "000f82fc"
-            },
-            "dravin's_bow": {
-                "damage": "7",
-                "encumbrance": "7",
-                "coin": "50",
-                "speed": "0.937",
-                "dps": "1",
-                "(damagepersecond)": "leather_strips",
-                "upgrade": "steel",
-                "perk": "0006b9ad"
-            },
-            "dwarven_bow": {
-                "damage": "12",
-                "encumbrance": "10",
-                "coin": "270",
-                "speed": "0.750",
-                "dps": "1",
-                "(damagepersecond)": "dwarven_metal_ingot",
-                "upgrade": "dwarven",
-                "perk": "00013995"
-            },
-            "dwarven_black_bow_of_fate_dr": {
-                "damage": "13",
-                "encumbrance": "10",
-                "coin": "1446",
-                "speed": "0.750",
-                "dps": "1",
-                "(damagepersecond)": "ebony_ingot",
-                "upgrade": "dwarven",
-                "perk": "xx02c01a"
-            },
-            "ebony_bow": {
-                "damage": "17",
-                "encumbrance": "16",
-                "coin": "1440",
-                "speed": "0.562",
-                "dps": "1",
-                "(damagepersecond)": "ebony_ingot",
-                "upgrade": "ebony",
-                "perk": "000139ad"
-            },
-            "elven_bow": {
-                "damage": "13",
-                "encumbrance": "12",
-                "coin": "470",
-                "speed": "0.687",
-                "dps": "1",
-                "(damagepersecond)": "refined_moonstone",
-                "upgrade": "elven",
-                "perk": "0001399d"
-            },
-            "falmer_bow": {
-                "damage": "12",
-                "encumbrance": "15",
-                "coin": "135",
-                "speed": "0.75",
-                "dps": "1",
-                "(damagepersecond)": "chaurus_chitin",
-                "upgrade": "none",
-                "perk": "00038340"
-            },
-            "falmer_supple_bow": {
-                "damage": "15",
-                "encumbrance": "20",
-                "coin": "410",
-                "speed": "0.75",
-                "dps": "2",
-                "(damagepersecond)": "n/a",
-                "upgrade": "none",
-                "perk": "00083167"
-            },
-            "firiniel's_end": {
-                "damage": "13",
-                "encumbrance": "12",
-                "coin": "785",
-                "speed": "0.687",
-                "dps": "1",
-                "(damagepersecond)": "refined_moonstone",
-                "upgrade": "elven",
-                "perk": "00017059"
-            },
-            "forsworn_bow": {
-                "damage": "12",
-                "encumbrance": "11",
-                "coin": "145",
-                "speed": "0.875",
-                "dps": "2",
-                "(damagepersecond)": "steel_ingot",
-                "upgrade": "steel",
-                "perk": "000cee9b"
-            },
-            "froki's_bow": {
-                "damage": "6",
-                "encumbrance": "5",
-                "coin": "307",
-                "speed": "1.0",
-                "dps": "1",
-                "(damagepersecond)": "iron_ingot",
-                "upgrade": "none",
-                "perk": "000c0186"
-            },
-            "gauldur_blackbow": {
-                "damage": "8",
-                "encumbrance": "12",
-                "coin": "253",
-                "speed": "0.875",
-                "dps": "1",
-                "(damagepersecond)": "steel_ingot",
-                "upgrade": "dwarven",
-                "perk": "level_1\u201311:_000a5def"
-            },
-            "gauldur_blackbow244": {
-                "damage": "8",
-                "encumbrance": "12",
-                "coin": "407",
-                "speed": "0.875",
-                "dps": "level_12\u201318:_000f5d1f"
-            },
-            "gauldur_blackbow245": {
-                "damage": "14",
-                "encumbrance": "18",
-                "coin": "530",
-                "speed": "0.875",
-                "dps": "2",
-                "(damagepersecond)": "level_19\u201326:_000f5d20"
-            },
-            "gauldur_blackbow246": {
-                "damage": "14",
-                "encumbrance": "18",
-                "coin": "750",
-                "speed": "0.875",
-                "dps": "level_27\u201335:_000f5d21"
-            },
-            "gauldur_blackbow247": {
-                "damage": "14",
-                "encumbrance": "18",
-                "coin": "972",
-                "speed": "0.875",
-                "dps": "level_36+:_000f5d22"
-            },
-            "glass_bow": {
-                "damage": "15",
-                "encumbrance": "14",
-                "coin": "820",
-                "speed": "0.625",
-                "dps": "1",
-                "(damagepersecond)": "refined_malachite",
-                "upgrade": "glass",
-                "perk": "000139a5"
-            },
-            "glass_bow_of_the_stag_prince_dr": {
-                "damage": "16",
-                "encumbrance": "14",
-                "coin": "375",
-                "speed": "0.625",
-                "dps": "2",
-                "(damagepersecond)": "refined_malachite",
-                "upgrade": "glass",
-                "perk": "xx018ed5"
-            },
-            "hunting_bow": {
-                "damage": "7",
-                "encumbrance": "7",
-                "coin": "50",
-                "speed": "0.937",
-                "dps": "1",
-                "(damagepersecond)": "leather_strips",
-                "upgrade": "steel",
-                "perk": "0010e2dd"
-            },
-            "imperial_bow": {
-                "damage": "9",
-                "encumbrance": "8",
-                "coin": "90",
-                "speed": "0.75",
-                "dps": "1",
-                "(damagepersecond)": "steel_ingot",
-                "upgrade": "none",
-                "perk": "00013841"
-            },
-            "karliah's_bow": {
-                "damage": "25",
-                "encumbrance": "9",
-                "coin": "5",
-                "speed": "0.625",
-                "dps": "3",
-                "(damagepersecond)": "n/a",
-                "upgrade": "none",
-                "perk": "000deed8"
-            },
-            "long_bow": {
-                "damage": "6",
-                "encumbrance": "5",
-                "coin": "30",
-                "speed": "1.0",
-                "dps": "1",
-                "(damagepersecond)": "firewood",
-                "upgrade": "none",
-                "perk": "0003b562"
-            },
-            "nord_hero_bow": {
-                "damage": "11",
-                "encumbrance": "7",
-                "coin": "200",
-                "speed": "0.875",
-                "dps": "1",
-                "(damagepersecond)": "steel_ingot",
-                "upgrade": "none",
-                "perk": "00068c57"
-            },
-            "nordic_bow_dr": {
-                "damage": "13",
-                "encumbrance": "11",
-                "coin": "580",
-                "speed": "0.6875",
-                "dps": "1",
-                "(damagepersecond)": "quicksilver_ingot",
-                "upgrade": "advanced",
-                "perk": "xx026232"
-            },
-            "orcish_bow": {
-                "damage": "10",
-                "encumbrance": "9",
-                "coin": "150",
-                "speed": "0.812",
-                "dps": "1",
-                "(damagepersecond)": "orichalcum_ingot",
-                "upgrade": "orcish",
-                "perk": "0001398d"
-            },
-            "stalhrim_bow_dr": {
-                "damage": "17",
-                "encumbrance": "15",
-                "coin": "1800",
-                "speed": "0.5625",
-                "dps": "1",
-                "(damagepersecond)": "stalhrim",
-                "upgrade": "ebony",
-                "perk": "xx026231"
-            },
-            "supple_ancient_nord_bow": {
-                "damage": "14",
-                "encumbrance": "18",
-                "coin": "235",
-                "speed": "0.875",
-                "dps": "2",
-                "(damagepersecond)": "n/a",
-                "upgrade": "none",
-                "perk": "0005d179"
-            },
-            "nightingale_bow": {
-                "damage": "12",
-                "encumbrance": "9",
-                "coin": "493",
-                "speed": "0.50",
-                "dps": "1",
-                "(damagepersecond)": "ebony_ingot",
-                "upgrade": "none",
-                "perk": "level_1\u201318:_0007e5c3"
-            },
-            "nightingale_bow260": {
-                "damage": "13",
-                "encumbrance": "11",
-                "coin": "838",
-                "speed": "0.50",
-                "dps": "level_19\u201326:_000f6529"
-            },
-            "nightingale_bow261": {
-                "damage": "15",
-                "encumbrance": "13",
-                "coin": "1409",
-                "speed": "0.50",
-                "dps": "level_27\u201335:_000f652a"
-            },
-            "nightingale_bow262": {
-                "damage": "17",
-                "encumbrance": "15",
-                "coin": "2240",
-                "speed": "0.50",
-                "dps": "level_36\u201345:_000f652b"
-            },
-            "nightingale_bow263": {
-                "damage": "19",
-                "encumbrance": "18",
-                "coin": "3405",
-                "speed": "0.50",
-                "dps": "level_46+:_000f652c"
-            },
-            "zephyr_dg": {
-                "damage": "12",
-                "encumbrance": "10",
-                "coin": "670",
-                "speed": "1.0",
-                "dps": "2",
-                "(damagepersecond)": "dwarven_metal_ingot",
-                "upgrade": "dwarven",
-                "perk": "xx00cfb6"
-            }
-        },
-        "arrows": {
-            "ancient_nord_arrow": {
-                "damage": "10",
-                "coin": "1"
-            },
-            "bloodcursed_elven_arrow_dg": {
-                "damage": "16",
-                "coin": "6"
-            },
-            "daedric_arrow": {
-                "damage": "24",
-                "coin": "8"
-            },
-            "dragonbone_arrow_dg": {
-                "damage": "25",
-                "coin": "9"
-            },
-            "dwarven_arrow": {
-                "damage": "14",
-                "coin": "4"
-            },
-            "dwarven_sphere_centurion_arrow": {
-                "damage": "20",
-                "coin": "0"
-            },
-            "ebony_arrow": {
-                "damage": "20",
-                "coin": "7"
-            },
-            "elven_arrow": {
-                "damage": "16",
-                "coin": "5"
-            },
-            "falmer_arrow": {
-                "damage": "7",
-                "coin": "1"
-            },
-            "forsworn_arrow": {
-                "damage": "7",
-                "coin": "1"
-            },
-            "glass_arrow": {
-                "damage": "18",
-                "coin": "6"
-            },
-            "iron_arrow": {
-                "damage": "8",
-                "coin": "1"
-            },
-            "nordic_arrow_dr": {
-                "damage": "14",
-                "coin": "4"
-            },
-            "orcish_arrow": {
-                "damage": "12",
-                "coin": "3"
-            },
-            "practice_arrow": {
-                "damage": "0",
-                "coin": "0"
-            },
-            "riekling_spear_dr": {
-                "damage": "10",
-                "coin": "2"
-            },
-            "rusty_arrow": {
-                "damage": "4",
-                "coin": "0"
-            },
-            "stalhrim_arrow_dr": {
-                "damage": "20",
-                "coin": "7"
-            },
-            "steel_arrow": {
-                "damage": "10",
-                "coin": "2"
-            },
-            "sunhallowed_elven_arrow_dg": {
-                "damage": "16",
-                "coin": "16"
-            }
-        },
-        "crossbows": {
-            "crossbow": {
-                "damage": "19",
-                "encumbrance": "14",
-                "coin": "120",
-                "upgradematerial": "steel_ingot",
-                "additionaleffects": "-",
-                "itemid": "xx000801"
-            },
-            "dwarven_crossbow": {
-                "damage": "22",
-                "encumbrance": "20",
-                "coin": "350",
-                "upgradematerial": "dwarven_metal_ingot",
-                "additionaleffects": "-",
-                "itemid": "xx00b647"
-            },
-            "enhanced_crossbow": {
-                "damage": "19",
-                "encumbrance": "15",
-                "coin": "200",
-                "upgradematerial": "steel_ingot",
-                "additionaleffects": "attacks_ignore_50%_of_armor.",
-                "itemid": "xx00f19e"
-            },
-            "enhanced_dwarven_crossbow": {
-                "damage": "22",
-                "encumbrance": "21",
-                "coin": "550",
-                "upgradematerial": "dwarven_metal_ingot",
-                "additionaleffects": "attacks_ignore_50%_of_armor.",
-                "itemid": "xx00f19f"
-            }
-        },
-        "bolts": {
-            "steel_bolt": {
-                "damage": "10",
-                "encumbrance": "0",
-                "coin": "1",
-                "description": "-",
-                "itemid": "xx000bb3"
-            },
-            "dwarven_bolt": {
-                "damage": "14",
-                "encumbrance": "0",
-                "coin": "3",
-                "description": "-",
-                "itemid": "xx00d099"
-            },
-            "exploding_steel_bolt_of_fire": {
-                "damage": "10",
-                "encumbrance": "0",
-                "coin": "5",
-                "description": "explodes_for_10_points_of_fire_damage.",
-                "itemid": "xx00f1a0"
-            },
-            "exploding_steel_bolt_of_ice": {
-                "damage": "10",
-                "encumbrance": "0",
-                "coin": "5",
-                "description": "explodes_for_10_points_of_frost_damage_to_health_and_stamina.",
-                "itemid": "xx00f1bb"
-            },
-            "exploding_steel_bolt_of_shock": {
-                "damage": "10",
-                "encumbrance": "0",
-                "coin": "5",
-                "description": "explodes_for_10_points_of_shock_damage_to_health_and_half_that_to_magicka.",
-                "itemid": "xx00f1bc"
-            },
-            "exploding_dwarven_bolt_of_fire": {
-                "damage": "14",
-                "encumbrance": "0",
-                "coin": "15",
-                "description": "explodes_for_15_points_of_fire_damage.",
-                "itemid": "xx00f1b1"
-            },
-            "exploding_dwarven_bolt_of_ice": {
-                "damage": "14",
-                "encumbrance": "0",
-                "coin": "15",
-                "description": "explodes_for_15_points_of_frost_damage_to_health_and_stamina.",
-                "itemid": "xx00f1b7"
-            },
-            "exploding_dwarven_bolt_of_shock": {
-                "damage": "14",
-                "encumbrance": "0",
-                "coin": "15",
-                "description": "explodes_for_15_points_of_shock_damage_to_health_and_half_that_to_magicka",
-                "itemid": "xx00f1b9"
-            }
-        }
-    }
+	 "alessandras_dagger": {"damage":5,"encumbrance":1.0,"gold":10,"upgrade":null,"perk":null,"item_id":"00043E1E"},
+	 "blade_of_sacrifice": {"damage":10,"encumbrance":4.0,"gold":144,"upgrade":"Ebony Ingot","perk":null,"item_id":"00079B1D"},
+	 "blade_of_woe": {"damage":12,"encumbrance":7.0,"gold":880,"upgrade":null,"perk":"Steel","item_id":"0009CCDC"},
+	 "bloodthorn": {"damage":8,"encumbrance":2.5,"gold":183,"upgrade":"Steel Ingot","perk":"Steel","item_id":"000A4DCE"},
+	 "borvirs_dagger": {"damage":8,"encumbrance":4.0,"gold":18,"upgrade":"Refined Moonstone","perk":"Elven","item_id":"000ECD54"},
+	 "daedric_dagger": {"damage":11,"encumbrance":6.0,"gold":500,"upgrade":"Ebony Ingot","perk":"Daedric","item_id":"000139B6"},
+	 "dragon_priest_dagger": {"damage":6,"encumbrance":5.0,"gold":9,"upgrade":null,"perk":null,"item_id":"0001C1FE"},
+	 "dragonbone_dagger_dg": {"damage":12,"encumbrance":6.5,"gold":600,"upgrade":"Dragon Bone","perk":"Dragon","item_id":"xx014fcb"},
+	 "dwarven_dagger": {"damage":7,"encumbrance":3.5,"gold":55,"upgrade":"Dwarven Metal Ingot","perk":"Dwarven","item_id":"00013996"},
+	 "ebony_dagger": {"damage":10,"encumbrance":5.0,"gold":290,"upgrade":"Ebony Ingot","perk":"Ebony","item_id":"000139AE"},
+	 "elven_dagger": {"damage":8,"encumbrance":4.0,"gold":95,"upgrade":"Refined Moonstone","perk":"Elven","item_id":"0001399E"},
+	 "glass_dagger": {"damage":9,"encumbrance":4.5,"gold":165,"upgrade":"Refined Malachite","perk":"Glass","item_id":"000139A6"},
+	 "iron_dagger": {"damage":4,"encumbrance":2.0,"gold":10,"upgrade":"Iron Ingot","perk":null,"item_id":"0001397E"},
+	 "kahvozeins_fang": {"damage":6,"encumbrance":5.0,"gold":9,"upgrade":null,"perk":null,"item_id":"000D0758"},
+	 "keening": {"damage":8,"encumbrance":4.0,"gold":5,"upgrade":null,"perk":null,"item_id":"0006A13C"},
+	 "mehrunes_razor": {"damage":11,"encumbrance":3.0,"gold":860,"upgrade":"Ebony Ingot","perk":null,"item_id":"000240D2"},
+	 "nettlebane": {"damage":6,"encumbrance":10.0,"gold":5,"upgrade":"Ebony Ingot","perk":null,"item_id":"0001C492"},
+	 "nordic_dagger_dr": {"damage":8,"encumbrance":3.5,"gold":115,"upgrade":"Quicksilver Ingot","perk":"Advanced","item_id":"xx01cdae"},
+	 "orcish_dagger": {"damage":6,"encumbrance":3.0,"gold":30,"upgrade":"Orichalcum Ingot","perk":"Orcish","item_id":"0001398E"},
+	 "rundis_dagger": {"damage":5,"encumbrance":2.5,"gold":18,"upgrade":"Steel Ingot","perk":"Steel","item_id":"000ECD53"},
+	 "shiv": {"damage":5,"encumbrance":2.0,"gold":5,"upgrade":null,"perk":null,"item_id":"000426C8"},
+	 "skyforge_steel_dagger": {"damage":8,"encumbrance":2.5,"gold":25,"upgrade":null,"perk":null,"item_id":"0009F25D"},
+	 "stalhrim_dagger_dr": {"damage":10,"encumbrance":4.5,"gold":395,"upgrade":"Stalhrim","perk":"Ebony","item_id":"xx01cdb5"},
+	 "steel_dagger": {"damage":5,"encumbrance":2.5,"gold":18,"upgrade":"Steel Ingot","perk":"Steel","item_id":"00013986"},
+	 "valdrs_lucky_dagger": {"damage":5,"encumbrance":2.5,"gold":15,"upgrade":"Steel Ingot","perk":"Steel","item_id":"000B994E"},
+	 "daedric_mace": {"damage":16,"encumbrance":20,"gold":1750,"upgrade":"Ebony Ingot","perk":"Daedric","item_id":"000139B8"},
+	 "dragonbone_mace_dg": {"damage":17,"encumbrance":22,"gold":2000,"upgrade":"Dragon Bone","perk":"Dragon","item_id":"xx014fcd"},
+	 "dwarven_mace": {"damage":12,"encumbrance":16,"gold":190,"upgrade":"Dwarven Metal Ingot","perk":"Dwarven","item_id":"00013998"},
+	 "ebony_mace": {"damage":16,"encumbrance":19,"gold":1000,"upgrade":"Ebony Ingot","perk":"Ebony","item_id":"000139B0"},
+	 "elven_mace": {"damage":13,"encumbrance":17,"gold":330,"upgrade":"Refined Moonstone","perk":"Elven","item_id":"000139A0"},
+	 "glass_mace": {"damage":14,"encumbrance":18,"gold":575,"upgrade":"Refined Malachite","perk":"Glass","item_id":"000139A8"},
+	 "horksbane_dr": {"damage":10,"encumbrance":14,"gold":250,"upgrade":"Steel Ingot","perk":"Steel","item_id":"xx026490"},
+	 "iron_mace": {"damage":9,"encumbrance":13,"gold":35,"upgrade":"Iron Ingot","perk":null,"item_id":"00013982"},
+	 "lunar_iron_mace": {"damage":9,"encumbrance":13,"gold":99,"upgrade":"Iron Ingot","perk":null,"item_id":"Level 2\u20133: 0003B0BF"},
+	 "lunar_iron_mace0": {"damage":9,"encumbrance":13,"gold":133,"upgrade":"Iron Ingot","perk":null,"item_id":"Level 4\u20135: 0003B0C0"},
+	 "lunar_iron_mace1": {"damage":9,"encumbrance":13,"gold":168,"upgrade":"Iron Ingot","perk":null,"item_id":"Level 6+: 0003B0C1"},
+	 "lunar_steel_mace": {"damage":10,"encumbrance":14,"gold":129,"upgrade":"Iron Ingot","perk":null,"item_id":"Level 4\u20135: 0003B0B6"},
+	 "lunar_steel_mace0": {"damage":10,"encumbrance":14,"gold":163,"upgrade":"Iron Ingot","perk":null,"item_id":"Level 6\u20137: 0003B0B9"},
+	 "lunar_steel_mace1": {"damage":10,"encumbrance":14,"gold":198,"upgrade":"Iron Ingot","perk":null,"item_id":"Level 8+: 0003B0BC"},
+	 "mace_of_molag_bal": {"damage":16,"encumbrance":18,"gold":1257,"upgrade":"Ebony Ingot","perk":null,"item_id":"000233E3"},
+	 "nordic_mace_dr": {"damage":13,"encumbrance":16,"gold":410,"upgrade":"Quicksilver Ingot","perk":"Advanced","item_id":"xx01cdb0"},
+	 "orcish_mace": {"damage":11,"encumbrance":15,"gold":105,"upgrade":"Orichalcum Ingot","perk":"Orcish","item_id":"00013990"},
+	 "prelates_mace_dg": {"damage":13,"encumbrance":7,"gold":330,"upgrade":"Refined Moonstone","perk":"Elven","item_id":"xx01681e"},
+	 "rusty_mace": {"damage":7,"encumbrance":13,"gold":5,"upgrade":null,"perk":"-","item_id":"00022F0F"},
+	 "stalhrim_mace_dr": {"damage":16,"encumbrance":18,"gold":1375,"upgrade":"Stalhrim","perk":"Ebony","item_id":"xx01cdb7"},
+	 "steel_mace": {"damage":10,"encumbrance":14,"gold":65,"upgrade":"Steel Ingot","perk":"Steel","item_id":"00013988"},
+	 "akaviri_sword_dg": {"damage":11,"encumbrance":10,"gold":"300","upgrade":null,"perk":"-","item_id":"xx014555"},
+	 "amrens_family_sword": {"damage":7,"encumbrance":9,"gold":"25","upgrade":"Iron Ingot","perk":null,"item_id":"000647AC"},
+	 "ancient_nord_sword": {"damage":8,"encumbrance":12,"gold":"13","upgrade":"Steel Ingot","perk":"Steel","item_id":"0002C66F"},
+	 "blades_sword": {"damage":11,"encumbrance":10,"gold":"300","upgrade":"Steel Ingot","perk":"Steel","item_id":"0003AEB9"},
+	 "bloodscythe_dr": {"damage":13,"encumbrance":10,"gold":"1859","upgrade":"Ebony Ingot","perk":"Daedric","item_id":"xx018ddd"},
+	 "bolars_oathblade": {"damage":11,"encumbrance":10,"gold":"1014","upgrade":"Quicksilver Ingot","perk":"Steel","item_id":"000C1989"},
+	 "ceremonial_sword": {"damage":8,"encumbrance":12,"gold":"5","upgrade":"Steel Ingot","perk":"Steel","item_id":"0008ADFC"},
+	 "chillrend": {"damage":10,"encumbrance":11,"gold":"552","upgrade":"Refined Malachite","perk":"Glass","item_id":"Level 1\u201310: 000F8313"},
+	 "chillrend0": {"damage":11,"encumbrance":12,"gold":"635","upgrade":"Refined Malachite","perk":"Glass","item_id":"Level 11\u201318: 000F8314"},
+	 "chillrend1": {"damage":12,"encumbrance":13,"gold":"872","upgrade":"Refined Malachite","perk":"Glass","item_id":"Level 19\u201326: 000F8315"},
+	 "chillrend2": {"damage":13,"encumbrance":14,"gold":"846","upgrade":"Refined Malachite","perk":"Glass","item_id":"Level 27\u201335: 000F8316"},
+	 "chillrend3": {"damage":14,"encumbrance":15,"gold":"1111","upgrade":"Refined Malachite","perk":"Glass","item_id":"Level 36\u201345: 000F8317"},
+	 "chillrend4": {"damage":15,"encumbrance":16,"gold":"1442","upgrade":"Refined Malachite","perk":"Glass","item_id":"Level 46+: 000F8318"},
+	 "daedric_sword": {"damage":14,"encumbrance":16,"gold":"1250","upgrade":"Ebony Ingot","perk":"Daedric","item_id":"000139B9"},
+	 "dawnbreaker": {"damage":12,"encumbrance":10,"gold":"740","upgrade":"Ebony Ingot","perk":null,"item_id":"0004E4EE"},
+	 "dragonbane": {"damage":10,"encumbrance":10,"gold":"789","upgrade":"Quicksilver Ingot","perk":"Steel","item_id":"Level 1\u201318: 000F1AC1"},
+	 "dragonbane0": {"damage":11,"encumbrance":11,"gold":"1046","upgrade":"Quicksilver Ingot","perk":"Steel","item_id":"Level 19\u201326: 000F71CD"},
+	 "dragonbane1": {"damage":12,"encumbrance":12,"gold":"1189","upgrade":"Quicksilver Ingot","perk":"Steel","item_id":"Level 27\u201335: 000F71CE"},
+	 "dragonbane2": {"damage":13,"encumbrance":13,"gold":"1860","upgrade":"Quicksilver Ingot","perk":"Steel","item_id":"Level 36\u201345: 000F71CF"},
+	 "dragonbane3": {"damage":14,"encumbrance":14,"gold":"2596","upgrade":"Quicksilver Ingot","perk":"Steel","item_id":"Level 46+: 000F71D0"},
+	 "dragonbone_sword_dg": {"damage":15,"encumbrance":19,"gold":"1500","upgrade":"Dragon Bone","perk":"Dragon","item_id":"xx014fce"},
+	 "drainheart_sword": {"damage":11,"encumbrance":3,"gold":"73","upgrade":null,"perk":"-","item_id":"000F71DD"},
+	 "dwarven_sword": {"damage":10,"encumbrance":12,"gold":"135","upgrade":"Dwarven Metal Ingot","perk":"Dwarven","item_id":"00013999"},
+	 "ebony_sword": {"damage":13,"encumbrance":15,"gold":"720","upgrade":"Ebony Ingot","perk":"Ebony","item_id":"000139B1"},
+	 "eduj": {"damage":11,"encumbrance":9,"gold":"300","upgrade":"Steel Ingot","perk":"Steel","item_id":"0008FFDF"},
+	 "elven_sword": {"damage":11,"encumbrance":13,"gold":"235","upgrade":"Refined Moonstone","perk":"Elven","item_id":"000139A1"},
+	 "falmer_sword": {"damage":10,"encumbrance":18,"gold":"67","upgrade":"Chaurus Chitin","perk":null,"item_id":"0002E6D1"},
+	 "forsworn_sword": {"damage":10,"encumbrance":13,"gold":"70","upgrade":"Steel Ingot","perk":"Steel","item_id":"000CADE9"},
+	 "gauldur_blackblade": {"damage":8,"encumbrance":12,"gold":"234","upgrade":"Steel Ingot","perk":"Dwarven","item_id":"Level 1\u201311: 000AB702"},
+	 "gauldur_blackblade0": {"damage":8,"encumbrance":12,"gold":"465","upgrade":"Steel Ingot","perk":"Dwarven","item_id":"Level 12\u201318: 000F5D1A"},
+	 "gauldur_blackblade1": {"damage":11,"encumbrance":15,"gold":"669","upgrade":"Steel Ingot","perk":"Dwarven","item_id":"Level 19\u201326: 000F5D1B"},
+	 "gauldur_blackblade2": {"damage":11,"encumbrance":15,"gold":"975","upgrade":"Steel Ingot","perk":"Dwarven","item_id":"Level 27\u201335: 000F5D1C"},
+	 "gauldur_blackblade3": {"damage":11,"encumbrance":15,"gold":"1286","upgrade":"Steel Ingot","perk":"Dwarven","item_id":"Level 36+: 000F5D1D"},
+	 "ghostblade": {"damage":8,"encumbrance":1,"gold":"300","upgrade":"3 Ectoplasm","perk":null,"item_id":"00094A2B"},
+	 "glass_sword": {"damage":12,"encumbrance":14,"gold":"410","upgrade":"Refined Malachite","perk":"Glass","item_id":"000139A9"},
+	 "grimsever": {"damage":12,"encumbrance":14,"gold":"727","upgrade":"Refined Malachite","perk":"Glass","item_id":"00053379"},
+	 "harkons_sword_dg": {"damage":8,"encumbrance":9,"gold":"1472","upgrade":"Steel Ingot","perk":"Steel","item_id":"020067CF"},
+	 "herebanes_courage": {"damage":11,"encumbrance":13,"gold":"639","upgrade":"Refined Moonstone","perk":"Elven","item_id":"000F9648"},
+	 "hjaltis_sword": {"damage":8,"encumbrance":12,"gold":"13","upgrade":null,"perk":"-","item_id":"00068976"},
+	 "honed_ancient_nord_sword": {"damage":11,"encumbrance":15,"gold":"23","upgrade":"Steel Ingot","perk":"Dwarven","item_id":"0005BF14"},
+	 "honed_falmer_sword": {"damage":12,"encumbrance":18,"gold":"205","upgrade":null,"perk":"-","item_id":"0006F6FF"},
+	 "imperial_sword": {"damage":8,"encumbrance":10,"gold":"23","upgrade":"Steel Ingot","perk":"Steel","item_id":"000135B8"},
+	 "iron_sword": {"damage":7,"encumbrance":9,"gold":"25","upgrade":"Iron Ingot","perk":null,"item_id":"00012EB7"},
+	 "lunar_iron_sword": {"damage":7,"encumbrance":9,"gold":"89","upgrade":"Iron Ingot","perk":null,"item_id":"Level 2\u20133: 0003B0C2"},
+	 "lunar_iron_sword0": {"damage":7,"encumbrance":9,"gold":"123","upgrade":"Iron Ingot","perk":null,"item_id":"Level 4\u20135: 0003B0C3"},
+	 "lunar_iron_sword1": {"damage":7,"encumbrance":9,"gold":"158","upgrade":"Iron Ingot","perk":null,"item_id":"Level 6+: 0003B0C4"},
+	 "lunar_steel_sword": {"damage":8,"encumbrance":10,"gold":"**","upgrade":"Steel Ingot","perk":"Steel","item_id":"Level 4\u20135: 0003B0B7"},
+	 "lunar_steel_sword0": {"damage":8,"encumbrance":10,"gold":"103","upgrade":"Steel Ingot","perk":"Steel","item_id":"Level 6\u20137: 0003B0BA"},
+	 "lunar_steel_sword1": {"damage":8,"encumbrance":10,"gold":"138","upgrade":"Steel Ingot","perk":"Steel","item_id":"Level 8+: 0003B0BD"},
+	 "miraaks_sword_dr": {"damage":16,"encumbrance":3,"gold":"427","upgrade":"Daedra Heart Ebony Ingot","perk":"Dwarven","item_id":"xx039fb4"},
+	 "nightingale_blade": {"damage":10,"encumbrance":11,"gold":"426","upgrade":"Ebony Ingot","perk":null,"item_id":"Level 1\u201318: 0007A917"},
+	 "nightingale_blade0": {"damage":11,"encumbrance":12,"gold":"851","upgrade":"Ebony Ingot","perk":null,"item_id":"Level 19\u201326: 000F6524"},
+	 "nightingale_blade1": {"damage":12,"encumbrance":13,"gold":"1424","upgrade":"Ebony Ingot","perk":null,"item_id":"Level 27\u201335: 000F6525"},
+	 "nightingale_blade2": {"damage":13,"encumbrance":14,"gold":"2248","upgrade":"Ebony Ingot","perk":null,"item_id":"Level 36\u201345: 000F6526"},
+	 "nightingale_blade3": {"damage":14,"encumbrance":15,"gold":"1665","upgrade":"Ebony Ingot","perk":null,"item_id":"Level 46+: 000F6527"},
+	 "nord_hero_sword": {"damage":11,"encumbrance":9,"gold":"135","upgrade":"Steel Ingot","perk":"Steel","item_id":"00068C7B"},
+	 "nordic_sword_dr": {"damage":11,"encumbrance":12,"gold":"290","upgrade":"Quicksilver Ingot","perk":"Advanced","item_id":"xx01cdb1"},
+	 "orcish_sword": {"damage":9,"encumbrance":11,"gold":"75","upgrade":"Orichalcum Ingot","perk":"Orcish","item_id":"00013991"},
+	 "phantom_sword": {"damage":1,"encumbrance":0,"gold":"0","upgrade":null,"perk":"-","item_id":"000771B9"},
+	 "queen_freydiss_sword": {"damage":8,"encumbrance":10,"gold":"45","upgrade":"Steel Ingot","perk":"Steel","item_id":"000AB85D"},
+	 "red_eagles_bane": {"damage":11,"encumbrance":15,"gold":"100","upgrade":"Steel Ingot","perk":"Dwarven","item_id":"000AB703"},
+	 "red_eagles_fury": {"damage":8,"encumbrance":12,"gold":"97","upgrade":"Steel Ingot","perk":"Steel","item_id":"0009FD50"},
+	 "scimitar": {"damage":11,"encumbrance":10,"gold":"5","upgrade":"Steel Ingot","perk":"Steel","item_id":"0007A91A"},
+	 "silver_sword": {"damage":8,"encumbrance":7,"gold":"100","upgrade":null,"perk":"-","item_id":"0010AA19"},
+	 "skyforge_steel_sword": {"damage":11,"encumbrance":10,"gold":"70","upgrade":"Steel Ingot","perk":"Steel","item_id":"0009F25C"},
+	 "stalhrim_sword_dr": {"damage":13,"encumbrance":14,"gold":"985","upgrade":"Stalhrim","perk":"Ebony","item_id":"xx01cdb8"},
+	 "steel_sword": {"damage":8,"encumbrance":10,"gold":"45","upgrade":"Steel Ingot","perk":"Steel","item_id":"000557F5"},
+	 "soulrender_dr": {"damage":13,"encumbrance":10,"gold":"1000","upgrade":"Ebony Ingot","perk":"Daedric","item_id":"xx036689"},
+	 "the_pale_blade": {"damage":8,"encumbrance":12,"gold":"169","upgrade":"Steel Ingot","perk":"Steel","item_id":"Level 1\u20135: 000D37CE"},
+	 "the_pale_blade0": {"damage":8,"encumbrance":12,"gold":"286","upgrade":"Steel Ingot","perk":"Steel","item_id":"Level 6\u201311: 000F5D2A"},
+	 "the_pale_blade1": {"damage":11,"encumbrance":15,"gold":"452","upgrade":"Steel Ingot","perk":"Steel","item_id":"Level 12\u201318: 000F5D2B"},
+	 "the_pale_blade2": {"damage":11,"encumbrance":15,"gold":"667","upgrade":"Steel Ingot","perk":"Steel","item_id":"Level 19\u201326: 000F5D2C"},
+	 "the_pale_blade3": {"damage":11,"encumbrance":15,"gold":"914","upgrade":"Steel Ingot","perk":"Steel","item_id":"Level 27+: 000F5D2D"},
+	 "vilkass_sword": {"damage":11,"encumbrance":10,"gold":"70","upgrade":"Steel Ingot","perk":"Steel","item_id":"0009F25C"},
+	 "windshear": {"damage":11,"encumbrance":10,"gold":"40","upgrade":"Steel Ingot","perk":"Steel","item_id":"0006EA8B"},
+	 "wooden_sword_hf": {"damage":2,"encumbrance":3,"gold":"25","upgrade":"Firewood","perk":null,"item_id":"xx004d91"},
+	 "ancient_nord_war_axe": {"damage":9,"encumbrance":14,"gold":15,"upgrade":"Steel Ingot","perk":"Steel","item_id":"0002C672"},
+	 "ancient_nordic_pickaxe_dr": {"damage":5,"encumbrance":10,"gold":500,"upgrade":null,"perk":"\u2013","item_id":"xx0398e6"},
+	 "balgruufs_war_axe": {"damage":9,"encumbrance":12,"gold":55,"upgrade":"Steel Ingot","perk":"Steel","item_id":"00013983"},
+	 "ceremonial_axe": {"damage":9,"encumbrance":14,"gold":5,"upgrade":"Steel Ingot","perk":"Steel","item_id":"0008ADFB"},
+	 "daedric_war_axe": {"damage":15,"encumbrance":18,"gold":1500,"upgrade":"Ebony Ingot","perk":"Daedric","item_id":"000139B3"},
+	 "dawnguard_rune_axe_dg": {"damage":11,"encumbrance":13,"gold":175,"upgrade":"Steel Ingot","perk":"Steel","item_id":"xx01668c"},
+	 "dawnguard_war_axe_dg": {"damage":11,"encumbrance":13,"gold":55,"upgrade":"Steel Ingot","perk":"Steel","item_id":"xx00d098"},
+	 "dragonbone_war_axe_dg": {"damage":16,"encumbrance":21,"gold":1700,"upgrade":"Dragon Bone","perk":"Dragon","item_id":"02014FCF"},
+	 "dwarven_war_axe": {"damage":11,"encumbrance":14,"gold":165,"upgrade":"Dwarven Metal Ingot","perk":"Dwarven","item_id":"00013993"},
+	 "ebony_war_axe": {"damage":15,"encumbrance":17,"gold":865,"upgrade":"Ebony Ingot","perk":"Ebony","item_id":"000139AB"},
+	 "elven_war_axe": {"damage":12,"encumbrance":15,"gold":280,"upgrade":"Refined Moonstone","perk":"Elven","item_id":"0001399B"},
+	 "falmer_war_axe": {"damage":11,"encumbrance":21,"gold":82,"upgrade":"Chaurus Chitin","perk":null,"item_id":"000302CD"},
+	 "forsworn_axe": {"damage":11,"encumbrance":15,"gold":90,"upgrade":"Steel Ingot","perk":"Steel","item_id":"000CC829"},
+	 "ghorbashs_ancestral_axe": {"damage":8,"encumbrance":11,"gold":30,"upgrade":"Iron Ingot","perk":null,"item_id":"0006A8FD"},
+	 "glass_war_axe": {"damage":14,"encumbrance":16,"gold":490,"upgrade":"Refined Malachite","perk":"Glass","item_id":"000139A3"},
+	 "hoarfrost_dr": {"damage":5,"encumbrance":10,"gold":946,"upgrade":null,"perk":"\u2013","item_id":"xx0179c9"},
+	 "honed_draugr_war_axe": {"damage":11,"encumbrance":16,"gold":27,"upgrade":"Steel Ingot","perk":"Dwarven","item_id":"0005BF15"},
+	 "honed_falmer_war_axe": {"damage":13,"encumbrance":21,"gold":245,"upgrade":null,"perk":"\u2013","item_id":"0006F700"},
+	 "illusory_war_axe": {"damage":1,"encumbrance":14,"gold":15,"upgrade":null,"perk":"\u2013","item_id":"000E7A31"},
+	 "iron_war_axe": {"damage":8,"encumbrance":11,"gold":30,"upgrade":"Iron Ingot","perk":null,"item_id":"00013790"},
+	 "lunar_iron_war_axe": {"damage":8,"encumbrance":11,"gold":94,"upgrade":"Iron Ingot","perk":null,"item_id":"Level 2\u20133: 0003B0C5"},
+	 "lunar_iron_war_axe0": {"damage":8,"encumbrance":11,"gold":128,"upgrade":"Iron Ingot","perk":null,"item_id":"Level 4\u20135: 0003B0C6"},
+	 "lunar_iron_war_axe1": {"damage":8,"encumbrance":11,"gold":163,"upgrade":"Iron Ingot","perk":null,"item_id":"Level 6+: 0003B0C7"},
+	 "lunar_steel_war_axe": {"damage":9,"encumbrance":12,"gold":119,"upgrade":"Steel Ingot","perk":"Steel","item_id":"Level 2\u20133: 0003B0B8"},
+	 "lunar_steel_war_axe0": {"damage":9,"encumbrance":12,"gold":153,"upgrade":"Steel Ingot","perk":"Steel","item_id":"Level 4\u20135: 0003B0BB"},
+	 "lunar_steel_war_axe1": {"damage":9,"encumbrance":12,"gold":188,"upgrade":"Steel Ingot","perk":"Steel","item_id":"Level 6+: 0003B0BE"},
+	 "nord_hero_war_axe": {"damage":12,"encumbrance":11,"gold":165,"upgrade":"Steel Ingot","perk":"Steel","item_id":"00068C63"},
+	 "nordic_war_axe_dr": {"damage":12,"encumbrance":14,"gold":350,"upgrade":"Quicksilver Ingot","perk":"Advanced","item_id":"xx01cdb2"},
+	 "notched_pickaxe": {"damage":5,"encumbrance":10,"gold":303,"upgrade":"Iron Ingot","perk":null,"item_id":"001019D4"},
+	 "okin": {"damage":12,"encumbrance":11,"gold":320,"upgrade":"Steel Ingot","perk":"Steel","item_id":"0008FFDE"},
+	 "orcish_war_axe": {"damage":10,"encumbrance":13,"gold":90,"upgrade":"Orichalcum Ingot","perk":"Orcish","item_id":"0001398B"},
+	 "pickaxe": {"damage":5,"encumbrance":10,"gold":5,"upgrade":null,"perk":"\u2013","item_id":"000E3C16"},
+	 "poachers_axe": {"damage":5,"encumbrance":10,"gold":32,"upgrade":"Steel Ingot","perk":null,"item_id":"000AE086"},
+	 "skyforge_steel_war_axe": {"damage":12,"encumbrance":12,"gold":80,"upgrade":"Steel Ingot","perk":"Steel","item_id":"0009F260"},
+	 "stalhrim_war_axe_dr": {"damage":15,"encumbrance":16,"gold":1180,"upgrade":"Stalhrim","perk":"Ebony","item_id":"xx01cdb9"},
+	 "steel_war_axe": {"damage":9,"encumbrance":12,"gold":55,"upgrade":"Steel Ingot","perk":"Steel","item_id":"00013983"},
+	 "ulfrics_war_axe": {"damage":9,"encumbrance":12,"gold":55,"upgrade":"Steel Ingot","perk":"Steel","item_id":"00013983"},
+	 "woodcutters_axe": {"damage":5,"encumbrance":10,"gold":5,"upgrade":null,"perk":"\u2013","item_id":"0002F2F4"},
+	 "fork": {"damage":1,"encumbrance":0.5,"gold":5,"itemid":"0001F25B"},
+	 "knife": {"damage":2,"encumbrance":0.5,"gold":1,"itemid":"0001F25A"},
+	 "ancient_nord_battle_axe": {"damage":18,"encumbrance":22,"gold":28,"upgrade":"Steel Ingot","perk":"Steel","item_id":"0001CB64"},
+	 "daedric_battleaxe": {"damage":25,"encumbrance":27,"gold":2750,"upgrade":"Ebony Ingot","perk":"Daedric","item_id":"000139B4"},
+	 "dragonbone_battleaxe_dg": {"damage":26,"encumbrance":30,"gold":3000,"upgrade":"Dragon Bone","perk":"Dragon","item_id":"02014FC3"},
+	 "drainblood_battleaxe": {"damage":21,"encumbrance":5,"gold":266,"upgrade":null,"perk":"-","item_id":"000F82FA"},
+	 "dwarven_battleaxe": {"damage":20,"encumbrance":23,"gold":300,"upgrade":"Dwarven Metal Ingot","perk":"Dwarven","item_id":"00013994"},
+	 "ebony_battleaxe": {"damage":23,"encumbrance":26,"gold":1585,"upgrade":"Ebony Ingot","perk":"Ebony","item_id":"000139AC"},
+	 "elven_battleaxe": {"damage":21,"encumbrance":24,"gold":520,"upgrade":"Refined Moonstone","perk":"Elven","item_id":"0001399C"},
+	 "glass_battleaxe": {"damage":22,"encumbrance":25,"gold":900,"upgrade":"Refined Malachite","perk":"Glass","item_id":"000139A4"},
+	 "headsmans_axe": {"damage":17,"encumbrance":11,"gold":15,"upgrade":null,"perk":"-","item_id":"000BE25E"},
+	 "honed_ancient_nord_battle_axe": {"damage":21,"encumbrance":25,"gold":50,"upgrade":"Steel Ingot","perk":"Dwarven","item_id":"0005BF12"},
+	 "iron_battleaxe": {"damage":16,"encumbrance":20,"gold":55,"upgrade":"Iron Ingot","perk":null,"item_id":"00013980"},
+	 "nord_hero_battle_axe": {"damage":21,"encumbrance":20,"gold":300,"upgrade":"Steel Ingot","perk":"Steel","item_id":"00068C79"},
+	 "nordic_battleaxe_dr": {"damage":21,"encumbrance":23,"gold":650,"upgrade":"Quicksilver Ingot","perk":"Advanced","item_id":"xx01cdad"},
+	 "orcish_battleaxe": {"damage":19,"encumbrance":25,"gold":165,"upgrade":"Orichalcum Ingot","perk":"Orcish","item_id":"0001398C"},
+	 "skyforge_steel_battleaxe": {"damage":21,"encumbrance":21,"gold":150,"upgrade":"Steel Ingot","perk":"Steel","item_id":"0009F25F"},
+	 "stalhrim_battleaxe_dr": {"damage":24,"encumbrance":25,"gold":2150,"upgrade":"Stalhrim","perk":"Ebony","item_id":"xx01cdb8"},
+	 "steel_battleaxe_of_fiery_souls": {"damage":18,"encumbrance":21,"gold":320,"upgrade":"Steel Ingot","perk":"Steel","item_id":"00040002"},
+	 "steel_battleaxe": {"damage":18,"encumbrance":21,"gold":100,"upgrade":"Steel Ingot","perk":"Steel","item_id":"00013984"},
+	 "rueful_axe": {"damage":22,"encumbrance":10,"gold":1183,"upgrade":"Ebony Ingot","perk":null,"item_id":"0001C4E6"},
+	 "the_woodsmans_friend": {"damage":17,"encumbrance":20,"gold":28,"upgrade":null,"perk":"-","item_id":"00022265"},
+	 "tsuns_battleaxe": {"damage":27,"encumbrance":36,"gold":1000,"upgrade":null,"perk":"-","item_id":"0005BF18"},
+	 "wuuthrad": {"damage":25,"encumbrance":25,"gold":2000,"upgrade":null,"perk":"-","item_id":"000956B5"},
+	 "ancient_nord_greatsword": {"damage":17,"encumbrance":18,"gold":35,"upgrade":"Steel Ingot","perk":"Steel","item_id":"000236A5"},
+	 "balgruufs_greatsword": {"damage":17,"encumbrance":17,"gold":200,"upgrade":"Steel Ingot","perk":"Steel","item_id":"000946FC"},
+	 "bloodskal_blade_dr": {"damage":21,"encumbrance":16,"gold":500,"upgrade":"Silver Ingot","perk":"-","item_id":"xx01a578"},
+	 "daedric_greatsword": {"damage":24,"encumbrance":23,"gold":2500,"upgrade":"Ebony Ingot","perk":"Daedric","item_id":"000139B7"},
+	 "dragonbone_greatsword_dg": {"damage":25,"encumbrance":27,"gold":2725,"upgrade":"Dragon Bone","perk":"Dragon","item_id":"xx014fcc"},
+	 "dwarven_greatsword": {"damage":19,"encumbrance":19,"gold":270,"upgrade":"Dwarven Metal Ingot","perk":"Dwarven","item_id":"00013997"},
+	 "ebony_greatsword": {"damage":22,"encumbrance":22,"gold":1440,"upgrade":"Ebony Ingot","perk":"Ebony","item_id":"000139AF"},
+	 "ebony_blade": {"damage":11,"encumbrance":10,"gold":2000,"upgrade":null,"perk":"-","item_id":"000EA29C"},
+	 "elven_greatsword": {"damage":20,"encumbrance":20,"gold":470,"upgrade":"Refined Moonstone","perk":"Elven","item_id":"0001399F"},
+	 "glass_greatsword": {"damage":21,"encumbrance":22,"gold":820,"upgrade":"Refined Malachite","perk":"Glass","item_id":"000139A7"},
+	 "honed_ancient_nord_greatsword": {"damage":20,"encumbrance":21,"gold":63,"upgrade":"Steel Ingot","perk":"Dwarven","item_id":"0005BF13"},
+	 "iron_greatsword": {"damage":15,"encumbrance":16,"gold":50,"upgrade":"Iron Ingot","perk":null,"item_id":"0001359D"},
+	 "nord_hero_greatsword": {"damage":20,"encumbrance":16,"gold":250,"upgrade":"Steel Ingot","perk":"Steel","item_id":"000A3115"},
+	 "nordic_greatsword_dr": {"damage":20,"encumbrance":19,"gold":585,"upgrade":"Quicksilver Ingot","perk":"Advanced","item_id":"xx01cdaf"},
+	 "orcish_greatsword": {"damage":18,"encumbrance":18,"gold":75,"upgrade":"Orichalcum Ingot","perk":"Orcish","item_id":"0001398F"},
+	 "silver_greatsword": {"damage":17,"encumbrance":12,"gold":160,"upgrade":null,"perk":"-","item_id":"0010C6FB"},
+	 "skyforge_steel_greatsword": {"damage":20,"encumbrance":17,"gold":140,"upgrade":"Steel Ingot","perk":"Steel","item_id":"0009F25E"},
+	 "stalhrim_greatsword_dr": {"damage":23,"encumbrance":21,"gold":1970,"upgrade":"Stalhrim","perk":"Ebony","item_id":"xx01cdb6"},
+	 "steel_greatsword": {"damage":17,"encumbrance":17,"gold":90,"upgrade":"Steel Ingot","perk":"Steel","item_id":"00013987"},
+	 "stormfang_dr": {"damage":17,"encumbrance":17,"gold":1175,"upgrade":"Steel Ingot","perk":"Steel","item_id":"xx026b0b"},
+	 "aegisbane": {"damage":18,"encumbrance":24,"gold":180,"upgrade":"Iron Ingot","perk":null,"item_id":"000D2AFE"},
+	 "champions_cudgel_dr": {"damage":24,"encumbrance":27,"gold":1767,"upgrade":null,"perk":"-","item_id":"xx01a578"},
+	 "daedric_warhammer": {"damage":27,"encumbrance":31,"gold":4000,"upgrade":"Ebony Ingot","perk":"Daedric","item_id":"000139BA"},
+	 "dawnguard_warhammer_dg": {"damage":22,"encumbrance":26,"gold":110,"upgrade":"Steel Ingot","perk":"Steel","item_id":"000139BA"},
+	 "dawnguard_rune_hammer_dg": {"damage":22,"encumbrance":26,"gold":500,"upgrade":"Steel Ingot","perk":"Steel","item_id":"000139BA"},
+	 "dragonbone_warhammer_dg": {"damage":28,"encumbrance":33,"gold":4275,"upgrade":"Dragon Bone","perk":"Dragon","item_id":"xx014fd0"},
+	 "dwarven_warhammer": {"damage":22,"encumbrance":27,"gold":325,"upgrade":"Dwarven Metal Ingot","perk":"Dwarven","item_id":"0001399A"},
+	 "ebony_warhammer": {"damage":25,"encumbrance":30,"gold":1725,"upgrade":"Ebony Ingot","perk":"Ebony","item_id":"000139B2"},
+	 "elven_warhammer": {"damage":23,"encumbrance":28,"gold":565,"upgrade":"Refined Moonstone","perk":"Elven","item_id":"000139A2"},
+	 "glass_warhammer": {"damage":24,"encumbrance":29,"gold":985,"upgrade":"Refined Malachite","perk":"Glass","item_id":"000139AA"},
+	 "iron_warhammer": {"damage":18,"encumbrance":24,"gold":60,"upgrade":"Iron Ingot","perk":null,"item_id":"00013981"},
+	 "nordic_warhammer_dr": {"damage":23,"encumbrance":27,"gold":700,"upgrade":"Quicksilver Ingot","perk":"Advanced","item_id":"xx01cdb3"},
+	 "orcish_warhammer": {"damage":21,"encumbrance":26,"gold":180,"upgrade":"Orichalcum Ingot","perk":"Orcish","item_id":"00013992"},
+	 "shagrols_warhammer": {"damage":21,"encumbrance":26,"gold":200,"upgrade":"Orichalcum Ingot","perk":"Orcish","item_id":"000223FB"},
+	 "stalhrim_warhammer_dr": {"damage":26,"encumbrance":29,"gold":2850,"upgrade":"Stalhrim","perk":"Ebony","item_id":"xx01cdba"},
+	 "steel_warhammer": {"damage":20,"encumbrance":25,"gold":110,"upgrade":"Steel Ingot","perk":"Steel","item_id":"0001398A"},
+	 "the_longhammer": {"damage":21,"encumbrance":18,"gold":90,"upgrade":"Orichalcum Ingot","perk":"Orcish","item_id":"000AE085"},
+	 "trollsbane": {"damage":20,"encumbrance":25,"gold":121,"upgrade":"Steel Ingot","perk":"Steel","item_id":"0006AF63"},
+	 "volendrung": {"damage":25,"encumbrance":26,"gold":1843,"upgrade":"Ebony Ingot","perk":null,"item_id":"0002ACD2"},
+	 "ancient_nord_bow": {"damage":8,"encumbrance":12,"gold":45,"speed":0.875,"dps(damage_per_second)":1,"upgrade":"Steel Ingot","perk":"Steel","item_id":"000302CA"},
+	 "angis_bow": {"damage":7,"encumbrance":7,"gold":50,"speed":0.937,"dps(damage_per_second)":1,"upgrade":"Steel Ingot","perk":"Steel","item_id":"000CC392"},
+	 "auriels_bow_dg": {"damage":13,"encumbrance":11,"gold":1000,"speed":1.0,"dps(damage_per_second)":2,"upgrade":"Refined Moonstone","perk":"Elven","item_id":"xx000800"},
+	 "bound_bow": {"damage":18,"encumbrance":0,"gold":0,"speed":0.875,"dps(damage_per_second)":1,"upgrade":null,"perk":null,"item_id":"00058F60"},
+	 "bound_bow_(mystic_binding)": {"damage":24,"encumbrance":0,"gold":0,"speed":0.875,"dps(damage_per_second)":1,"upgrade":null,"perk":null,"item_id":"000424F8"},
+	 "bow_of_shadows_creation_club": {"damage":19,"encumbrance":18,"gold":2500,"speed":0.9375,"dps(damage_per_second)":3,"upgrade":"Ebony Ingot","perk":null,"item_id":"xxxxx\u00ad807"},
+	 "bow_of_the_hunt": {"damage":10,"encumbrance":7,"gold":434,"speed":0.937,"dps(damage_per_second)":1,"upgrade":"Steel Ingot","perk":"Steel","item_id":"000AB705"},
+	 "daedric_bow": {"damage":19,"encumbrance":18,"gold":2500,"speed":0.5,"dps(damage_per_second)":1,"upgrade":"Ebony Ingot","perk":"Daedric","item_id":"000139B5"},
+	 "dragonbone_bow_dg": {"damage":20,"encumbrance":20,"gold":2725,"speed":0.75,"dps(damage_per_second)":1,"upgrade":"Dragon Bone","perk":"Dragon","item_id":"xx0176f1"},
+	 "drainspell_bow": {"damage":14,"encumbrance":6,"gold":458,"speed":0.875,"dps(damage_per_second)":2,"upgrade":null,"perk":null,"item_id":"000F82FC"},
+	 "dravins_bow": {"damage":7,"encumbrance":7,"gold":50,"speed":0.937,"dps(damage_per_second)":1,"upgrade":"Leather Strips","perk":"Steel","item_id":"0006B9AD"},
+	 "dwarven_bow": {"damage":12,"encumbrance":10,"gold":270,"speed":0.75,"dps(damage_per_second)":1,"upgrade":"Dwarven Metal Ingot","perk":"Dwarven","item_id":"00013995"},
+	 "dwarven_black_bow_of_fate_dr": {"damage":13,"encumbrance":10,"gold":1446,"speed":0.75,"dps(damage_per_second)":1,"upgrade":"Ebony Ingot","perk":"Dwarven","item_id":"xx02c01a"},
+	 "ebony_bow": {"damage":17,"encumbrance":16,"gold":1440,"speed":0.562,"dps(damage_per_second)":1,"upgrade":"Ebony Ingot","perk":"Ebony","item_id":"000139AD"},
+	 "elven_bow": {"damage":13,"encumbrance":12,"gold":470,"speed":0.687,"dps(damage_per_second)":1,"upgrade":"Refined Moonstone","perk":"Elven","item_id":"0001399D"},
+	 "falmer_bow": {"damage":12,"encumbrance":15,"gold":135,"speed":0.75,"dps(damage_per_second)":1,"upgrade":"Chaurus Chitin","perk":null,"item_id":"00038340"},
+	 "falmer_supple_bow": {"damage":15,"encumbrance":20,"gold":410,"speed":0.75,"dps(damage_per_second)":2,"upgrade":null,"perk":null,"item_id":"00083167"},
+	 "firiniels_end": {"damage":13,"encumbrance":12,"gold":785,"speed":0.687,"dps(damage_per_second)":1,"upgrade":"Refined Moonstone","perk":"Elven","item_id":"00017059"},
+	 "forsworn_bow": {"damage":12,"encumbrance":11,"gold":145,"speed":0.875,"dps(damage_per_second)":2,"upgrade":"Steel Ingot","perk":"Steel","item_id":"000CEE9B"},
+	 "frokis_bow": {"damage":6,"encumbrance":5,"gold":307,"speed":1.0,"dps(damage_per_second)":1,"upgrade":"Iron Ingot","perk":null,"item_id":"000C0186"},
+	 "gauldur_blackbow": {"damage":8,"encumbrance":12,"gold":253,"speed":0.875,"dps(damage_per_second)":1,"upgrade":"Steel Ingot","perk":"Dwarven","item_id":"Level 1\u201311: 000A5DEF"},
+	 "gauldur_blackbow0": {"damage":8,"encumbrance":12,"gold":407,"speed":0.875,"dps(damage_per_second)":1,"upgrade":"Steel Ingot","perk":"Dwarven","item_id":"Level 12\u201318: 000F5D1F"},
+	 "gauldur_blackbow1": {"damage":14,"encumbrance":18,"gold":530,"speed":0.875,"dps(damage_per_second)":2,"upgrade":"Steel Ingot","perk":"Dwarven","item_id":"Level 19\u201326: 000F5D20"},
+	 "gauldur_blackbow2": {"damage":14,"encumbrance":18,"gold":750,"speed":0.875,"dps(damage_per_second)":2,"upgrade":"Steel Ingot","perk":"Dwarven","item_id":"Level 27\u201335: 000F5D21"},
+	 "gauldur_blackbow3": {"damage":14,"encumbrance":18,"gold":972,"speed":0.875,"dps(damage_per_second)":2,"upgrade":"Steel Ingot","perk":"Dwarven","item_id":"Level 36+: 000F5D22"},
+	 "glass_bow": {"damage":15,"encumbrance":14,"gold":820,"speed":0.625,"dps(damage_per_second)":1,"upgrade":"Refined Malachite","perk":"Glass","item_id":"000139A5"},
+	 "glass_bow_of_the_stag_prince_dr": {"damage":16,"encumbrance":14,"gold":375,"speed":0.625,"dps(damage_per_second)":2,"upgrade":"Refined Malachite","perk":"Glass","item_id":"xx018ed5"},
+	 "hunting_bow": {"damage":7,"encumbrance":7,"gold":50,"speed":0.937,"dps(damage_per_second)":1,"upgrade":"Leather Strips","perk":"Steel","item_id":"0010E2DD"},
+	 "imperial_bow": {"damage":9,"encumbrance":8,"gold":90,"speed":0.75,"dps(damage_per_second)":1,"upgrade":"Steel Ingot","perk":null,"item_id":"00013841"},
+	 "karliahs_bow": {"damage":25,"encumbrance":9,"gold":5,"speed":0.625,"dps(damage_per_second)":3,"upgrade":null,"perk":null,"item_id":"000DEED8"},
+	 "long_bow": {"damage":6,"encumbrance":5,"gold":30,"speed":1.0,"dps(damage_per_second)":1,"upgrade":"Firewood","perk":null,"item_id":"0003B562"},
+	 "nord_hero_bow": {"damage":11,"encumbrance":7,"gold":200,"speed":0.875,"dps(damage_per_second)":1,"upgrade":"Steel Ingot","perk":null,"item_id":"00068C57"},
+	 "nordic_bow_dr": {"damage":13,"encumbrance":11,"gold":580,"speed":0.6875,"dps(damage_per_second)":1,"upgrade":"Quicksilver Ingot","perk":"Advanced","item_id":"xx026232"},
+	 "orcish_bow": {"damage":10,"encumbrance":9,"gold":150,"speed":0.812,"dps(damage_per_second)":1,"upgrade":"Orichalcum Ingot","perk":"Orcish","item_id":"0001398D"},
+	 "stalhrim_bow_dr": {"damage":17,"encumbrance":15,"gold":1800,"speed":0.5625,"dps(damage_per_second)":1,"upgrade":"Stalhrim","perk":"Ebony","item_id":"xx026231"},
+	 "supple_ancient_nord_bow": {"damage":14,"encumbrance":18,"gold":235,"speed":0.875,"dps(damage_per_second)":2,"upgrade":null,"perk":null,"item_id":"0005D179"},
+	 "nightingale_bow": {"damage":12,"encumbrance":9,"gold":493,"speed":0.5,"dps(damage_per_second)":1,"upgrade":"Ebony Ingot","perk":null,"item_id":"Level 1\u201318: 0007E5C3"},
+	 "nightingale_bow0": {"damage":13,"encumbrance":11,"gold":838,"speed":0.5,"dps(damage_per_second)":1,"upgrade":"Ebony Ingot","perk":null,"item_id":"Level 19\u201326: 000F6529"},
+	 "nightingale_bow1": {"damage":15,"encumbrance":13,"gold":1409,"speed":0.5,"dps(damage_per_second)":1,"upgrade":"Ebony Ingot","perk":null,"item_id":"Level 27\u201335: 000F652A"},
+	 "nightingale_bow2": {"damage":17,"encumbrance":15,"gold":2240,"speed":0.5,"dps(damage_per_second)":1,"upgrade":"Ebony Ingot","perk":null,"item_id":"Level 36\u201345: 000F652B"},
+	 "nightingale_bow3": {"damage":19,"encumbrance":18,"gold":3405,"speed":0.5,"dps(damage_per_second)":1,"upgrade":"Ebony Ingot","perk":null,"item_id":"Level 46+: 000F652C"},
+	 "zephyr_dg": {"damage":12,"encumbrance":10,"gold":670,"speed":1.0,"dps(damage_per_second)":2,"upgrade":"Dwarven Metal Ingot","perk":"Dwarven","item_id":"xx00cfb6"},
+	 "ancient_nord_arrow": {"damage":10,"gold":1},
+	 "bloodcursed_elven_arrow_dg": {"damage":16,"gold":6},
+	 "daedric_arrow": {"damage":24,"gold":8},
+	 "dragonbone_arrow_dg": {"damage":25,"gold":9},
+	 "dwarven_arrow": {"damage":14,"gold":4},
+	 "dwarven_sphere_centurion_arrow": {"damage":20,"gold":0},
+	 "ebony_arrow": {"damage":20,"gold":7},
+	 "elven_arrow": {"damage":16,"gold":5},
+	 "falmer_arrow": {"damage":7,"gold":1},
+	 "forsworn_arrow": {"damage":7,"gold":1},
+	 "glass_arrow": {"damage":18,"gold":6},
+	 "iron_arrow": {"damage":8,"gold":1},
+	 "nordic_arrow_dr": {"damage":14,"gold":4},
+	 "orcish_arrow": {"damage":12,"gold":3},
+	 "practice_arrow": {"damage":0,"gold":0},
+	 "riekling_spear_dr": {"damage":10,"gold":2},
+	 "rusty_arrow": {"damage":4,"gold":0},
+	 "stalhrim_arrow_dr": {"damage":20,"gold":7},
+	 "steel_arrow": {"damage":10,"gold":2},
+	 "sunhallowed_elven_arrow_dg": {"damage":16,"gold":16},
+	 "crossbow": {"damage":19,"encumbrance":14,"gold":120,"upgrade_material":"Steel Ingot","additional_effects":"-","item_id":"xx000801"},
+	 "dwarven_crossbow": {"damage":22,"encumbrance":20,"gold":350,"upgrade_material":"Dwarven metal ingot","additional_effects":"-","item_id":"xx00b647"},
+	 "enhanced_crossbow": {"damage":19,"encumbrance":15,"gold":200,"upgrade_material":"Steel Ingot","additional_effects":"Attacks ignore 50% of armor.","item_id":"xx00f19e"},
+	 "enhanced_dwarven_crossbow": {"damage":22,"encumbrance":21,"gold":550,"upgrade_material":"Dwarven metal ingot","additional_effects":"Attacks ignore 50% of armor.","item_id":"xx00f19f"},
+	 "steel_bolt": {"damage":10,"encumbrance":0,"gold":1,"description":"-","item_id":"xx000bb3"},
+	 "dwarven_bolt": {"damage":14,"encumbrance":0,"gold":3,"description":"-","item_id":"xx00d099"},
+	 "exploding_steel_bolt_of_fire": {"damage":10,"encumbrance":0,"gold":5,"description":"Explodes for 10 points of fire damage.","item_id":"xx00f1a0"},
+	 "exploding_steel_bolt_of_ice": {"damage":10,"encumbrance":0,"gold":5,"description":"Explodes for 10 points of frost damage to Health and Stamina.","item_id":"xx00f1bb"},
+	 "exploding_steel_bolt_of_shock": {"damage":10,"encumbrance":0,"gold":5,"description":"Explodes for 10 points of shock damage to Health and half that to Magicka.","item_id":"xx00f1bc"},
+	 "exploding_dwarven_bolt_of_fire": {"damage":14,"encumbrance":0,"gold":15,"description":"Explodes for 15 points of fire damage.","item_id":"xx00f1b1"},
+	 "exploding_dwarven_bolt_of_ice": {"damage":14,"encumbrance":0,"gold":15,"description":"Explodes for 15 points of frost damage to Health and Stamina.","item_id":"xx00f1b7"},
+	 "exploding_dwarven_bolt_of_shock": {"damage":14,"encumbrance":0,"gold":15,"description":"Explodes for 15 points of shock damage to Health and half that to Magicka","item_id":"xx00f1b9"}
 }

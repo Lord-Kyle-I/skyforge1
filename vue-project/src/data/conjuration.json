@@ -1,219 +1,49 @@
 {
-    "spells": {
-        "novice_.28skill_level_0.29": {
-            "bound_dagger_dr": {
-                "description": "creates_a_magic_dagger_for_120_seconds._sheathe_it_to_dispel.",
-                "magickabasecost": "32"
-            },
-            "bound_sword": {
-                "description": "creates_a_magic_sword_for_120_seconds._sheathe_it_to_dispel.",
-                "magickabasecost": "93"
-            },
-            "conjure_familiar": {
-                "description": "summons_a_familiar_for_60_seconds_wherever_the_caster_is_pointing.",
-                "magickabasecost": "107"
-            },
-            "raise_zombie": {
-                "description": "reanimate_a_weak_dead_body_to_fight_for_the_player_for_60_seconds.",
-                "magickabasecost": "103"
-            },
-            "summon_unbound_dremora": {
-                "description": "summons_an_unbound_dremora.",
-                "magickabasecost": "100"
-            }
-        },
-        "apprentice_.28skill_level_25.29": {
-            "bound_battleaxe": {
-                "description": "creates_a_magic_battle_axe_for_120_seconds._sheathe_it_to_dispel.",
-                "magickabasecost": "169"
-            },
-            "conjure_boneman_dg": {
-                "description": "summons_a_boneman_archer_for_60_seconds_wherever_the_caster_is_pointing.",
-                "magickabasecost": "129"
-            },
-            "conjure_flame_atronach": {
-                "description": "summons_a_flame_atronach_for_60_seconds_wherever_the_caster_is_pointing.",
-                "magickabasecost": "150"
-            },
-            "flaming_familiar": {
-                "description": "summons_a_flaming_familiar_which_will_charge_into_battle_and_explode.",
-                "magickabasecost": "57"
-            },
-            "reanimate_corpse": {
-                "description": "reanimate_a_more_powerful_dead_body_to_fight_for_the_player_for_60_seconds.",
-                "magickabasecost": "144"
-            },
-            "soul_trap": {
-                "description": "if_a_target_dies_within_60_seconds,_fills_a_soul_gem.",
-                "magickabasecost": "107"
-            },
-            "spectral_arrow_(bound_bow)": {
-                "description": "fires_a_spectral_arrow_at_the_target_doing_30_points_of_damage_and_staggering_the_target_(shot_from_bound_bow,_but_can_be_obtained_alone_with_console_commands).",
-                "magickabasecost": "0"
-            },
-            "summon_arniel's_shade": {
-                "description": "summons_the_shade_of_arniel_gane_for_60_seconds_wherever_the_caster_is_pointing.",
-                "magickabasecost": "0"
-            },
-            "summon_arvak_dg": {
-                "description": "summons_the_horse_arvak_wherever_the_caster_is_pointing.",
-                "magickabasecost": "136"
-            }
-        },
-        "adept_.28skill_level_50.29": {
-            "banish_daedra": {
-                "description": "weaker_summoned_daedra_are_sent_back_to_oblivion.",
-                "magickabasecost": "196"
-            },
-            "bound_bow": {
-                "description": "creates_a_magic_bow_for_120_seconds._sheathe_it_to_dispel.",
-                "magickabasecost": "207"
-            },
-            "conjure_ash_spawn_dr": {
-                "description": "summons_an_ash_spawn_for_60_seconds_wherever_the_caster_is_pointing:.",
-                "magickabasecost": "186"
-            },
-            "conjure_frost_atronach": {
-                "description": "summons_a_frost_atronach_for_60_seconds_wherever_the_caster_is_pointing.",
-                "magickabasecost": "215"
-            },
-            "conjure_mistman_dg": {
-                "description": "summons_a_mistman_from_the_soul_cairn_for_60_seconds_wherever_the_caster_is_pointing.",
-                "magickabasecost": "193"
-            },
-            "conjure_seeker_dr": {
-                "description": "summons_a_seeker_for_60_seconds_wherever_the_caster_is_pointing.",
-                "magickabasecost": "157"
-            },
-            "revenant": {
-                "description": "reanimate_a_powerful_dead_body_to_fight_for_the_player_for_60_seconds.",
-                "magickabasecost": "183"
-            }
-        },
-        "expert_.28skill_level_75.29": {
-            "conjure_ash_guardian_dr": {
-                "description": "creates_an_ash_guardian_that_guards_that_location_until_destroyed._consumes_a_heart_stone_from_your_inventory,_without_which_it_will_be_hostile.",
-                "magickabasecost": "207"
-            },
-            "command_daedra": {
-                "description": "powerful_summoned_and_raised_creatures_are_put_under_the_player's_control.",
-                "magickabasecost": "243"
-            },
-            "conjure_dremora_lord": {
-                "description": "summons_a_dremora_lord_for_60_seconds.",
-                "magickabasecost": "358"
-            },
-            "conjure_wrathman_dg": {
-                "description": "summons_a_wrathman_from_the_soul_cairn_for_60_seconds_wherever_the_caster_is_pointing.",
-                "magickabasecost": "301"
-            },
-            "conjure_storm_atronach": {
-                "description": "summons_a_storm_atronach_for_60_seconds_wherever_the_caster_is_pointing.",
-                "magickabasecost": "322"
-            },
-            "dread_zombie": {
-                "description": "reanimate_a_very_powerful_dead_body_to_fight_for_the_player_for_60_seconds.",
-                "magickabasecost": "302"
-            },
-            "expel_daedra": {
-                "description": "powerful_summoned_daedra_creatures_are_sent_back_to_oblivion.",
-                "magickabasecost": "215"
-            }
-        },
-        "master_.28skill_level_100.29": {
-            "dead_thrall": {
-                "description": "reanimate_a_dead_body_permanently_to_fight_for_the_player.",
-                "magickabasecost": "1000"
-            },
-            "flame_thrall": {
-                "description": "summons_a_flame_atronach_permanently.",
-                "magickabasecost": "900"
-            },
-            "frost_thrall": {
-                "description": "summons_a_frost_atronach_permanently.",
-                "magickabasecost": "1100"
-            },
-            "storm_thrall": {
-                "description": "summons_a_storm_atronach_permanently.",
-                "magickabasecost": "1200"
-            }
-        }
-    },
-    "perks": {
-        "novice_conjuration": {
-            "requirements": "none",
-            "description": "cast_novice_level_conjuration_spells_for_half_magicka",
-            "id": "000f2ca7"
-        },
-        "conjuration_dual_casting": {
-            "requirements": "conjuration_20,_novice_conjuration",
-            "description": "dual_casting_a_conjuration_spell_overcharges_the_effects_into_a_longer_lasting_version",
-            "id": "000153ce"
-        },
-        "mystic_binding": {
-            "requirements": "conjuration_20,_novice_conjuration",
-            "description": "bound_weapons_do_more_damage",
-            "id": "000640b3"
-        },
-        "apprentice_conjuration": {
-            "requirements": "conjuration_25,_novice_conjuration",
-            "description": "cast_apprentice_level_conjuration_spells_for_half_magicka",
-            "id": "000c44bb"
-        },
-        "summoner_(2)": {
-            "requirements": "conjuration_30/70,_novice_conjuration",
-            "description": "can_summon_atronachs,_raise_undead_or_dremora_lords_twice_as_far_away_(three_times_as_far_for_the_second_rank_at_conjuration_70)",
-            "id": "00105f3000105f31"
-        },
-        "soul_stealer": {
-            "requirements": "conjuration_30,_mystic_binding",
-            "description": "bound_weapons_cast_soul_trap_on_targets",
-            "id": "000d799e"
-        },
-        "necromancy": {
-            "requirements": "conjuration_40,_novice_conjuration",
-            "description": "greater_duration_for_reanimated_undead",
-            "id": "000581dd"
-        },
-        "atromancy": {
-            "requirements": "conjuration_40,_summoner",
-            "description": "double_duration_for_conjured_atronachs_(and_dremora_lords)",
-            "id": "000cb419"
-        },
-        "oblivion_binding": {
-            "requirements": "conjuration_50,_soul_stealer",
-            "description": "bound_weapons_will_banish_summoned_creatures_and_turn_raised_ones",
-            "id": "000d799c"
-        },
-        "adept_conjuration": {
-            "requirements": "conjuration_50,_apprentice_conjuration",
-            "description": "cast_adept_level_conjuration_spells_for_half_magicka",
-            "id": "000c44bc"
-        },
-        "dark_souls": {
-            "requirements": "conjuration_70,_necromancy",
-            "description": "reanimated_undead_have_100_points_more_health",
-            "id": "000581de"
-        },
-        "expert_conjuration": {
-            "requirements": "conjuration_75,_adept_conjuration",
-            "description": "cast_expert_level_conjuration_spells_for_half_magicka",
-            "id": "000c44bd"
-        },
-        "elemental_potency": {
-            "requirements": "conjuration_80,_atromancy",
-            "description": "conjured_atronachs_are_50%_more_powerful",
-            "id": "000cb41a"
-        },
-        "twin_souls": {
-            "requirements": "conjuration_100,_elemental_potency_or_dark_souls",
-            "description": "the_player_can_have_two_conjured_creatures",
-            "id": "000d5f1c"
-        },
-        "master_conjuration*": {
-            "requirements": "conjuration_100,_expert_conjuration",
-            "description": "cast_master_level_conjuration_spells_for_half_magicka",
-            "id": "000c44be"
-        }
-    }
+	 "bound_dagger_dr": {"description":"Creates a magic dagger for 120 seconds. Sheathe it to dispel.","magicka_base_cost":32},
+	 "bound_sword": {"description":"Creates a magic sword for 120 seconds. Sheathe it to dispel.","magicka_base_cost":93},
+	 "conjure_familiar": {"description":"Summons a familiar for 60 seconds wherever the caster is pointing.","magicka_base_cost":107},
+	 "raise_zombie": {"description":"Reanimate a weak dead body to fight for the player for 60 seconds.","magicka_base_cost":103},
+	 "summon_unbound_dremora": {"description":"Summons an unbound Dremora.","magicka_base_cost":100},
+	 "bound_battleaxe": {"description":"Creates a magic battle axe for 120 seconds. Sheathe it to dispel.","magicka_base_cost":169},
+	 "conjure_boneman_dg": {"description":"Summons a Boneman archer for 60 seconds wherever the caster is pointing.","magicka_base_cost":129},
+	 "conjure_flame_atronach": {"description":"Summons a Flame Atronach for 60 seconds wherever the caster is pointing.","magicka_base_cost":150},
+	 "flaming_familiar": {"description":"Summons a Flaming Familiar which will charge into battle and explode.","magicka_base_cost":57},
+	 "reanimate_corpse": {"description":"Reanimate a more powerful dead body to fight for the player for 60 seconds.","magicka_base_cost":144},
+	 "soul_trap": {"description":"If a target dies within 60 seconds, fills a soul gem.","magicka_base_cost":107},
+	 "spectral_arrow_(bound_bow)": {"description":"Fires a Spectral Arrow at the target doing 30 points of damage and staggering the target (shot from Bound Bow, but can be obtained alone with console commands).","magicka_base_cost":0},
+	 "summon_arniels_shade": {"description":"Summons the Shade of Arniel Gane for 60 seconds wherever the caster is pointing.","magicka_base_cost":0},
+	 "summon_arvak_dg": {"description":"Summons the horse Arvak wherever the caster is pointing.","magicka_base_cost":136},
+	 "banish_daedra": {"description":"Weaker summoned Daedra are sent back to Oblivion.","magicka_base_cost":196},
+	 "bound_bow": {"description":"Creates a magic bow for 120 seconds. Sheathe it to dispel.","magicka_base_cost":207},
+	 "conjure_ash_spawn_dr": {"description":"Summons an Ash Spawn for 60 seconds wherever the caster is pointing:.","magicka_base_cost":186},
+	 "conjure_frost_atronach": {"description":"Summons a Frost Atronach for 60 seconds wherever the caster is pointing.","magicka_base_cost":215},
+	 "conjure_mistman_dg": {"description":"Summons a Mistman from the Soul Cairn for 60 seconds wherever the caster is pointing.","magicka_base_cost":193},
+	 "conjure_seeker_dr": {"description":"Summons a Seeker for 60 seconds wherever the caster is pointing.","magicka_base_cost":157},
+	 "revenant": {"description":"Reanimate a powerful dead body to fight for the player for 60 seconds.","magicka_base_cost":183},
+	 "conjure_ash_guardian_dr": {"description":"Creates an Ash Guardian that guards that location until destroyed. Consumes a heart stone from your inventory, without which it will be hostile.","magicka_base_cost":207},
+	 "command_daedra": {"description":"Powerful summoned and raised creatures are put under the player's control.","magicka_base_cost":243},
+	 "conjure_dremora_lord": {"description":"Summons a Dremora Lord for 60 seconds.","magicka_base_cost":358},
+	 "conjure_wrathman_dg": {"description":"Summons a Wrathman from the Soul Cairn for 60 seconds wherever the caster is pointing.","magicka_base_cost":301},
+	 "conjure_storm_atronach": {"description":"Summons a Storm Atronach for 60 seconds wherever the caster is pointing.","magicka_base_cost":322},
+	 "dread_zombie": {"description":"Reanimate a very powerful dead body to fight for the player for 60 seconds.","magicka_base_cost":302},
+	 "expel_daedra": {"description":"Powerful summoned daedra creatures are sent back to Oblivion.","magicka_base_cost":215},
+	 "dead_thrall": {"description":"Reanimate a dead body permanently to fight for the player.","magicka_base_cost":1000},
+	 "flame_thrall": {"description":"Summons a Flame Atronach permanently.","magicka_base_cost":900},
+	 "frost_thrall": {"description":"Summons a Frost Atronach permanently.","magicka_base_cost":1100},
+	 "storm_thrall": {"description":"Summons a Storm Atronach permanently.","magicka_base_cost":1200},
+	 "novice_conjuration": {"requirements":null,"description":"Cast Novice level Conjuration spells for half magicka","id":"000F2CA7"},
+	 "conjuration_dual_casting": {"requirements":"Conjuration 20, Novice Conjuration","description":"Dual casting a Conjuration spell overcharges the effects into a longer lasting version","id":"000153CE"},
+	 "mystic_binding": {"requirements":"Conjuration 20, Novice Conjuration","description":"Bound weapons do more damage","id":"000640B3"},
+	 "apprentice_conjuration": {"requirements":"Conjuration 25, Novice Conjuration","description":"Cast Apprentice level Conjuration spells for half magicka","id":"000C44BB"},
+	 "summoner_(2)": {"requirements":"Conjuration 30\/70, Novice Conjuration","description":"Can summon Atronachs, raise undead or Dremora Lords twice as far away (three times as far for the second rank at Conjuration 70)","id":"00105F30 00105F31"},
+	 "soul_stealer": {"requirements":"Conjuration 30, Mystic Binding","description":"Bound weapons cast Soul Trap on targets","id":"000D799E"},
+	 "necromancy": {"requirements":"Conjuration 40, Novice Conjuration","description":"Greater duration for reanimated undead","id":"000581DD"},
+	 "atromancy": {"requirements":"Conjuration 40, Summoner","description":"Double duration for conjured Atronachs (and Dremora Lords)","id":"000CB419"},
+	 "oblivion_binding": {"requirements":"Conjuration 50, Soul Stealer","description":"Bound weapons will banish summoned creatures and turn raised ones","id":"000D799C"},
+	 "adept_conjuration": {"requirements":"Conjuration 50, Apprentice Conjuration","description":"Cast Adept level Conjuration spells for half magicka","id":"000C44BC"},
+	 "dark_souls": {"requirements":"Conjuration 70, Necromancy","description":"Reanimated undead have 100 points more health","id":"000581DE"},
+	 "expert_conjuration": {"requirements":"Conjuration 75, Adept Conjuration","description":"Cast Expert level Conjuration spells for half magicka","id":"000C44BD"},
+	 "elemental_potency": {"requirements":"Conjuration 80, Atromancy","description":"Conjured Atronachs are 50% more powerful","id":"000CB41A"},
+	 "twin_souls": {"requirements":"Conjuration 100, Elemental Potency OR Dark Souls","description":"The player can have two conjured creatures","id":"000D5F1C"},
+	 "master_conjuration*": {"requirements":"Conjuration 100, Expert Conjuration","description":"Cast Master level Conjuration spells for half magicka","id":"000C44BE"}
 }

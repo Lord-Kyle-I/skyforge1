@@ -4,13 +4,11 @@ let id = 0
  * @param title
  * @param icon
  * @param name
- * @param params
  * @constructor
  */
-export default function NavButton(title, icon, name, params) {
+export default function NavButton(title, icon, name) {
     this.id = id++
     this.title = title
     this.icon = icon
     this.name = name
-    this.params = params
 }

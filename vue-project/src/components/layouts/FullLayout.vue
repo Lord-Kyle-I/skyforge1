@@ -1,6 +1,6 @@
 <script>
-import NavCollection from "@/models/NavCollection.js";
 import NavDrawer from "@/components/utils/NavDrawer.vue";
+import getNavButtons from "@/models/getNavButtons.js";
 
 export default {
   name: "FullLayout",
@@ -9,7 +9,7 @@ export default {
 
   data() {
     return {
-      navCollection: new NavCollection(),
+      navButtons: getNavButtons()
     }
   },
 }
@@ -18,18 +18,18 @@ export default {
 <template>
   <v-layout>
     <slot name="first">
-      <nav-drawer :navigations="navCollection.getSpecificButtons(navCollection.navButtons.homeButton, navCollection.navButtons.itemsButton)"
+      <nav-drawer :navigations="navButtons"
                   ref="navDrawer"></nav-drawer>
     </slot>
     <slot name="second">
       <v-app-bar>
-        <template v-slot:prepend>
+        <template #prepend>
           <v-app-bar-nav-icon @click="$refs.navDrawer.triggerDrawer()"></v-app-bar-nav-icon>
         </template>
         <v-app-bar-title>
           <h1 class="caps-font text-display-medium">Skyforge</h1>
         </v-app-bar-title>
-        <template v-slot:append>
+        <template #append>
           <v-btn nav>
             <v-icon
                 icon="$profile"
