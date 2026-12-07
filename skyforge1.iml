@@ -6,6 +6,8 @@
       <sourceFolder url="file://$MODULE_DIR$/scraper" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/vue-project/src/models/temptrash" />
+      <excludeFolder url="file://$MODULE_DIR$/scraper/html" />
+      <excludeFolder url="file://$MODULE_DIR$/scraper/json" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
