@@ -14,15 +14,13 @@ export default {
   data() {
     return {
       searchKey: '',
-      itemKey: 'weapons',
+      itemKey: undefined,
       items: new ItemCollection()
     }
   },
 
   methods: {
-    printItems() {
-      console.log(this.items.allItems)
-    }
+
   },
 }
 </script>
@@ -40,7 +38,7 @@ export default {
       ></data-card>
       <v-row gap="10px">
         <v-col cols="12" md="8">
-          <v-btn-toggle v-model="itemKey" mandatory class="d-flex flex-row"  rounded="0">
+          <v-btn-toggle v-model="itemKey" class="d-flex flex-row"  rounded="0">
             <v-btn value="weapons" class="flex-grow-1">
               Weapons
             </v-btn>
@@ -59,16 +57,11 @@ export default {
               hide-details
               label="Search"
               append-inner-icon=$search
-              @click:append-inner="printItems"
+              v-model="searchKey"
+              @click:append-inner=""
           ></v-text-field>
         </v-col>
       </v-row>
-
-
-      <v-data-table
-      >
-
-      </v-data-table>
     </template>
   </full-layout>
 </template>

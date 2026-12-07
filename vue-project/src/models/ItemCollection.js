@@ -4,7 +4,7 @@ export default function ItemCollection(items=[]) {
     this.items = items
 
 
-    this.getItems = function(prototype=null) {
+    this.filterBy = function(prototype=null) {
         if(!prototype) {
             return items
         }

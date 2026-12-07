@@ -20,7 +20,6 @@
 	"leather_helmet": {"armor":"12","encumbrance":2.0,"gold":"60","upgrade":"Leather","perk":null,"item_id":"00013922"},
 	"linwes_hood": {"armor":"16","encumbrance":2.0,"gold":"563","upgrade":"Leather","perk":null,"item_id":"00108546"},
 	"markarth_guards_helmet": {"armor":"11","encumbrance":2.0,"gold":"35","upgrade":"Iron Ingot","perk":null,"item_id":"00021613"},
-	"miraak_dr": {"armor":"Varies","encumbrance":9.0,"gold":"Varies","upgrade":null,"perk":"-","item_id":"Level 1\u201344: xx039d2b Level 45\u201359: xx039d2e Level 60+: xx039d2f"},
 	"morag_tong_hood_dr": {"armor":"12","encumbrance":1.5,"gold":"2","upgrade":"Leather","perk":"Advanced","item_id":"xx0292ae"},
 	"morokei": {"armor":"5","encumbrance":4.0,"gold":"637","upgrade":"Refined Moonstone","perk":"Daedric","item_id":"00061C8B"},
 	"nightingale_hood": {"armor":"15","encumbrance":2.0,"gold":"969","upgrade":"Void Salts","perk":null,"item_id":"000FCC12"},
