@@ -8,29 +8,38 @@ import Perk from "@/models/Perks.js";
 import Item from "@/models/Item.js";
 
 export default class ItemEncoder {
-    static retrieve = function (categories, itemCollection) {
+    static retrieve = async function (categories, itemCollection) {
         for(const category of categories) {
-            fetch(`src/data/${category}.json`)
-                .then(response => {
-                    if (!response.ok) {
-                        throw new Error(`File not found: Tried to look in src/data/${category}.json but couldn't find anything`)
-                    }
-                    return response.json()
-                })
-                .then(json => {
-                    const keys = Object.keys(json)
-                    for(const key of keys) {
-                        if(category === 'illusion' || category === 'destruction' || category === 'conjuration' || category === 'alteration') {
-                            if(!Item.isPerk(json[key])) {
-                                itemCollection.add(ItemEncoder.rowToItem(key, json[key], category))
-                            }
-                        } else {
-                            itemCollection.add(ItemEncoder.rowToItem(key, json[key], category))
-                        }
-                    }
-                })
+            const items = await ItemEncoder.retrieveCategory(category)
+            for(let i = 0; i < items.length; i++) {
+                itemCollection.add(items[i])
+            }
         }
         return itemCollection
+    }
+
+    static retrieveCategory = function(category) {
+        return fetch(`src/data/${category}.json`)
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error(`File not found: Tried to look in src/data/${category}.json but couldn't find anything`)
+                }
+                return response.json()
+            })
+            .then(json => {
+                const items = []
+                const keys = Object.keys(json)
+                for(const key of keys) {
+                    if(category === 'illusion' || category === 'destruction' || category === 'conjuration' || category === 'alteration') {
+                        if(!Item.isPerk(json[key])) {
+                            items.push(ItemEncoder.rowToItem(key, json[key], category))
+                        }
+                    } else {
+                        items.push(ItemEncoder.rowToItem(key, json[key], category))
+                    }
+                }
+                return items
+            })
     }
 
     static rowToItem = function(name, data, category) {

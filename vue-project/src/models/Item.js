@@ -2,23 +2,20 @@ function Item(name, data) {
     this.name =  name
     const keys = Object.keys(data)
     for(const key of keys) {
-        if (!key.includes('id') && !key.includes('handed') && !key.includes('notes')
-            && !key.includes('code')) {
-            if (data[key] == null || (typeof data[key] == "string" && data[key].includes('?'))) {
-                this[key] = '-'
-            } else {
-                if (typeof data[key] != "string" || !isNaN(parseInt(data[key].at(0), 10)) && key !== 'description') {
-                    if (!this.constructor.numberKeyList) {
-                        this.constructor.numberKeyList = []
+        if (data[key] == null || (typeof data[key] == "string" && data[key].includes('?') && data[key].includes('*'))) {
+            this[key] = '-'
+        } else {
+            if (typeof data[key] != "string" || !isNaN(parseInt(data[key].at(0), 10)) && key !== 'description') {
+                if (!this.constructor.numberKeyList) {
+                    this.constructor.numberKeyList = []
+                    this.constructor.numberKeyList.push(key)
+                } else {
+                    if(!this.constructor.numberKeyList.includes(key)) {
                         this.constructor.numberKeyList.push(key)
-                    } else {
-                        if(!this.constructor.numberKeyList.includes(key)) {
-                            this.constructor.numberKeyList.push(key)
-                        }
                     }
                 }
-                this[key] = data[key]
             }
+            this[key] = data[key]
         }
     }
 }
@@ -35,17 +32,16 @@ Item.isPerk = function(data) {
  */
 Item.prototype.get = function(key) {
     if(this.constructor.numberKeyList.includes(key)) {
-        const num = parseInt(this[key], 10)
+        const num = parseFloat(this[key])
         if(isNaN(num)) {
-            return -1
+            return '-'
         }
         return num
     } else {
-        const str = this[key]
-        if(str == null) {
+        if(!this[key]) {
             return '-'
         }
-        return str
+        return this[key]
     }
 }
 

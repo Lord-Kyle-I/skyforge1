@@ -11,7 +11,7 @@ export default {
     subtitle: {type: String},
     primaryAction: {type: String},
     secondaryAction: {type: String},
-    cardClasses: {type: Array},
+    cardClasses: {type: String},
     priority: {type: Boolean},
     nowrap: {type: Boolean},
     compact: {type: Boolean}

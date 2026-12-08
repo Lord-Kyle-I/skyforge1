@@ -17,11 +17,11 @@ export default {
 
 <template>
   <v-layout>
-    <slot name="first">
+    <div>
       <nav-drawer :navigations="navButtons"
                   ref="navDrawer"></nav-drawer>
-    </slot>
-    <slot name="second">
+    </div>
+    <div>
       <v-app-bar>
         <template #prepend>
           <v-app-bar-nav-icon @click="$refs.navDrawer.triggerDrawer()"></v-app-bar-nav-icon>
@@ -37,11 +37,12 @@ export default {
           </v-btn>
         </template>
       </v-app-bar>
-    </slot>
+    </div>
     <v-main>
+      <slot name="banner"></slot>
       <main>
         <v-container class="my-3">
-          <slot name="content"></slot>
+          <slot></slot>
         </v-container>
       </main>
     </v-main>
