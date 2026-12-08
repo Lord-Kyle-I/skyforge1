@@ -45,19 +45,19 @@ export default class ItemEncoder {
     static rowToItem = function(name, data, category) {
         switch (category) {
             case "weapons":
-                return new Weapon(name, data)
+                return new Weapon({name: name, data: data})
             case "armor":
-                return new Armor(name, data)
+                return new Armor({name: name, data: data})
             case "alteration":
-                return new Alteration(name, data)
+                return new Alteration({name: name, data: data})
             case "illusion":
-                return new Illusion(name, data)
+                return new Illusion({name: name, data: data})
             case "destruction":
-                return new Destruction(name, data)
+                return new Destruction({name: name, data: data})
             case "conjuration":
-                return new Conjuration(name, data)
+                return new Conjuration({name: name, data: data})
             case "perks":
-                return new Perk(name, data)
+                return new Perk({name: name, data: data})
             default:
                 console.warn(`Unknown Category: Creating base item. Did you mean to make ${category} lowercase?`)
                 return new Item(name, data)

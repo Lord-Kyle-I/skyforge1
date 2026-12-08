@@ -11,6 +11,7 @@ import Alteration from "@/models/Alteration.js";
 import Illusion from "@/models/Illusion.js";
 import Conjuration from "@/models/Conjuration.js";
 import Destruction from "@/models/Destruction.js";
+import Spell from "@/models/Spell.js";
 
 export default {
   name: "ItemView",
@@ -24,9 +25,9 @@ export default {
   },
 
   async created() {
-    this.collection = new ItemCollection()
+    this.collection = ItemCollection.prototype.allItems
 
-    this.filteredItems().then(resolve => {
+    this.filterItems().then(resolve => {
       this.items = resolve
     })
   },
@@ -41,21 +42,14 @@ export default {
   },
 
   methods: {
-    async filteredItems() {
+    async filterItems() {
       switch(this.itemKey) {
         case "weapons":
           return await this.collection.filterBy(Weapon.prototype)
         case "armor" :
           return await this.collection.filterBy(Armor.prototype)
         case "spells" :
-          return await Promise.all([this.collection.filterBy(Alteration.prototype), this.collection.filterBy(Destruction.prototype),
-              this.collection.filterBy(Conjuration.prototype), this.collection.filterBy(Illusion.prototype)]).then(lists => {
-                const ret = []
-                for(const list of lists) {
-                  ret.push.apply(ret, list)
-                }
-                return ret
-          })
+          return await this.collection.filterBy(Spell.prototype)
         default:
           return []
       }
@@ -65,7 +59,7 @@ export default {
   watch: {
     itemKey: {
       handler() {
-        this.filteredItems().then(resolve => {
+        this.filterItems().then(resolve => {
           this.items = resolve
         })
       }

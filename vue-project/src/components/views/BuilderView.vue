@@ -4,10 +4,12 @@ import BuildStep from "@/components/utils/BuildStep.vue";
 import DataCard from "@/components/utils/DataCard.vue";
 import {useGoTo} from "vuetify/dist/vuetify.js";
 import {nextTick} from "vue";
+import ItemSearch from "@/components/inputs/ItemSearch.vue";
+import StatSelector from "@/components/inputs/StatSelector.vue";
 
 export default {
   name: "BuilderView",
-  components: {DataCard, BuildStep, FullLayout},
+  components: {StatSelector, ItemSearch, DataCard, BuildStep, FullLayout},
 
 
   async created() {
@@ -19,13 +21,13 @@ export default {
   },
 
   methods: {
-    scrollTo(event, index) {
-      nextTick().then(() => {
-        if(index !== this.panel) {
-          event.target.scrollIntoView({behavior:'smooth', block:'center'})
-        }
-      })
-    }
+    // scrollTo(event, index) {
+    //   nextTick().then(() => {
+    //     if(index !== this.panel) {
+    //       event.target.scrollIntoView({behavior:'smooth', block:'center'})
+    //     }
+    //   })
+    // }
   },
 
 
@@ -68,176 +70,50 @@ export default {
     <div id="#test">
       <v-expansion-panels variant="popout" v-model="panel">
         <build-step
-            card-title="hello1"
-            card-subtitle="hello2"
-            expansion-title="hello3"
+            title="click me click me!"
             info="hello4"
             :index = 0
             :panel = panel
-        ></build-step>
+        >
+          <template #instructions>
+            <v-expand-transition>
+              <v-card
+                  v-show="panel === 0"
+                  width="100%"
+              >
+                <v-card-title>"click me click me!"</v-card-title>
+                <v-card-subtitle>"hello2"</v-card-subtitle>
+              </v-card>
+            </v-expand-transition>
+          </template>
+          <template #default>
+            <v-row>
+              <v-col cols="12" md="4">
+                <h5 class="text-label-medium">Build name</h5>
+                <v-text-field
+                    :counter="10"
+                    label="Name"
+                    height="10px"
+                    required
+                ></v-text-field>
+              </v-col>
+            </v-row>
+            <stat-selector></stat-selector>
+          </template>
+        </build-step>
         <build-step
-            card-title="hello1"
-            card-subtitle="hello2"
-            expansion-title="hello3"
+            title="hello3"
             info="hello4"
             :index = 1
             :panel = panel
-        ></build-step>
-        <build-step
-            card-title="hello1"
-            card-subtitle="hello2"
-            expansion-title="hello3"
-            info="hello4"
-            :index = 2
-            :panel = panel
-        ></build-step>
-        <build-step
-            card-title="hello1"
-            card-subtitle="hello2"
-            expansion-title="hello3"
-            info="hello4"
-            :index = 1
-            :panel = panel
-        ></build-step>
-        <build-step
-            card-title="hello1"
-            card-subtitle="hello2"
-            expansion-title="hello3"
-            info="hello4"
-            :index = 2
-            :panel = panel
-        ></build-step>
-        <build-step
-            card-title="click me click me!"
-            card-subtitle="hello2"
-            expansion-title="click me click me!"
-            info="hello4"
-            :index = 1
-            :panel = panel
-            @check-scroll="scrollTo"
-        ></build-step>
-        <build-step
-            card-title="hello1"
-            card-subtitle="hello2"
-            expansion-title="hello3"
-            info="hello4"
-            :index = 2
-            :panel = panel
-        ></build-step>
-        <build-step
-            card-title="hello1"
-            card-subtitle="hello2"
-            expansion-title="hello3"
-            info="hello4"
-            :panel = panel
-        ></build-step>
-        <build-step
-            card-title="hello1"
-            card-subtitle="hello2"
-            expansion-title="hello3"
-            info="hello4"
-            :index = 1
-            :panel = panel
-        ></build-step>
-        <build-step
-            card-title="hello1"
-            card-subtitle="hello2"
-            expansion-title="hello3"
-            info="hello4"
-            :index = 2
-            :panel = panel
-        ></build-step>
-        <build-step
-            card-title="hello1"
-            card-subtitle="hello2"
-            expansion-title="hello3"
-            info="hello4"
-            :index = 1
-            :panel = panel
-        ></build-step>
-        <build-step
-            card-title="hello1"
-            card-subtitle="hello2"
-            expansion-title="hello3"
-            info="hello4"
-            :index = 2
-            :panel = panel
-        ></build-step><build-step
-          card-title="hello1"
-          card-subtitle="hello2"
-          expansion-title="hello3"
-          info="hello4"
-          :index = 1
-          :panel = panel
-      ></build-step>
-        <build-step
-            card-title="hello1"
-            card-subtitle="hello2"
-            expansion-title="hello3"
-            info="hello4"
-            :index = 2
-            :panel = panel
-        ></build-step><build-step
-          card-title="hello1"
-          card-subtitle="hello2"
-          expansion-title="hello3"
-          info="hello4"
-          :index = 1
-          :panel = panel
-      ></build-step>
-        <build-step
-            card-title="hello1"
-            card-subtitle="hello2"
-            expansion-title="hello3"
-            info="hello4"
-            :index = 2
-            :panel = panel
-        ></build-step><build-step
-          card-title="hello1"
-          card-subtitle="hello2"
-          expansion-title="hello3"
-          info="hello4"
-          :index = 1
-          :panel = panel
-      ></build-step>
-        <build-step
-            card-title="hello1"
-            card-subtitle="hello2"
-            expansion-title="hello3"
-            info="hello4"
-            :index = 2
-            :panel = panel
-        ></build-step><build-step
-          card-title="hello1"
-          card-subtitle="hello2"
-          expansion-title="hello3"
-          info="hello4"
-          :index = 1
-          :panel = panel
-      ></build-step>
-        <build-step
-            card-title="hello1"
-            card-subtitle="hello2"
-            expansion-title="hello3"
-            info="hello4"
-            :index = 2
-            :panel = panel
-        ></build-step><build-step
-          card-title="hello1"
-          card-subtitle="hello2"
-          expansion-title="hello3"
-          info="hello4"
-          :index = 1
-          :panel = panel
-      ></build-step>
-        <build-step
-            card-title="hello1"
-            card-subtitle="hello2"
-            expansion-title="hello3"
-            info="hello4"
-            :index = 2
-            :panel = panel
-        ></build-step>
+        >
+          <template #default>
+            <item-search items="" title="Hello"></item-search>
+
+
+          </template>
+        </build-step>
+
       </v-expansion-panels>
     </div>
   </full-layout>

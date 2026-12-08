@@ -5,24 +5,35 @@ export default function ItemCollection(items=[]) {
     this.items = []
 
     this.filterBy = async function(proto) {
-        if (!Object.getPrototypeOf(this).allItems) {
-            Object.getPrototypeOf(this).allItems = await ItemCollection.allItems()
-        }
+        const ret = []
         if (!proto) {
-            return Object.getPrototypeOf(this).allItems.items
-        } else if(!ItemCollection.prototype[proto.constructor.name])  {
-            const ret = []
-            const targetConstructorName = proto.constructor.name
-            for (const item of Object.getPrototypeOf(this).allItems.items) {
-                const itemConstructorName = Object.getPrototypeOf(item).constructor.name
-                if (itemConstructorName === targetConstructorName) {
+            return this.items
+        }else {
+            for (const item of this.items) {
+                if (item instanceof proto.constructor) {
                     ret.push(item)
                 }
             }
-            ItemCollection.prototype[proto.constructor.name] = ret
             return ret
         }
-        return ItemCollection.prototype[proto.constructor.name]
+        // if(JSON.stringify(this.items) === JSON.stringify(ItemCollection.prototype.allItems.items)) {
+        //     if(!localStorage.getItem(proto.constructor.name))  {
+        //         const targetConstructorName = proto.constructor.name
+        //         for (const item of this.items) {
+        //             const itemConstructorName = Object.getPrototypeOf(item).constructor.name
+        //             if (itemConstructorName === targetConstructorName) {
+        //                 ret.push(item)
+        //             }
+        //         }
+        //         localStorage.setItem(proto.constructor.name, JSON.stringify(ret))
+        //         return ret
+        //     }
+        //     const items = JSON.parse(localStorage.getItem(proto.constructor.name))
+        //     for(const item of items) {
+        //         const new_item = new proto.constructor({item: item})
+        //         ret.push(new_item)
+        //     }
+        //     return ret
     }
 
 

@@ -1,7 +1,7 @@
 import Item from "@/models/Item.js";
 
-function Perk(name, data) {
-    Item.call(this, name, data)
+function Perk({name, data, item}) {
+    Item.call(this, name, data, item)
 }
 
 Perk.prototype = Object.create(Item.prototype)

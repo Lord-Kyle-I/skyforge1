@@ -1,7 +1,7 @@
 import Spell from "@/models/Spell.js";
 
-function Illusion(name, data) {
-    Spell.call(this, name, data)
+function Illusion({name, data, item}) {
+    Spell.call(this, {name: name, data: data, item: item})
 }
 
 Illusion.prototype = Object.create(Spell.prototype)

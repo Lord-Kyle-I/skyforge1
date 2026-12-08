@@ -1,38 +1,39 @@
 <script>
 import DataCard from "@/components/utils/DataCard.vue";
+import {nextTick} from "vue";
 
 export default {
   name: "BuildStep",
   components: {DataCard},
 
   props: {
-    cardTitle: {type: String},
-    cardSubtitle: {type: String},
-    expansionTitle: {type: String},
+    title: {type: String},
     info: {type: String},
     panel: {type: Number},
     index: {type: Number}
+  },
+
+  methods: {
+    scrollTo(event) {
+      nextTick().then(() => {
+        if(this.index) {
+          event.target.scrollIntoView({behavior:'smooth', block:'center'})
+        }
+      })
+    }
   }
 }
 </script>
 
 <template>
-  <v-expansion-panel @click="event => $emit('checkScroll', event, index)">
-    <v-expand-transition>
-      <v-card
-          v-show="panel === index"
-          width="100%"
-      >
-        <v-card-title>{{ cardTitle }}</v-card-title>
-        <v-card-subtitle>{{ cardSubtitle }}</v-card-subtitle>
-      </v-card>
-    </v-expand-transition>
+  <v-expansion-panel @click="e => scrollTo(e)">
+    <slot name="instructions"></slot>
     <v-expansion-panel-title>
       <template v-slot:default="{ expanded }">
         <v-row>
           <v-col cols="12" md="6">
             <span class="text-secondary">
-              {{ expansionTitle }}
+              {{ title }}
             </span>
           </v-col>
           <v-col cols="12" md="6">
@@ -48,7 +49,7 @@ export default {
       </template>
     </v-expansion-panel-title>
     <v-expansion-panel-text >
-      <slot>loremipsumasdjfkjlasdfhalsdfbaskjldfblaskjdfnalkjsdfaklsdfbaskldjfbalskjdbfkasjdblasdkfjabsldkfjab</slot>
+      <slot></slot>
     </v-expansion-panel-text>
   </v-expansion-panel>
 </template>

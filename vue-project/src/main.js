@@ -6,7 +6,7 @@ import router from './router'
 import 'vuetify/styles'
 import colors from 'vuetify/util/colors'
 import { aliases, mdi } from 'vuetify/iconsets/mdi-svg'
-import { createVuetify } from "vuetify"
+import {createRulesPlugin, createVuetify} from "vuetify"
 import {mdiAccount, mdiClose, mdiHammer, mdiHome, mdiListBoxOutline, mdiMagnify} from "@mdi/js";
 
 const vuetify = createVuetify({
@@ -40,8 +40,16 @@ const vuetify = createVuetify({
     },
 })
 
+
 const app = createApp(App).use(vuetify)
 
+app.use(createRulesPlugin({
+    aliases: {
+        mod10: err => {
+            return value => value % 10 === 0 || err || 'Number must be divisible by 10'
+        },
+    },
+}, vuetify.locale))
 
 app.use(router)
 

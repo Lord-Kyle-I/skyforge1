@@ -1,7 +1,7 @@
 import Item from "@/models/Item.js";
 
-function Armor(name, data) {
-    Item.call(this, name, data)
+function Armor({name, data, item=null}) {
+    Item.call(this, name, data, item)
 }
 
 Armor.prototype = Object.create(Item.prototype)

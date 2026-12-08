@@ -1,7 +1,7 @@
 import Spell from "@/models/Spell.js";
 
-function Conjuration(name, data) {
-    Spell.call(this, name, data)
+function Conjuration({name, data, item}) {
+    Spell.call(this, {name: name, data: data, item: item})
 }
 
 Conjuration.prototype = Object.create(Spell.prototype)
