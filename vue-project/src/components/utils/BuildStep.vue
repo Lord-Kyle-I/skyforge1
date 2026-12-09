@@ -14,19 +14,15 @@ export default {
   },
 
   methods: {
-    scrollTo(event) {
-      nextTick().then(() => {
-        if(this.index) {
-          event.target.scrollIntoView({behavior:'smooth', block:'start'})
-        }
-      })
+    scrollToTop() {
+      scrollTo({behavior: 'smooth', top})
     }
   }
 }
 </script>
 
 <template>
-  <v-expansion-panel @click="e => scrollTo(e)">
+  <v-expansion-panel @click="scrollToTop">
     <slot name="instructions"></slot>
     <v-expansion-panel-title>
       <template v-slot:default="{ expanded }">

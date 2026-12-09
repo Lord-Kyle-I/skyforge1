@@ -19,3 +19,13 @@
     white-space: normal
   }
 }
+
+.user-select-none {
+  user-select: none;
+}
+
+.user-clickable {
+  &:hover {
+    cursor: pointer;
+  }
+}

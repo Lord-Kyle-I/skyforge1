@@ -9,10 +9,11 @@ import ItemCollection from "@/models/ItemCollection.js";
 import Build from "@/models/Build.js";
 import InventorySelector from "@/components/inputs/InventorySelector.vue";
 import PerkSelector from "@/components/inputs/PerkSelector.vue";
+import BuildCard from "@/components/utils/BuildCard.vue";
 
 export default {
   name: "BuilderView",
-  components: {PerkSelector, InventorySelector, StatSelector, ItemSearch, DataCard, BuildStep, FullLayout},
+  components: {BuildCard, PerkSelector, InventorySelector, StatSelector, ItemSearch, DataCard, BuildStep, FullLayout},
 
 
   async created() {
@@ -123,6 +124,7 @@ export default {
                     label="Name"
                     height="10px"
                     variant="underlined"
+                    v-model="build.name"
                     required
                 ></v-text-field>
               </v-col>
@@ -151,6 +153,65 @@ export default {
           </template>
         </build-step>
       </v-expansion-panels>
+    </div>
+    <div class="mt-5">
+      <v-card class="rounded-md">
+        <template #title>
+          <h3 class="text-display-medium ps-md-5 font-italic">Preview</h3>
+        </template>
+        <build-card :build="build" classes="mb-7"></build-card>
+        <template #actions>
+          <v-dialog max-width="500">
+            <template v-slot:activator="{ props: activatorProps }">
+              <v-btn class="ms-md-5" variant="tonal" v-bind="activatorProps">
+                Clear build
+              </v-btn>
+            </template>
+
+            <template v-slot:default="{ isActive }">
+              <v-card title="Dialog">
+                <v-card-text>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </v-card-text>
+
+                <v-card-actions>
+                  <v-spacer></v-spacer>
+
+                  <v-btn
+                      text="Close Dialog"
+                      @click="isActive.value = false"
+                  ></v-btn>
+                </v-card-actions>
+              </v-card>
+            </template>
+          </v-dialog>
+          <v-dialog max-width="500">
+            <template v-slot:activator="{ props: activatorProps }">
+              <v-btn variant="flat" color="primary" v-bind="activatorProps">
+                Save build
+              </v-btn>
+            </template>
+
+            <template v-slot:default="{ isActive }">
+              <v-card title="Dialog">
+                <v-card-text>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </v-card-text>
+
+                <v-card-actions>
+                  <v-spacer></v-spacer>
+
+                  <v-btn
+                      text="Close Dialog"
+                      @click="isActive.value = false"
+                  ></v-btn>
+                </v-card-actions>
+              </v-card>
+            </template>
+          </v-dialog>
+
+        </template>
+      </v-card>
     </div>
   </full-layout>
 </template>

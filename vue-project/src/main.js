@@ -44,7 +44,8 @@ const vuetify = createVuetify({
                     primary: colors.purple.base,
                     secondary: colors.purple.lighten5,
                     accent: colors.deepPurple.darken1,
-                    accordion: colors.grey.darken2
+                    accordion: colors.grey.darken2,
+                    tertiary: colors.amber.base
                 }
             }
         }

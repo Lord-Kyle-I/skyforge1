@@ -54,12 +54,22 @@ export default function ItemCollection(items=[]) {
 ItemCollection.prototype.size = function() {
     let count = 0
     for(const item of this.items) {
-        console.log(item)
         if(item) {
             count++
         }
     }
     return count
+}
+
+ItemCollection.prototype.filledItems = function() {
+    const ret = []
+    for(const item of this.items) {
+        if(item) {
+            console.log(item)
+            ret.push(item)
+        }
+    }
+    return ret
 }
 
 ItemCollection.allItems = async function() {

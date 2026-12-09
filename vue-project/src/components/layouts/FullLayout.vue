@@ -1,17 +1,31 @@
 <script>
 import NavDrawer from "@/components/utils/NavDrawer.vue";
 import getNavButtons from "@/models/getNavButtons.js";
+import {useRouter} from "vue-router";
 
 export default {
   name: "FullLayout",
 
   components: {NavDrawer},
 
+  setup() {
+    const router = useRouter()
+    return {
+      router
+    }
+  },
+
   data() {
     return {
       navButtons: getNavButtons()
     }
   },
+
+  methods: {
+    home() {
+      this.router.push({name: 'home'})
+    }
+  }
 }
 </script>
 
@@ -24,7 +38,7 @@ export default {
         <v-app-bar-nav-icon @click="$refs.navDrawer.triggerDrawer()"></v-app-bar-nav-icon>
       </template>
       <v-app-bar-title>
-        <h1 class="caps-font text-display-medium">Skyforge</h1>
+        <h1 class="caps-font text-display-medium user-select-none user-clickable" @click="home">Skyforge</h1>
       </v-app-bar-title>
       <template #append>
         <v-btn nav>
