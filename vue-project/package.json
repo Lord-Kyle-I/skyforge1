@@ -22,6 +22,7 @@
   "devDependencies": {
     "@mdi/js": "^7.4.47",
     "@vitejs/plugin-vue": "^6.0.8",
+    "firebase-tools": "^15.38.1",
     "vite": "^8.2.2",
     "vite-plugin-vue-devtools": "^8.2.1"
   },

@@ -6,6 +6,7 @@ import Destruction from "@/models/Destruction.js";
 import Conjuration from "@/models/Conjuration.js";
 import Perk from "@/models/Perk.js";
 import Item from "@/models/Item.js";
+import.meta.env.BASE_URL
 
 export default class ItemEncoder {
     static retrieve = async function (categories, itemCollection) {
@@ -19,10 +20,10 @@ export default class ItemEncoder {
     }
 
     static retrieveCategory = function(category) {
-        return fetch(`src/data/${category}.json`)
+        return fetch(`${import.meta.env.BASE_URL}data/${category}.json`)
             .then(response => {
                 if (!response.ok) {
-                    throw new Error(`File not found: Tried to look in src/data/${category}.json but couldn't find anything`)
+                    throw new Error(`File not found: Tried to look in "data/${category}.json but couldn't find anything`)
                 }
                 return response.json()
             })

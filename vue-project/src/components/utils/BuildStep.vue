@@ -12,17 +12,11 @@ export default {
     panel: {type: Number},
     index: {type: Number}
   },
-
-  methods: {
-    scrollToTop() {
-      scrollTo({behavior: 'smooth', top})
-    }
-  }
 }
 </script>
 
 <template>
-  <v-expansion-panel @click="scrollToTop">
+  <v-expansion-panel>
     <slot name="instructions"></slot>
     <v-expansion-panel-title>
       <template v-slot:default="{ expanded }">

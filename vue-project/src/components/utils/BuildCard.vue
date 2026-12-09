@@ -1,13 +1,27 @@
 <script>
-import Build from "@/models/Build.js";
+import {useRouter} from "vue-router";
 
 export default {
   name: "BuildCard",
 
+  setup() {
+    const router = useRouter()
+    return {
+      router
+    }
+  },
+
   props: {
-    build: {type: Build, required: true},
+    build: {type: Object, required: true},
     condensed: {type: Boolean},
     classes: {type: String},
+  },
+
+  methods: {
+    viewBuild() {
+      console.log('herere')
+      this.router.push({name: 'build', params: {id: this.build.id}})
+    }
   },
 
   computed: {
@@ -65,9 +79,9 @@ export default {
         </v-container>
       </template>
     </v-card>
-    <v-hover v-else>
+    <v-hover v-else >
       <template v-slot:default="{ isHovering, props }">
-        <v-card max-width="400" v-bind="props" :elevation="isHovering ? 20 : 0" :class="isHovering ? 'bg-white' : 0" class="user-clickable">
+        <v-card @click="viewBuild" v-bind="props" :elevation="isHovering ? 20 : 0" :class="isHovering ? 'bg-white' : 0" class="user-clickable">
           <template #prepend>
             <v-icon icon="$sword" size="50" class="text-tertiary"></v-icon>
           </template>

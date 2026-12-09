@@ -8,7 +8,7 @@ import colors from 'vuetify/util/colors'
 import { aliases, mdi } from 'vuetify/iconsets/mdi-svg'
 import {createRulesPlugin, createVuetify} from "vuetify"
 import {
-    mdiAccount,
+    mdiAccount, mdiAccountGroup,
     mdiClose,
     mdiHammer,
     mdiHome,
@@ -30,7 +30,8 @@ const vuetify = createVuetify({
             hammer: mdiHammer,
             close: mdiClose,
             delete: mdiTrashCan,
-            sword: mdiSwordCross
+            sword: mdiSwordCross,
+            community: mdiAccountGroup
         },
         sets: {
             mdi,

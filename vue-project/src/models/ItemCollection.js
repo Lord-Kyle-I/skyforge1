@@ -3,6 +3,7 @@ import Weapon from "@/models/Weapon.js";
 import Armor from "@/models/Armor.js";
 import Spell from "@/models/Spell.js";
 import Perk from "@/models/Perk.js";
+import Item from "@/models/Item.js";
 
 
 export default function ItemCollection(items=[]) {
@@ -35,20 +36,6 @@ export default function ItemCollection(items=[]) {
     this.clear = function() {
         this.items = []
     }
-
-    // Object.defineProperty(this, "size", {
-    //     get() {
-    //         let count = 0
-    //         for(const item of items) {
-    //             console.log(item)
-    //             if(item) {
-    //                 count++
-    //             }
-    //         }
-    //         return count
-    //     }
-    // })
-
 }
 
 ItemCollection.prototype.size = function() {
@@ -65,12 +52,26 @@ ItemCollection.prototype.filledItems = function() {
     const ret = []
     for(const item of this.items) {
         if(item) {
-            console.log(item)
             ret.push(item)
         }
     }
     return ret
 }
+
+ItemCollection.fromItemCollection = function(arr){
+    const ret = new ItemCollection()
+    console.log(arr)
+    for(let i = 0; i < arr.length; i++) {
+        const parse = JSON.parse(arr[i])
+        const name = parse.name
+        delete parse.name
+        ret.add(new Item(name, parse))
+    }
+    return ret
+}
+
+
+
 
 ItemCollection.allItems = async function() {
     const categories = [

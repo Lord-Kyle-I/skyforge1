@@ -2,7 +2,7 @@
 import FullLayout from "@/components/layouts/FullLayout.vue";
 import BuildStep from "@/components/utils/BuildStep.vue";
 import DataCard from "@/components/utils/DataCard.vue";
-import {nextTick, ref} from "vue";
+import {nextTick} from "vue";
 import ItemSearch from "@/components/inputs/ItemSearch.vue";
 import StatSelector from "@/components/inputs/StatSelector.vue";
 import ItemCollection from "@/models/ItemCollection.js";
@@ -10,11 +10,26 @@ import Build from "@/models/Build.js";
 import InventorySelector from "@/components/inputs/InventorySelector.vue";
 import PerkSelector from "@/components/inputs/PerkSelector.vue";
 import BuildCard from "@/components/utils/BuildCard.vue";
+import Margin from "@/components/utils/SectionMargin.vue";
+import BuildCollection from "@/models/BuildCollection.js";
+import {useRouter} from "vue-router";
+import {useRules} from "vuetify/framework";
 
 export default {
   name: "BuilderView",
-  components: {BuildCard, PerkSelector, InventorySelector, StatSelector, ItemSearch, DataCard, BuildStep, FullLayout},
+  components: {
+    Margin,
+    BuildCard, PerkSelector, InventorySelector, StatSelector, ItemSearch, DataCard, BuildStep, FullLayout},
 
+
+  setup() {
+    const router = useRouter()
+    const rules = useRules()
+    return {
+      router,
+      rules
+    }
+  },
 
   async created() {
     nextTick().then(() => {
@@ -34,9 +49,24 @@ export default {
     }
   },
 
-  watch: {
-    inventoryItems() {
-      console.log('hello')
+  methods: {
+    clearForm() {
+      setTimeout(async () => {
+        this.$refs.form.reset()
+        scrollTo({behavior: 'smooth', top})
+        this.build = new Build()
+      }, 30)
+    },
+    async submitForm() {
+      const result = await this.$refs.form.validate()
+      if(result.valid) {
+        BuildCollection.addBuild(this.build).then(() => {
+          this.router.push({name: 'community'})
+        })
+      } else {
+        scrollTo({behavior: 'smooth', top})
+        this.panel = 0
+      }
     }
   },
 
@@ -85,7 +115,8 @@ export default {
       </v-banner>
     </template>
     <div>
-      <v-expansion-panels variant="popout" v-model="panel">
+      <v-form validate-on="lazy invalid-input" @submit.prevent="submitForm" ref="form">
+        <v-expansion-panels variant="popout" v-model="panel">
         <build-step
             title="Stats"
             :info="statBreakdown"
@@ -125,7 +156,7 @@ export default {
                     height="10px"
                     variant="underlined"
                     v-model="build.name"
-                    required
+                    :rules="[rules.required('Your build must have a name!')]"
                 ></v-text-field>
               </v-col>
             </v-row>
@@ -153,65 +184,49 @@ export default {
           </template>
         </build-step>
       </v-expansion-panels>
-    </div>
-    <div class="mt-5">
-      <v-card class="rounded-md">
-        <template #title>
-          <h3 class="text-display-medium ps-md-5 font-italic">Preview</h3>
-        </template>
-        <build-card :build="build" classes="mb-7"></build-card>
-        <template #actions>
-          <v-dialog max-width="500">
-            <template v-slot:activator="{ props: activatorProps }">
-              <v-btn class="ms-md-5" variant="tonal" v-bind="activatorProps">
-                Clear build
-              </v-btn>
-            </template>
+        <margin></margin>
+        <v-card class="rounded-md">
+          <template #title>
+            <h3 class="text-display-medium ps-md-5 font-italic">Preview</h3>
+          </template>
+          <build-card :build="build" classes="mb-7"></build-card>
+          <template #actions>
+            <v-dialog max-width="500">
+              <template v-slot:activator="{ props: activatorProps }">
+                <v-btn class="ms-md-5" variant="tonal" v-bind="activatorProps">
+                  Clear build
+                </v-btn>
+              </template>
 
-            <template v-slot:default="{ isActive }">
-              <v-card title="Dialog">
-                <v-card-text>
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                </v-card-text>
+              <template v-slot:default="{ isActive }">
+                <v-card title="Dialog">
+                  <v-card-text>
+                    Are you sure you want to clear your build? All form inputs will be cleared.
+                  </v-card-text>
 
-                <v-card-actions>
-                  <v-spacer></v-spacer>
-
-                  <v-btn
-                      text="Close Dialog"
-                      @click="isActive.value = false"
-                  ></v-btn>
-                </v-card-actions>
-              </v-card>
-            </template>
-          </v-dialog>
-          <v-dialog max-width="500">
-            <template v-slot:activator="{ props: activatorProps }">
-              <v-btn variant="flat" color="primary" v-bind="activatorProps">
-                Save build
-              </v-btn>
-            </template>
-
-            <template v-slot:default="{ isActive }">
-              <v-card title="Dialog">
-                <v-card-text>
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                </v-card-text>
-
-                <v-card-actions>
-                  <v-spacer></v-spacer>
-
-                  <v-btn
-                      text="Close Dialog"
-                      @click="isActive.value = false"
-                  ></v-btn>
-                </v-card-actions>
-              </v-card>
-            </template>
-          </v-dialog>
-
-        </template>
-      </v-card>
+                  <v-card-actions>
+                    <v-spacer></v-spacer>
+                    <v-btn
+                        text="Cancel Clear"
+                        variant="outlined"
+                        @click="isActive.value = false"
+                    ></v-btn>
+                    <v-btn
+                        variant="flat"
+                        color="red"
+                        text="Confirm Clear"
+                        @click="isActive.value = false; clearForm()"
+                    ></v-btn>
+                  </v-card-actions>
+                </v-card>
+              </template>
+            </v-dialog>
+            <v-btn variant="flat" color="primary" type="submit">
+              Save build
+            </v-btn>
+          </template>
+        </v-card>
+      </v-form>
     </div>
   </full-layout>
 </template>
@@ -220,4 +235,6 @@ export default {
   .line-margin {
     line-height: 2em;
   }
+
+
 </style>
