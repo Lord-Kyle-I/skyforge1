@@ -7,7 +7,16 @@ import 'vuetify/styles'
 import colors from 'vuetify/util/colors'
 import { aliases, mdi } from 'vuetify/iconsets/mdi-svg'
 import {createRulesPlugin, createVuetify} from "vuetify"
-import {mdiAccount, mdiClose, mdiHammer, mdiHome, mdiListBoxOutline, mdiMagnify} from "@mdi/js";
+import {
+    mdiAccount,
+    mdiClose,
+    mdiHammer,
+    mdiHome,
+    mdiListBoxOutline,
+    mdiMagnify,
+    mdiSwordCross,
+    mdiTrashCan
+} from "@mdi/js";
 
 const vuetify = createVuetify({
     icons: {
@@ -19,7 +28,9 @@ const vuetify = createVuetify({
             items: mdiListBoxOutline,
             home: mdiHome,
             hammer: mdiHammer,
-            close: mdiClose
+            close: mdiClose,
+            delete: mdiTrashCan,
+            sword: mdiSwordCross
         },
         sets: {
             mdi,
@@ -30,9 +41,9 @@ const vuetify = createVuetify({
         themes: {
             dark: {
                 colors: {
-                    primary: colors.deepOrange.base,
-                    secondary: colors.deepOrange.lighten5,
-                    accent: colors.deepOrange.darken4,
+                    primary: colors.purple.base,
+                    secondary: colors.purple.lighten5,
+                    accent: colors.deepPurple.darken1,
                     accordion: colors.grey.darken2
                 }
             }

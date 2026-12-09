@@ -1,6 +1,7 @@
 <script>
 import ItemSearch from "@/components/inputs/ItemSearch.vue";
 import ItemCollection from "@/models/ItemCollection.js";
+import Build from "@/models/Build.js";
 
 export default {
   name: "InventorySelector",
@@ -9,44 +10,25 @@ export default {
   data() {
     return {
       collection: ItemCollection.prototype.allItems,
-      inventory: new ItemCollection()
     }
   },
 
   props: {
-    variant: {required: false}
+    variant: {required: false},
+    build: {type: Build, required: true}
   },
-
-  methods: {
-    addItem(item) {
-      console.log('hello2')
-        this.inventory.add(item)
-        this.$emit('inventoryChange', this.inventory)
-    },
-    deleteItem(item) {
-        this.inventory.delete(item)
-        this.$emit('inventoryChange', this.inventory)
-    }
-  }
-
 }
 </script>
 
 <template>
   <item-search title="Hand slot 1" :items="[].concat(collection.weapons, collection.spells)"
-               :variant="variant" @add-item="addItem" @delete-item="deleteItem"
-  ></item-search>
+               :variant="variant"  :inventory="build.inventory" :index="0"></item-search>
   <item-search title="Hand slot 2" :items="[].concat(collection.weapons, collection.spells)"
-               :variant="variant" @add-item="addItem" @delete-item="deleteItem"
-  ></item-search>
-  <item-search title="Armor slot 1" :items="collection.armor" :variant="variant"
-               @add-item="addItem" @delete-item="deleteItem" ></item-search>
-  <item-search title="Armor slot 2" :items="collection.armor" :variant="variant"
-               @add-item="addItem" @delete-item="deleteItem" ></item-search>
-  <item-search title="Armor slot 3" :items="collection.armor" :variant="variant"
-               @add-item="addItem" @delete-item="deleteItem" ></item-search>
-  <item-search title="Armor slot 4" :items="collection.armor" :variant="variant"
-               @add-item="addItem" @delete-item="deleteItem" ></item-search>
+               :variant="variant"  :inventory="build.inventory" :index="1"></item-search>
+  <item-search title="Armor slot 1" :items="collection.armor" :variant="variant" :inventory="build.inventory" :index="2"></item-search>
+  <item-search title="Armor slot 2" :items="collection.armor" :variant="variant" :inventory="build.inventory" :index="3"></item-search>
+  <item-search title="Armor slot 3" :items="collection.armor" :variant="variant" :inventory="build.inventory" :index="4"></item-search>
+  <item-search title="Armor slot 4" :items="collection.armor" :variant="variant" :inventory="build.inventory" :index="5"></item-search>
 </template>
 
 <style scoped>

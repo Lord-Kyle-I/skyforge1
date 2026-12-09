@@ -35,6 +35,31 @@ export default function ItemCollection(items=[]) {
     this.clear = function() {
         this.items = []
     }
+
+    // Object.defineProperty(this, "size", {
+    //     get() {
+    //         let count = 0
+    //         for(const item of items) {
+    //             console.log(item)
+    //             if(item) {
+    //                 count++
+    //             }
+    //         }
+    //         return count
+    //     }
+    // })
+
+}
+
+ItemCollection.prototype.size = function() {
+    let count = 0
+    for(const item of this.items) {
+        console.log(item)
+        if(item) {
+            count++
+        }
+    }
+    return count
 }
 
 ItemCollection.allItems = async function() {

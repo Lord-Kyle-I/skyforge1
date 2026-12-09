@@ -1,4 +1,6 @@
 <script>
+import ItemCollection from "@/models/ItemCollection.js";
+
 export default {
   name: "ItemSearch",
 
@@ -7,18 +9,10 @@ export default {
     title: {type: String},
     items: {type: Array, required: true},
     variant: {required: false},
+    inventory: {type: ItemCollection, required: true},
+    index: {type: Number, required: true}
   },
 
-
-  methods: {
-    addItem(item) {
-      console.log('hello')
-      this.$emit('addItem', item)
-    },
-    deleteItem(item) {
-      this.$emit('deleteItem', item)
-    }
-  }
 }
 </script>
 
@@ -31,8 +25,7 @@ export default {
                 item-title="name"
                 item-value="name"
                 :variant="variant"
-                @item:added="addItem"
-                @item:removed="deleteItem"
+                v-model="inventory.items[index]"
       >
         <v-text-field
             class="pa-2 text-accent"

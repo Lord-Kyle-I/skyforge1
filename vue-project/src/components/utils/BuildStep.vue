@@ -17,7 +17,7 @@ export default {
     scrollTo(event) {
       nextTick().then(() => {
         if(this.index) {
-          event.target.scrollIntoView({behavior:'smooth', block:'center'})
+          event.target.scrollIntoView({behavior:'smooth', block:'start'})
         }
       })
     }

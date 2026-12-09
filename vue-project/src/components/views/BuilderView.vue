@@ -2,16 +2,17 @@
 import FullLayout from "@/components/layouts/FullLayout.vue";
 import BuildStep from "@/components/utils/BuildStep.vue";
 import DataCard from "@/components/utils/DataCard.vue";
-import {nextTick} from "vue";
+import {nextTick, ref} from "vue";
 import ItemSearch from "@/components/inputs/ItemSearch.vue";
 import StatSelector from "@/components/inputs/StatSelector.vue";
 import ItemCollection from "@/models/ItemCollection.js";
 import Build from "@/models/Build.js";
 import InventorySelector from "@/components/inputs/InventorySelector.vue";
+import PerkSelector from "@/components/inputs/PerkSelector.vue";
 
 export default {
   name: "BuilderView",
-  components: {InventorySelector, StatSelector, ItemSearch, DataCard, BuildStep, FullLayout},
+  components: {PerkSelector, InventorySelector, StatSelector, ItemSearch, DataCard, BuildStep, FullLayout},
 
 
   async created() {
@@ -27,21 +28,34 @@ export default {
     return {
       panel: null,
       collection: ItemCollection.prototype.allItems,
-      build: new Build()
+      build: new Build(),
+      displayBanner: true,
     }
   },
 
-  methods: {
-    updateInventory(inventory) {
-      this.build.inventory = inventory
-    },
-    updateStats({level, stamina, health, magicka}) {
-      this.build.level = level
-      this.build.stamina = stamina
-      this.build.health = health
-      this.build.magicka = magicka
+  watch: {
+    inventoryItems() {
+      console.log('hello')
     }
-  }
+  },
+
+
+  computed: {
+    statBreakdown() {
+      return `Level: ${this.build.level}, Stamina: ${this.build.stamina}, Health: ${this.build.health}, Magicka: ${this.build.magicka}`
+    },
+    inventoryBreakdown() {
+      const slotsRemaining = 6 - this.getSize
+      return `${slotsRemaining} inventory slots remaining`
+    },
+    perksBreakdown() {
+      const perkAllocationsRemaining = this.build.level - 1 - this.build.perks.items.length
+      return `${perkAllocationsRemaining} perk allocations remaining`
+    },
+    getSize() {
+      return this.build.inventory.size()
+    }
+  },
 }
 </script>
 
@@ -52,6 +66,7 @@ export default {
           :sticky="true"
           position="sticky"
           lines="one"
+          :class="displayBanner ? '' : 'd-none'"
       >
         <template v-slot:text>
             <span class="text-info">
@@ -62,7 +77,7 @@ export default {
           <v-btn nav :to="{name: 'items'}" class="me-5">
             Go to library
           </v-btn>
-          <v-icon-btn icon="$close">
+          <v-icon-btn icon="$close" @click="displayBanner = false">
             <v-icon></v-icon>
           </v-icon-btn>
         </template>
@@ -71,8 +86,8 @@ export default {
     <div>
       <v-expansion-panels variant="popout" v-model="panel">
         <build-step
-            title="click me click me!"
-            info="hello4"
+            title="Stats"
+            :info="statBreakdown"
             :index = 0
             :panel = panel
         >
@@ -81,9 +96,21 @@ export default {
               <v-card
                   v-show="panel === 0"
                   width="100%"
+                  class="pa-3"
               >
-                <v-card-title>"click me click me!"</v-card-title>
-                <v-card-subtitle>"hello2"</v-card-subtitle>
+                <v-card-title>Build Creator</v-card-title>
+
+                <v-card-subtitle class='text-wrap' ><v-highlight class="line-margin"
+                                                                 text="This build creator allows you to plan your builds in advance of starting your next Skyrim playthrough.
+                  Feel free to also use it for your current playthroughs as well! First, you will need to enter the name for your character and the stats
+                  you desire to achieve with them. You'll be able to find the build you've created on the build library by that name after you save it. After you choose your stats
+                  and name, you'll be able to select some items for your character. The slots you'll be able to fill include four armor slots and two weapon
+                  and/or spell slots. To get an idea of which items to choose for your character, visit our item library which includes descriptions for perks, as well.
+                  After you select your items, you can add however many perks you'd like for your character as long as you have perk allocations available.
+                  For example, if you were level 5, then you would have 4 perk allocations available. Anyways, have fun, and be creative"
+                                                                 query="You'll be able to find the build you've created on the build library by that name after you save it"
+                                                                 tag="p"
+                ></v-highlight></v-card-subtitle>
               </v-card>
             </v-expand-transition>
           </template>
@@ -100,48 +127,27 @@ export default {
                 ></v-text-field>
               </v-col>
             </v-row>
-            <stat-selector variant="underlined" @stat-change="updateStats"></stat-selector>
+            <stat-selector variant="underlined" :build="this.build"></stat-selector>
           </template>
         </build-step>
         <build-step
-            title="hello3"
-            info="hello4"
+            title="Inventory"
+            :info="inventoryBreakdown"
             :index = 1
             :panel = panel
         >
           <template #default>
-            <inventory-selector variant="underlined" @inventory-change="updateInventory"></inventory-selector>
+            <inventory-selector variant="underlined" :build="this.build"></inventory-selector>
           </template>
         </build-step>
         <build-step
-            title="hello3"
-            info="hello4"
+            title="Perks"
+            :info="perksBreakdown"
             :index = 2
             :panel = panel
         >
           <template #default>
-            <v-autocomplete
-                :items="collection.perks"
-                prepend-inner-icon="$search"
-                item-title="name"
-                auto-select-first
-                placeholder="Enter a perk"
-                variant="outlined"
-                menu-icon=""
-                item-value="name"
-            >
-
-            </v-autocomplete>
-            <v-card>
-              <v-list
-                  :items="collection.perks"
-                  item-title="name"
-                  item-value="name"
-
-              >
-<!--                @click:select=-->
-              </v-list>
-            </v-card>
+            <perk-selector :level="build.level" :build="this.build"></perk-selector>
           </template>
         </build-step>
       </v-expansion-panels>
@@ -150,5 +156,7 @@ export default {
 </template>
 
 <style scoped>
-
+  .line-margin {
+    line-height: 2em;
+  }
 </style>
