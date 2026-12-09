@@ -1,31 +1,23 @@
-function Item(name, data, item=null) {
-    if(item == null) {
-        this.name =  name
-        const keys = Object.keys(data)
-        for(const key of keys) {
-            if (data[key] == null || (typeof data[key] == "string" && data[key].includes('?') && data[key].includes('*'))) {
-                this[key] = '-'
-            } else {
-                if (typeof data[key] != "string" || !isNaN(parseInt(data[key].at(0), 10)) && key !== 'description') {
-                    if (!this.constructor.numberKeyList) {
-                        this.constructor.numberKeyList = []
+function Item(name, data) {
+    this.name =  name
+    const keys = Object.keys(data)
+    for(const key of keys) {
+        if (data[key] == null || (typeof data[key] == "string" && data[key].includes('?') && data[key].includes('*'))) {
+            this[key] = '-'
+        } else {
+            if (typeof data[key] != "string" || !isNaN(parseInt(data[key].at(0), 10)) && key !== 'description') {
+                if (!this.constructor.numberKeyList) {
+                    this.constructor.numberKeyList = []
+                    this.constructor.numberKeyList.push(key)
+                } else {
+                    if(!this.constructor.numberKeyList.includes(key)) {
                         this.constructor.numberKeyList.push(key)
-                    } else {
-                        if(!this.constructor.numberKeyList.includes(key)) {
-                            this.constructor.numberKeyList.push(key)
-                        }
                     }
                 }
-                this[key] = data[key]
             }
+            this[key] = data[key]
         }
-    } //else {
-    //     const keys = Object.keys(item)
-    //     for(const key of keys) {
-    //         console.log(item[key])
-    //         this[key] = item[key]
-    //     }
-    // }
+    }
 }
 
 Item.isPerk = function(data) {

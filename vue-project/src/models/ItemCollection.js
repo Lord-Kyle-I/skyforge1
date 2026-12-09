@@ -1,4 +1,8 @@
 import ItemEncoder from "@/models/ItemEncoder.js";
+import Weapon from "@/models/Weapon.js";
+import Armor from "@/models/Armor.js";
+import Spell from "@/models/Spell.js";
+import Perk from "@/models/Perk.js";
 
 
 export default function ItemCollection(items=[]) {
@@ -16,24 +20,6 @@ export default function ItemCollection(items=[]) {
             }
             return ret
         }
-        // if(JSON.stringify(this.items) === JSON.stringify(ItemCollection.prototype.allItems.items)) {
-        //     if(!localStorage.getItem(proto.constructor.name))  {
-        //         const targetConstructorName = proto.constructor.name
-        //         for (const item of this.items) {
-        //             const itemConstructorName = Object.getPrototypeOf(item).constructor.name
-        //             if (itemConstructorName === targetConstructorName) {
-        //                 ret.push(item)
-        //             }
-        //         }
-        //         localStorage.setItem(proto.constructor.name, JSON.stringify(ret))
-        //         return ret
-        //     }
-        //     const items = JSON.parse(localStorage.getItem(proto.constructor.name))
-        //     for(const item of items) {
-        //         const new_item = new proto.constructor({item: item})
-        //         ret.push(new_item)
-        //     }
-        //     return ret
     }
 
 
@@ -44,6 +30,10 @@ export default function ItemCollection(items=[]) {
     this.delete = function (item) {
         const target = this.items.indexOf(item)
         this.items.splice(target, 1)
+    }
+
+    this.clear = function() {
+        this.items = []
     }
 }
 
@@ -61,6 +51,11 @@ ItemCollection.allItems = async function() {
 }
 
 
-if(!ItemCollection.prototype.allItems) {
+if(!ItemCollection.prototype.loaded) {
     ItemCollection.prototype.allItems = await ItemCollection.allItems()
+    ItemCollection.prototype.allItems.weapons = await ItemCollection.prototype.allItems.filterBy(Weapon.prototype)
+    ItemCollection.prototype.allItems.armor = await ItemCollection.prototype.allItems.filterBy(Armor.prototype)
+    ItemCollection.prototype.allItems.spells = await ItemCollection.prototype.allItems.filterBy(Spell.prototype)
+    ItemCollection.prototype.allItems.perks = await ItemCollection.prototype.allItems.filterBy(Perk.prototype)
+    ItemCollection.prototype.loaded = true
 }

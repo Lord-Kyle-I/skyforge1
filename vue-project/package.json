@@ -11,6 +11,7 @@
   "dependencies": {
     "@parcel/watcher": "^2.6.0",
     "approve": "^0.0.12",
+    "firebase": "^13.4.0",
     "sass": "^1.108.2",
     "scripts": "^0.1.0",
     "vite-plugin-vuetify": "^2.1.3",

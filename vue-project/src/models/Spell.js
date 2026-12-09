@@ -1,12 +1,9 @@
 import Item from "@/models/Item.js";
 
-function Spell({name, data, item}) {
-    if(data) {
-        if (!Item.isPerk(data)) {
-            Item.call(this, name, data, item)
-        }
+function Spell({name, data}) {
+    if (!Item.isPerk(data)) {
+        Item.call(this, name, data)
     }
-    Item.call(this, name, data, item)
 }
 
 Spell.prototype = Object.create(Item.prototype)

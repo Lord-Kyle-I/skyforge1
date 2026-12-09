@@ -6,5 +6,6 @@
     'lg': 1300px,
     'xl': 1500px,
   ),
-  $body-font-family: string.unquote('"Nunito Sans", sans-serif')
+  $body-font-family: string.unquote('"Nunito Sans", sans-serif'),
+  $banner-sticky-z-index: 3
 );

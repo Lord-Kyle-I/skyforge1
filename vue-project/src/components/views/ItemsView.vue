@@ -3,15 +3,9 @@ import FullLayout from "@/components/layouts/FullLayout.vue";
 import DataCard from "@/components/utils/DataCard.vue";
 import ItemCollection from "@/models/ItemCollection.js";
 import WeaponTable from "@/components/utils/WeaponTable.vue";
-import Weapon from "@/models/Weapon.js";
-import Armor from "@/models/Armor.js";
 import ArmorTable from "@/components/utils/ArmorTable.vue";
 import SpellsTable from "@/components/utils/SpellsTable.vue";
-import Alteration from "@/models/Alteration.js";
-import Illusion from "@/models/Illusion.js";
-import Conjuration from "@/models/Conjuration.js";
-import Destruction from "@/models/Destruction.js";
-import Spell from "@/models/Spell.js";
+
 
 export default {
   name: "ItemView",
@@ -24,12 +18,9 @@ export default {
     WeaponTable
   },
 
-  async created() {
+  created() {
     this.collection = ItemCollection.prototype.allItems
-
-    this.filterItems().then(resolve => {
-      this.items = resolve
-    })
+    this.items = this.collection.weapons
   },
 
   data() {
@@ -41,27 +32,21 @@ export default {
     }
   },
 
-  methods: {
-    async filterItems() {
-      switch(this.itemKey) {
-        case "weapons":
-          return await this.collection.filterBy(Weapon.prototype)
-        case "armor" :
-          return await this.collection.filterBy(Armor.prototype)
-        case "spells" :
-          return await this.collection.filterBy(Spell.prototype)
-        default:
-          return []
-      }
-    }
-  },
-
   watch: {
-    itemKey: {
-      handler() {
-        this.filterItems().then(resolve => {
-          this.items = resolve
-        })
+    itemKey(key) {
+      switch(key){
+        case "weapons":
+          this.items = this.collection.weapons
+          break
+        case "armor" :
+          this.items = this.collection.armor
+          break
+        case "spells" :
+          this.items = this.collection.spells
+          break
+        default:
+          this.items = []
+          break
       }
     }
   }

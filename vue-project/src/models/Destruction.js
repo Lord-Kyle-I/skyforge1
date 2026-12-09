@@ -1,7 +1,7 @@
 import Spell from "@/models/Spell.js";
 
-function Destruction ({name, data, item}) {
-    Spell.call(this, {name: name, data: data, item: item})
+function Destruction ({name, data}) {
+    Spell.call(this, {name: name, data: data})
 }
 
 Destruction.prototype = Object.create(Spell.prototype)

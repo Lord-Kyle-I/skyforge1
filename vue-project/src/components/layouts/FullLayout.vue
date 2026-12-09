@@ -16,28 +16,24 @@ export default {
 </script>
 
 <template>
-  <v-layout>
-    <div>
-      <nav-drawer :navigations="navButtons"
-                  ref="navDrawer"></nav-drawer>
-    </div>
-    <div>
-      <v-app-bar>
-        <template #prepend>
-          <v-app-bar-nav-icon @click="$refs.navDrawer.triggerDrawer()"></v-app-bar-nav-icon>
-        </template>
-        <v-app-bar-title>
-          <h1 class="caps-font text-display-medium">Skyforge</h1>
-        </v-app-bar-title>
-        <template #append>
-          <v-btn nav>
-            <v-icon
-                icon="$profile"
-            ></v-icon>
-          </v-btn>
-        </template>
-      </v-app-bar>
-    </div>
+  <v-app>
+    <nav-drawer :navigations="navButtons"
+                ref="navDrawer"></nav-drawer>
+    <v-app-bar scroll-behavior="elevate">
+      <template #prepend>
+        <v-app-bar-nav-icon @click="$refs.navDrawer.triggerDrawer()"></v-app-bar-nav-icon>
+      </template>
+      <v-app-bar-title>
+        <h1 class="caps-font text-display-medium">Skyforge</h1>
+      </v-app-bar-title>
+      <template #append>
+        <v-btn nav>
+          <v-icon
+              icon="$profile"
+          ></v-icon>
+        </v-btn>
+      </template>
+    </v-app-bar>
     <v-main>
       <slot name="banner"></slot>
       <main>
@@ -47,7 +43,7 @@ export default {
       </main>
     </v-main>
     <v-footer app></v-footer>
-  </v-layout>
+  </v-app>
 </template>
 
 <style scoped lang="scss">

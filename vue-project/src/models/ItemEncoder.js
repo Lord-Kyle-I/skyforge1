@@ -4,7 +4,7 @@ import Illusion from "@/models/Illusion.js";
 import Weapon from "@/models/Weapon.js";
 import Destruction from "@/models/Destruction.js";
 import Conjuration from "@/models/Conjuration.js";
-import Perk from "@/models/Perks.js";
+import Perk from "@/models/Perk.js";
 import Item from "@/models/Item.js";
 
 export default class ItemEncoder {

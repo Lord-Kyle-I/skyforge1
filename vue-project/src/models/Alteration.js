@@ -1,7 +1,7 @@
 import Spell from "@/models/Spell.js";
 
-function Alteration({name, data, item}) {
-    Spell.call(this, {name: name, data: data, item: item})
+function Alteration({name, data}) {
+    Spell.call(this, {name: name, data: data})
 }
 
 Alteration.prototype = Object.create(Spell.prototype)
